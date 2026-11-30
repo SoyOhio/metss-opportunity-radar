@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T18:46:16.183Z",
-  "hitCount": 1372,
+  "updatedAt": "2026-11-30T23:29:47.681Z",
+  "hitCount": 1375,
   "records": [
     {
       "id": "355824",
@@ -7122,24 +7122,6 @@
       "hash": "678d6c12111532e98891e5989ad7814573979f48702dbf4bd4cf355111541cbe"
     },
     {
-      "id": "363419",
-      "number": "HRSA-27-006",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "e7bacb4ac8ee5f662b379e03cefee7a6024387789c15088e5bec8cd1dcde32b9"
-    },
-    {
-      "id": "363420",
-      "number": "HRSA-27-007",
-      "title": "Fiscal Year (FY) Service Area Competition (SAC)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "4813c07c460f38d188580c40e81d563d3c8b4acb81eac7d1c3217ace8873ca06"
-    },
-    {
       "id": "363777",
       "number": "HRSA-27-009",
       "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
@@ -8139,15 +8121,6 @@
       "hash": "e78f545c46ea2cb0d14d5c51275a2ea234b523c0b0a5b308c24f96b481ee5e20"
     },
     {
-      "id": "363349",
-      "number": "PAR-27-117",
-      "title": "INCLUDE Project: Omics Phenotypes Related to Down Syndrome (X01 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "97be2766f16a4edc63a30bb85494be1378f1b8eac083c1a303430494963c4859"
-    },
-    {
       "id": "361418",
       "number": "USDA-FS-2026-GLRI-CFP",
       "title": "Great Lakes Restoration Initiative: Community Forest and Open Space Conservation Program",
@@ -8767,15 +8740,6 @@
       "openDate": "08/31/2026",
       "closeDate": "10/02/2028",
       "hash": "f5307d4fddbdcedf8bb5e900151f9bbbc4db51e44c2554f6f45aa04bbdd44505"
-    },
-    {
-      "id": "361187",
-      "number": "PAR-27-076",
-      "title": "Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "07/07/2028",
-      "hash": "e908e5e201b86b1981dde1ef24208079c053c9a47de05f20abfc77fa2ba83445"
     },
     {
       "id": "361518",
@@ -9838,15 +9802,6 @@
       "openDate": "08/21/2026",
       "closeDate": "10/27/2076",
       "hash": "cccda55a492db9513ab14f822534edcc3f9be7ac70133c5c530e87a202df4366"
-    },
-    {
-      "id": "363392",
-      "number": "HRSA-27-019",
-      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
-      "status": "forecasted",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "hash": "6d604acb6dfbaaa097baa42a3c0f43e9411f53f06211a43301e766ada85a06d0"
     },
     {
       "id": "361380",
@@ -11181,15 +11136,6 @@
       "hash": "0a32fd80b8323eb0698793e11019ae7c6016a6cb7343b34b69e1be2c394781e4"
     },
     {
-      "id": "364187",
-      "number": "G27AS00046",
-      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "10/30/2026",
-      "closeDate": "11/30/2026",
-      "hash": "fa7cf7edb5fd9f81b78cd5ecf4a89f105d8d49da5c1ec3bc3a10e00253d8e05b"
-    },
-    {
       "id": "364190",
       "number": "G27AS00038",
       "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
@@ -11901,6 +11847,87 @@
       "hash": "905602a8dd938d4e412ae73c6f64e72f95e1a5641259e3d445c1a9a5528af087"
     },
     {
+      "id": "364187",
+      "number": "G27AS00046",
+      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
+      "status": "posted",
+      "openDate": "10/30/2026",
+      "closeDate": "12/31/2026",
+      "hash": "4d77d19d3d51bc2d8458706a8a3d21d84722067d6120b03ecd1a03382928e504"
+    },
+    {
+      "id": "364314",
+      "number": "CDC-RFA-PW-27-0040",
+      "title": "Strengthening U.S. Public Health Infrastructure Through Tailored Support",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "e8ea7444f57bebb9b679b643c63586107c2546fbb9ed641625d7a135f58c2c59"
+    },
+    {
+      "id": "364270",
+      "number": "CDC-RFA-PW-27-0038",
+      "title": "Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems",
+      "status": "forecasted",
+      "openDate": "11/16/2026",
+      "closeDate": "",
+      "hash": "52ef42852858e2035e282afb28611f777ba9c5aa1c91059b0e59c4eccbbcfd71"
+    },
+    {
+      "id": "364312",
+      "number": "HHS-2027-ACF-OHS-CI-0025",
+      "title": "American Indian Alaska Native Head Start Expansion, Early Head Start Expansion and Early Head Start-Child Care Partnership Grants",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "8bbe1a843c62a4f78aeb710999dc9c93a826dc8bace6599c80077da03bd69442"
+    },
+    {
+      "id": "364313",
+      "number": "HHS-2027-ACF-OHS-CI-0204",
+      "title": "American Indian Alaska Native Head Start Grants in Multiple States",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "e593e25dfadc55219d7d060b7c3a2902503a2045a5b052aaaed1f4ebb8d08e6b"
+    },
+    {
+      "id": "363349",
+      "number": "PAR-28-088",
+      "title": "INCLUDE Project: Omics Phenotypes Related to Down Syndrome (X01 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "287d06a651bacb39d9ae81e3fd411388619a43216b50595ad49cb31e15dedd0e"
+    },
+    {
+      "id": "364311",
+      "number": "HHS-2027-ACL-AOA-DASG-0029",
+      "title": "Disaster Assistance for State Units on Aging (SUAs) and Tribal Organizations",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "e0d98eb2136d2581c169d119b473c82e89e9d752fe12ff9fa8d1d718969c7e6c"
+    },
+    {
+      "id": "364309",
+      "number": "20270505-TD-TR",
+      "title": "Media Projects",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "9240fcdf5e29aad9382a5b46e553666a736d41e4c2190595567234d2eb291031"
+    },
+    {
+      "id": "364310",
+      "number": "20270505-ECD",
+      "title": "Curriculum Development: Western Civilization",
+      "status": "forecasted",
+      "openDate": "11/25/2026",
+      "closeDate": "",
+      "hash": "d1e0cc92f9642a035503860f5ee002518338ce8c26c92085c4900e1b5a4c3e57"
+    },
+    {
       "id": "364003",
       "number": "UST-SIPPRA-2027-003",
       "title": "Social Impact Partnerships to Pay for Results Act Demonstration Projects",
@@ -12171,15 +12198,6 @@
       "hash": "c7bdd11f696d12e8d5b39ae254b6f3c2829f02f7d42ae482d340ba04c9336028"
     },
     {
-      "id": "364299",
-      "number": "HRSA-27-113",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "forecasted",
-      "openDate": "11/20/2026",
-      "closeDate": "",
-      "hash": "b3af790e593954ef916883e2d7cbedb6f3c41252f6be241d0759bc806fafd7e6"
-    },
-    {
       "id": "364303",
       "number": "NEAPS2605",
       "title": "NEA Jazz Masters Tribute Concert and Related Events, FY 2027",
@@ -12288,67 +12306,76 @@
       "hash": "2565a4a607512ffd7a3380dc52fcb8e5d38551b62c9391f8be04d221f56d8676"
     },
     {
-      "id": "364309",
-      "number": "20270505-TD-TR",
-      "title": "Media Projects",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "9240fcdf5e29aad9382a5b46e553666a736d41e4c2190595567234d2eb291031"
+      "id": "364321",
+      "number": "SB-OCFCS-26-002",
+      "title": "FY26 (2) Congressional Directed Spending 2",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "12/01/2026",
+      "hash": "fbbc86ae828d276a02b74bd728f7a0f4c3bee21a38252704b856d0aad4ae5187"
     },
     {
-      "id": "364310",
-      "number": "20270505-ECD",
-      "title": "Curriculum Development: Western Civilization",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "d1e0cc92f9642a035503860f5ee002518338ce8c26c92085c4900e1b5a4c3e57"
+      "id": "364322",
+      "number": "DOT-OST-27-A933-001",
+      "title": "FY 2027 National Infrastructure Investments",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "02/28/2027",
+      "hash": "0df982461547895d39c22ff2a9ff7e2a8c03f5f4ad03582a0815724432298a79"
     },
     {
-      "id": "364311",
-      "number": "HHS-2027-ACL-AOA-DASG-0029",
-      "title": "Disaster Assistance for State Units on Aging (SUAs) and Tribal Organizations",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "e0d98eb2136d2581c169d119b473c82e89e9d752fe12ff9fa8d1d718969c7e6c"
+      "id": "363419",
+      "number": "HRSA-27-006",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "12/30/2026",
+      "hash": "15569d365e3ab8722b76553bad13da41068ec53d75b10f8b7444021b022c5ad1"
     },
     {
-      "id": "364312",
-      "number": "HHS-2027-ACF-OHS-CI-0025",
-      "title": "American Indian Alaska Native Head Start Expansion, Early Head Start Expansion and Early Head Start-Child Care Partnership Grants",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "8bbe1a843c62a4f78aeb710999dc9c93a826dc8bace6599c80077da03bd69442"
+      "id": "364299",
+      "number": "HRSA-27-113",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "12/30/2026",
+      "hash": "fbb1337c392e22db4b7982a6a52cb51a4cf596fae72d69727e0d0b2e48997c4e"
     },
     {
-      "id": "364313",
-      "number": "HHS-2027-ACF-OHS-CI-0204",
-      "title": "American Indian Alaska Native Head Start Grants in Multiple States",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "e593e25dfadc55219d7d060b7c3a2902503a2045a5b052aaaed1f4ebb8d08e6b"
+      "id": "363420",
+      "number": "HRSA-27-007",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "12/30/2026",
+      "hash": "8152deb0408a24c2f92bc8294884f236d3c2e60f60f0ef6550b3193f1c76992e"
     },
     {
-      "id": "364314",
-      "number": "CDC-RFA-PW-27-0040",
-      "title": "Strengthening U.S. Public Health Infrastructure Through Tailored Support",
-      "status": "forecasted",
-      "openDate": "11/25/2026",
-      "closeDate": "",
-      "hash": "e8ea7444f57bebb9b679b643c63586107c2546fbb9ed641625d7a135f58c2c59"
+      "id": "361187",
+      "number": "PAR-27-076",
+      "title": "Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "07/07/2028",
+      "hash": "d155aeb6eed7f03e5b8c7abc278671b3b7f395da68a589e413d59450ade891a0"
     },
     {
-      "id": "364270",
-      "number": "CDC-RFA-PW-27-0038",
-      "title": "Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems",
+      "id": "363392",
+      "number": "HRSA-27-019",
+      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
       "status": "forecasted",
-      "openDate": "11/16/2026",
+      "openDate": "07/30/2026",
       "closeDate": "",
-      "hash": "52ef42852858e2035e282afb28611f777ba9c5aa1c91059b0e59c4eccbbcfd71"
+      "hash": "6d604acb6dfbaaa097baa42a3c0f43e9411f53f06211a43301e766ada85a06d0"
+    },
+    {
+      "id": "364326",
+      "number": "25-530",
+      "title": "Collaborations in Artificial Intelligence and Geosciences (CAIG)",
+      "status": "posted",
+      "openDate": "11/30/2026",
+      "closeDate": "",
+      "hash": "c1d2cee7d3506bae172505e4d12a71bb1bbb84ada29b7d6c013c808e353b6b44"
     }
   ]
 }
