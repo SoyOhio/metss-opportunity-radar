@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T08:05:38.683Z",
-  "hitCount": 1351,
+  "updatedAt": "2026-12-03T12:42:30.227Z",
+  "hitCount": 1347,
   "records": [
     {
       "id": "355824",
@@ -4071,15 +4071,6 @@
       "hash": "93fb2c8723860dfb1020705a82c06f77b529915c21103af3b0ee4d11d4f38f5d"
     },
     {
-      "id": "361394",
-      "number": "PAR-26-119",
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "03/03/2026",
-      "closeDate": "",
-      "hash": "492db63ae00f9848601d9b6b24305514215421be8cf5f5054e732b5b03554434"
-    },
-    {
       "id": "361399",
       "number": "PAR-26-152",
       "title": "Precision Approaches in Radiation Synthetic Combinations (PAIRS, RP1 Clinical Trial Optional)",
@@ -4503,15 +4494,6 @@
       "hash": "4b6e603eeb4667bbc75ab2aa2b7960375c968f518e0f7702dbf68b634fbeeda4"
     },
     {
-      "id": "360646",
-      "number": "PAR-26-087",
-      "title": "NEI New Innovator Award (DP2 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "09/23/2025",
-      "closeDate": "",
-      "hash": "5dfc4d93b830ccd59b02ae232bbad6d1d6571228ef17db401b84ce2627094231"
-    },
-    {
       "id": "359155",
       "number": "PAR-25-449",
       "title": "Mind and Body Interventions to Restore Whole Person Health via Emotional Well-Being Mechanisms (R61/R33 Clinical Trial Required)",
@@ -4717,15 +4699,6 @@
       "openDate": "11/01/2010",
       "closeDate": "",
       "hash": "85223e71f6dad63d4f71589b62f8ddd88bdb6a62334feadf8def11a70e553d65"
-    },
-    {
-      "id": "361426",
-      "number": "PAR-26-113",
-      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "03/09/2026",
-      "closeDate": "",
-      "hash": "eb38be9ba95d794c70236ca3aef4a0770eb5f9597dc02db775e4e6d995bda7e5"
     },
     {
       "id": "361206",
@@ -4953,15 +4926,6 @@
       "hash": "a6609f9efeb3889ef1af5186d545bbb2a689b83c6522c237d879741b2fdcf0f8"
     },
     {
-      "id": "361606",
-      "number": "PAR-27-009",
-      "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "03/24/2026",
-      "closeDate": "",
-      "hash": "43a1c6aa7ce4c14f84b89c1dfbecda53b0f04da488c755c9ad475e513f82ff10"
-    },
-    {
       "id": "332894",
       "number": "W911NF21S0009",
       "title": "LPS Qubit Collaboratory (LQC)",
@@ -5088,15 +5052,6 @@
       "hash": "d92a6664fe043be388e40310a03f00eca92c5c88e268616e80b071ba533b93b1"
     },
     {
-      "id": "362278",
-      "number": "PAR-27-029",
-      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "05/06/2026",
-      "closeDate": "",
-      "hash": "7e6c6f9280594d24a9986bdf9e7fac37ac6b7a3fbaa6638ba56ed4782413327e"
-    },
-    {
       "id": "362313",
       "number": "RFA-DA-27-012",
       "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System",
@@ -5167,24 +5122,6 @@
       "openDate": "05/26/2026",
       "closeDate": "",
       "hash": "908bf6df7d976965b98db98d11b06dcb9d0563cd020ad6688859f70c12fac83f"
-    },
-    {
-      "id": "362576",
-      "number": "PAR-27-039",
-      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "05/27/2026",
-      "closeDate": "",
-      "hash": "0b797cde6553eb3945409ea5385e98f9e50cd79e9c7c709838c91f86cb29b0ed"
-    },
-    {
-      "id": "362577",
-      "number": "PAR-27-040",
-      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "05/27/2026",
-      "closeDate": "",
-      "hash": "1c2469c3fea358b40ed96e32cb092034762df88df07f5f1294c179d42449c568"
     },
     {
       "id": "360364",
@@ -5797,15 +5734,6 @@
       "openDate": "06/10/2026",
       "closeDate": "02/15/2028",
       "hash": "ba25fb47a1a31bac55b95c6950fb88684230d1b1789d114988a7857604a99ef2"
-    },
-    {
-      "id": "325932",
-      "number": "W911NF-20-S-0008",
-      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
-      "status": "posted",
-      "openDate": "04/01/2020",
-      "closeDate": "03/31/2027",
-      "hash": "85c2354654742fcca4be07f4c40d647aa472d4c998e4e8a544296efc4dfc4398"
     },
     {
       "id": "360008",
@@ -6852,24 +6780,6 @@
       "hash": "6314e6a8e4a3eeaea9932c087c243ffd978af73e7da0700b249bb97219637953"
     },
     {
-      "id": "363791",
-      "number": "HHS-2027-ACF-OHS-CH-0112",
-      "title": "Head Start/Early Head Grants in Multiple States",
-      "status": "forecasted",
-      "openDate": "09/02/2026",
-      "closeDate": "",
-      "hash": "b6cd2413f117a44f6816b6f65bb9fb3b25b90dbbdefaab7161a616cc15589b38"
-    },
-    {
-      "id": "363792",
-      "number": "HHS-2027-ACF-OHS-CH-0125",
-      "title": "Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States",
-      "status": "forecasted",
-      "openDate": "09/02/2026",
-      "closeDate": "",
-      "hash": "5317e76a19efe518e68edacf34915862f3ada5e8b0627706636437a9af340144"
-    },
-    {
       "id": "363872",
       "number": "PAR-28-070",
       "title": "Emerging Global Leader Award (K43)",
@@ -7014,15 +6924,6 @@
       "hash": "95f74de346b1e95816924fc4b86daa4bef3b89f98f028f6005d41d582f50889c"
     },
     {
-      "id": "363240",
-      "number": "NNH25ZDA001N-ATMOS",
-      "title": "ROSES25: A.14 Atmosphere",
-      "status": "posted",
-      "openDate": "07/20/2026",
-      "closeDate": "12/02/2026",
-      "hash": "1448e1c17485bd2c66386b68706205a3a1353256ed38837d13dd7aecd1393838"
-    },
-    {
       "id": "363789",
       "number": "NNH25ZDA001N-HYDRO",
       "title": "ROSES 2025: A.17 Hydrosphere",
@@ -7048,15 +6949,6 @@
       "openDate": "09/23/2026",
       "closeDate": "",
       "hash": "06010b5a42c89be01836629eed20d830616414e489eac2c9fe62556cbce03a1a"
-    },
-    {
-      "id": "362731",
-      "number": "CDC-RFA-PS-27-0009",
-      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-      "status": "forecasted",
-      "openDate": "06/09/2026",
-      "closeDate": "",
-      "hash": "2c1f91ccbbe231e8fba9a6d7792cab3272f6c9c283441693ce099b5d3222f1a1"
     },
     {
       "id": "363946",
@@ -8022,15 +7914,6 @@
       "hash": "7127ff12d73b4b7a4e058262a82952a02c97beb0ac7e05b6053fde163987ce80"
     },
     {
-      "id": "363159",
-      "number": "HRSA-27-077",
-      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-      "status": "forecasted",
-      "openDate": "07/13/2026",
-      "closeDate": "",
-      "hash": "7b92ccd94a6a2c9b63faa25e54b11f1155d366ca82dbadde58d401b9bbb68a6a"
-    },
-    {
       "id": "362996",
       "number": "RFA-ES-27-003",
       "title": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
@@ -8362,15 +8245,6 @@
       "openDate": "06/26/2026",
       "closeDate": "06/07/2027",
       "hash": "4a3701de210571703dcdf17606f031304a9a22955fe8096cb54a8611a97c35c5"
-    },
-    {
-      "id": "359150",
-      "number": "RFA-OD-27-008",
-      "title": "Maximizing the Scientific Value of Data Generated by the Environmental Influences on Child Health Outcomes (ECHO) Program: Ruth L. Kirschstein National Research Service Award (NRSA) Individual Postdoctoral Fellowship (F32)",
-      "status": "posted",
-      "openDate": "05/28/2026",
-      "closeDate": "12/02/2026",
-      "hash": "2e75c2eb90ba70fddb831b754deeb5dceb9df02df4c1f94b92e8a3b7e817e818"
     },
     {
       "id": "360543",
@@ -9642,15 +9516,6 @@
       "hash": "67b8a92810d5b5b51b2cb315121fd9af11799e6d84e2d9b072a763ae5457c13d"
     },
     {
-      "id": "364134",
-      "number": "HHS-2027-ACF-ORR-ZU-0045",
-      "title": "Residential Services for Unaccompanied Alien Children",
-      "status": "posted",
-      "openDate": "10/30/2026",
-      "closeDate": "12/29/2026",
-      "hash": "67266880bc3508334bdef4d61b292c72cb20111cb4ca2e0d5f91c5fed29e2f6f"
-    },
-    {
       "id": "364149",
       "number": "DFOP0019929",
       "title": "FY26 DRL/IRF Global Request for Statements of Interest",
@@ -10920,51 +10785,6 @@
       "hash": "b5400809df9a9aaa2ca799796b615a53a25fc26d9ce1eb844963b9c4c62b5b35"
     },
     {
-      "id": "361997",
-      "number": "CDC-RFA-CK-27-0007",
-      "title": "Centers of Excellence in Healthcare Quality and Safety",
-      "status": "forecasted",
-      "openDate": "04/21/2026",
-      "closeDate": "",
-      "hash": "0a32fd80b8323eb0698793e11019ae7c6016a6cb7343b34b69e1be2c394781e4"
-    },
-    {
-      "id": "364190",
-      "number": "G27AS00038",
-      "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "12/02/2026",
-      "hash": "1b5040f12c7ec6a2c98aaea48b4227995232e3f99f2195c7c4de6c2b5f5a5382"
-    },
-    {
-      "id": "364191",
-      "number": "G27AS00039",
-      "title": "Cooperative Agreement for affiliated Partner with the Rocky Mountain Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "12/02/2026",
-      "hash": "7bdf258068fd49f0ce34e69d8b48021fe4272594d571003bf7163dc73ae56ee4"
-    },
-    {
-      "id": "364192",
-      "number": "G27AS00040",
-      "title": "Cooperative Agreement for affiliated Partner with the Great Lakes Northern Forrest Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "12/02/2026",
-      "hash": "26c6dd9780962256d7200d0c8524516950aff24edb5721d3fa4600b4059e8330"
-    },
-    {
-      "id": "364193",
-      "number": "G27AS00051",
-      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "12/02/2026",
-      "hash": "9f16028505989724cc167f85a3a66be5157138aeaf4a65e47b5019211f70840a"
-    },
-    {
       "id": "364230",
       "number": "G27AS00050",
       "title": "Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit",
@@ -11062,15 +10882,6 @@
       "openDate": "11/05/2026",
       "closeDate": "12/07/2026",
       "hash": "de50d8d97cedff8373f29c4c225a27ad1651def6e43c9ffc569ea8610a2d7dc8"
-    },
-    {
-      "id": "364122",
-      "number": "O-BJA-2026-172716",
-      "title": "BJA FY 2026 Missing and Unidentified Human Remains (MUHR) Program",
-      "status": "posted",
-      "openDate": "10/19/2026",
-      "closeDate": "12/02/2026",
-      "hash": "59ff440864888227ab094b03a350c74d3e3065214744150162739942c0260aec"
     },
     {
       "id": "364224",
@@ -12117,15 +11928,6 @@
       "hash": "2565a4a607512ffd7a3380dc52fcb8e5d38551b62c9391f8be04d221f56d8676"
     },
     {
-      "id": "363600",
-      "number": "HRSA-27-041",
-      "title": "Rural Communities Opioid Response Program - Evaluation",
-      "status": "forecasted",
-      "openDate": "08/14/2026",
-      "closeDate": "",
-      "hash": "ed508ca145e41eb30dcd0d084a95b5e323747f36e876aabb4dac7bdce2950049"
-    },
-    {
       "id": "364026",
       "number": "DE-FOA-0003577",
       "title": "Silcon Carbide Cladding Lead Test Rod Development-Phase 1",
@@ -12133,6 +11935,15 @@
       "openDate": "10/05/2026",
       "closeDate": "12/07/2026",
       "hash": "f9b334440ee238805f9860824b061a77f614b3e506939d6d27751b9ebb0e4dce"
+    },
+    {
+      "id": "361997",
+      "number": "CDC-RFA-CK-27-0007",
+      "title": "Centers of Excellence in Healthcare Quality and Safety",
+      "status": "forecasted",
+      "openDate": "04/21/2026",
+      "closeDate": "",
+      "hash": "0a32fd80b8323eb0698793e11019ae7c6016a6cb7343b34b69e1be2c394781e4"
     },
     {
       "id": "364243",
@@ -12144,6 +11955,33 @@
       "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
     },
     {
+      "id": "364294",
+      "number": "27-501",
+      "title": "Foundational Research in Robotics (FRR)",
+      "status": "posted",
+      "openDate": "11/19/2026",
+      "closeDate": "12/01/2076",
+      "hash": "2c14f45607f3e643e754991acecefaadc2691e77645a09e736db8b013ff8c72a"
+    },
+    {
+      "id": "363600",
+      "number": "HRSA-27-041",
+      "title": "Rural Communities Opioid Response Program - Evaluation",
+      "status": "forecasted",
+      "openDate": "08/14/2026",
+      "closeDate": "",
+      "hash": "ed508ca145e41eb30dcd0d084a95b5e323747f36e876aabb4dac7bdce2950049"
+    },
+    {
+      "id": "362731",
+      "number": "CDC-RFA-PS-27-0009",
+      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+      "status": "forecasted",
+      "openDate": "06/09/2026",
+      "closeDate": "",
+      "hash": "2c1f91ccbbe231e8fba9a6d7792cab3272f6c9c283441693ce099b5d3222f1a1"
+    },
+    {
       "id": "364328",
       "number": "O-OVC-2026-172830",
       "title": "OJP FY 2026 Invited to Apply Kayla Hamilton Grant Program",
@@ -12153,13 +11991,139 @@
       "hash": "e86c194fd0f73315c5ee5601abbddcffde9becad2b4a1a5205366ca74a0e6a2e"
     },
     {
-      "id": "364294",
-      "number": "27-501",
-      "title": "Foundational Research in Robotics (FRR)",
+      "id": "325932",
+      "number": "W911NF-20-S-0008",
+      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
       "status": "posted",
-      "openDate": "11/19/2026",
-      "closeDate": "12/01/2076",
-      "hash": "2c14f45607f3e643e754991acecefaadc2691e77645a09e736db8b013ff8c72a"
+      "openDate": "04/01/2020",
+      "closeDate": "03/31/2029",
+      "hash": "5bb1313a32b518b0357301846d280821031fddf976c212031ea35f14724c82cf"
+    },
+    {
+      "id": "362576",
+      "number": "PAR-27-039",
+      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "09/05/2029",
+      "hash": "338baca54c4fd6a0315ced09a50ca325bbb6c8fe630c95a31b42ecd72d231823"
+    },
+    {
+      "id": "364134",
+      "number": "HHS-2027-ACF-ORR-ZU-0045",
+      "title": "Residential Services for Unaccompanied Alien Children",
+      "status": "posted",
+      "openDate": "10/30/2026",
+      "closeDate": "12/29/2026",
+      "hash": "67266880bc3508334bdef4d61b292c72cb20111cb4ca2e0d5f91c5fed29e2f6f"
+    },
+    {
+      "id": "361606",
+      "number": "PAR-28-032",
+      "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "01/25/2027",
+      "hash": "de55e847a311c660af247440527be286fe8f82ae56903b5deaa96a5f18f1401d"
+    },
+    {
+      "id": "364329",
+      "number": "12022026",
+      "title": "FSIS FERN Cooperative Agreement Program  - Proficiency Testing",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "01/22/2027",
+      "hash": "76e9a0f96dd06af221fb7efc2e88ce4fe52d8adac09afb4e449242d3dd42f546"
+    },
+    {
+      "id": "364330",
+      "number": "DE-FOA-0003642",
+      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "02/02/2027",
+      "hash": "7055703b7299f1cb492f376ecc826990ab3fe117633ea8dcac7ae0d12b1f8a86"
+    },
+    {
+      "id": "363791",
+      "number": "HHS-2027-ACF-OHS-CH-0112",
+      "title": "Head Start/Early Head Grants in Multiple States",
+      "status": "forecasted",
+      "openDate": "09/02/2026",
+      "closeDate": "",
+      "hash": "b6cd2413f117a44f6816b6f65bb9fb3b25b90dbbdefaab7161a616cc15589b38"
+    },
+    {
+      "id": "364331",
+      "number": "2028ENDTOENDTEST",
+      "title": "testing the grant submission process from start to finish",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "02/28/2027",
+      "hash": "f15557b281b7c034e2e465ed55f988dd441767eaa9013b4b3baa73a8ba237630"
+    },
+    {
+      "id": "363792",
+      "number": "HHS-2027-ACF-OHS-CH-0125",
+      "title": "Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States",
+      "status": "forecasted",
+      "openDate": "09/02/2026",
+      "closeDate": "",
+      "hash": "5317e76a19efe518e68edacf34915862f3ada5e8b0627706636437a9af340144"
+    },
+    {
+      "id": "362577",
+      "number": "PAR-27-040",
+      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/02/2026",
+      "closeDate": "09/05/2029",
+      "hash": "dfbe63dab20c1c520faa801fb1a8e99e6c5f121fe1cdac9cceff08fb0cae29a1"
+    },
+    {
+      "id": "362278",
+      "number": "PAR-28-018",
+      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "01/25/2028",
+      "hash": "926389a9e339549c69ec1e237459c97d7ea43cae4e751dad01c85d9263e4b930"
+    },
+    {
+      "id": "360646",
+      "number": "PAR-28-066",
+      "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "01/25/2030",
+      "hash": "5eae4c8f2aa9306b472d3709703a81cc4493bb9ad93292ff1546b1280097dd68"
+    },
+    {
+      "id": "361426",
+      "number": "PAR-28-067",
+      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "09/25/2029",
+      "hash": "61c4018b775a56b3dab36b9bde7169669d8acb69cccc3eff2c036a44bf81f663"
+    },
+    {
+      "id": "364333",
+      "number": "PAS-MOROCCO-FY27-01",
+      "title": "English Speakers Job Fair &ndash; Third Edition",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "02/02/2027",
+      "hash": "0b74068c37e9a9c037656c40ecc9f871f70b359b525103fb1dc21b29985e1d01"
+    },
+    {
+      "id": "361394",
+      "number": "PAR-28-068",
+      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "09/25/2029",
+      "hash": "e737eb0feae892a9103348399399ca3c55c60556bcc5310548240a4ea25c20e4"
     }
   ]
 }
