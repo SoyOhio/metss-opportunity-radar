@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T12:42:34.063Z",
-  "inventoryCheckedAt": "2026-12-03T12:42:30.227Z",
+  "generatedAt": "2026-12-04T19:14:46.595Z",
+  "inventoryCheckedAt": "2026-12-04T19:14:42.723Z",
   "screeningSnapshotAt": "2026-09-06T14:31:26.709Z",
   "screeningCriteriaVersion": "metss-corporation-v2",
-  "currentActiveSourceRecords": 1347,
-  "historicalSourceRecords": 2640,
+  "currentActiveSourceRecords": 1355,
+  "historicalSourceRecords": 2654,
   "previouslyScreenedSnapshotRecords": 1586,
-  "currentRecordsCoveredBySnapshot": 578,
-  "currentRecordsRequiringScreening": 769,
-  "newRecordsRequiringScreening": 241,
-  "changedRecordsRequiringScreening": 528,
+  "currentRecordsCoveredBySnapshot": 558,
+  "currentRecordsRequiringScreening": 797,
+  "newRecordsRequiringScreening": 253,
+  "changedRecordsRequiringScreening": 544,
   "publishedMetssMatches": 5,
   "historicalOpportunityNumberReuses": [
     [
@@ -316,7 +316,7 @@
         "grantsGovId": "363660",
         "opportunityNumber": "DFOP0019410",
         "title": "U.S.-Africa Strategic Investment Program",
-        "status": "posted",
+        "status": "unavailable",
         "sourceUrl": "https://www.grants.gov/search-results-detail/363660"
       }
     ],
