@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T19:14:42.723Z",
-  "hitCount": 1355,
+  "updatedAt": "2026-12-05T18:50:36.783Z",
+  "hitCount": 1349,
   "records": [
     {
       "id": "355824",
@@ -1441,15 +1441,6 @@
       "openDate": "11/18/2024",
       "closeDate": "01/07/2028",
       "hash": "5a58dc3d4c60fa13f9dac1f2a2d16e0cd13d66ed5e27ef42490ec6f7a2ad7d7f"
-    },
-    {
-      "id": "355439",
-      "number": "RFA-OD-24-011",
-      "title": "NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed)",
-      "status": "posted",
-      "openDate": "07/17/2024",
-      "closeDate": "12/04/2026",
-      "hash": "b3b8657d060c533f07506e34aa40276b2b3f55cdf1f688c24c0b6b4e9486c3d5"
     },
     {
       "id": "357003",
@@ -3765,15 +3756,6 @@
       "hash": "12b6814602b0e8ef778f12eb3a5e8f00ba3da53708928d67270624d5cfe1f0bc"
     },
     {
-      "id": "353055",
-      "number": "RFA-NS-24-031",
-      "title": "BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "03/19/2024",
-      "closeDate": "01/28/2027",
-      "hash": "aca54f931a0e09edb3838a505909918f596ef6fdced5a5be19638662f7caef7e"
-    },
-    {
       "id": "356612",
       "number": "HDTRA1-25-S-0001",
       "title": "Fundamental Research to Counter Weapons of Mass Destruction",
@@ -4492,15 +4474,6 @@
       "openDate": "02/05/2026",
       "closeDate": "06/17/2027",
       "hash": "e8188b11ceaa44b59e13c0b2bae502a0a4cbd40a2d61b25781a77429e34331e9"
-    },
-    {
-      "id": "359656",
-      "number": "PAR-26-138",
-      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "02/05/2026",
-      "closeDate": "01/26/2027",
-      "hash": "e6c4bac55c5ed3b3962168293d6c599a51832acb1e060c69e72cc018130600df"
     },
     {
       "id": "358859",
@@ -6249,15 +6222,6 @@
       "hash": "7de7f0b8322fadf191da590f69b4485024b6b3a3506bb27e9867939e805cf0eb"
     },
     {
-      "id": "361876",
-      "number": "USDA-AMS-TM-SCMP-G-26-0020",
-      "title": "Specialty Crop Multi-State Grant Program 2026",
-      "status": "posted",
-      "openDate": "04/13/2026",
-      "closeDate": "12/04/2026",
-      "hash": "ecdf7e7912d3b6a6ba44b1ea9d942d8fe84357e85e67e7c88b459ecfe538cab2"
-    },
-    {
       "id": "363592",
       "number": "CDC-RFA-DP-27-0072",
       "title": "Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use",
@@ -6553,15 +6517,6 @@
       "openDate": "09/14/2026",
       "closeDate": "",
       "hash": "2a6b85eb4aa8a86a962ad7db88d29f09c4b0a520c53760c7112518a27350527e"
-    },
-    {
-      "id": "363861",
-      "number": "RFA-ES-27-009",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "09/14/2026",
-      "closeDate": "",
-      "hash": "0776b775775a3cc769caabe50202fa1171f83e8d36f3ff4bce5546c9edc81677"
     },
     {
       "id": "363863",
@@ -8085,15 +8040,6 @@
       "hash": "7061e1a8e4d300f006af9705f7d91b06d1b57cd695a7f806048da1a80342c9d2"
     },
     {
-      "id": "363734",
-      "number": "NNH26ZDA016C",
-      "title": "Solar System Exploration Research Virtual Institute Cooperative Agreement Notice-5 (SSERVI CAN-5)",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "12/04/2026",
-      "hash": "a4c220e0ef0f79c859e80f06af2285ba055be35c287d3587154115f211110280"
-    },
-    {
       "id": "363354",
       "number": "CDC-RFA-CE22-22050601CONT27",
       "title": "Drug-Free Communities (DFC) Support Program &ndash; Competing Continuation (Year 6)",
@@ -8182,78 +8128,6 @@
       "openDate": "09/03/2026",
       "closeDate": "",
       "hash": "083f284c2c273ca8a72e4673965819653ef89426089dbeb6b6566a3aed218d55"
-    },
-    {
-      "id": "363807",
-      "number": "TI-27-002",
-      "title": "Residential Treatment for Pregnant and Postpartum Women",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "3d7a5ac1d0939347a327203ff50bea2caa6b6ab6c14c0cece357bd11b734b122"
-    },
-    {
-      "id": "363806",
-      "number": "TI-27-001",
-      "title": "Providers Clinical Support System &ndash; Universities",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "7eba5b52ea4b1e15a70e6fd4d64e7f3e24e88265dcb44b5625ce697beaba577b"
-    },
-    {
-      "id": "363809",
-      "number": "SM-27-001",
-      "title": "GLS Campus Suicide Prevention",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "5ad133413e96a1e31f2c8f9ad75224b23e1cebe60d5f68c7d1636dccbf4a6501"
-    },
-    {
-      "id": "363811",
-      "number": "SM-27-002",
-      "title": "Assisted Outpatient Treatment",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "0b6b2381d19aead858018258519cc83edd8acdc10b7520fa24280e3a0257b30d"
-    },
-    {
-      "id": "363808",
-      "number": "TI-27-003",
-      "title": "State Pilot Program for Treatment for Pregnant and Postpartum Women",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "47a52bd7b9e36c1af62529e8f7c31b7ad06a6788672e1d9f7104bdd61a898944"
-    },
-    {
-      "id": "363812",
-      "number": "SM-27-003",
-      "title": "Children's Mental Health Initiative",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "5f893eabdc817050b83ca22bc9e10f5bea4d63582ad8f2043a1520dfc0ee2475"
-    },
-    {
-      "id": "363813",
-      "number": "TI-27-005",
-      "title": "Emergency Department Alternatives to Opioids Program",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "8cdbe5584718af58aa9cd3f3a958b0024458d0c86f6d096875aa8906e4ed9e62"
-    },
-    {
-      "id": "363810",
-      "number": "TI-27-004",
-      "title": "Building Communities of Recovery",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "d613168dfd35abbeba611c280b4a988a9550e6172423ae30f0d519c6c2d3ef24"
     },
     {
       "id": "359675",
@@ -9840,15 +9714,6 @@
       "hash": "d115997d7cadd14dc5c85b04c155da6b44aba2433e381dfbbf87bdec4ecb7af5"
     },
     {
-      "id": "348375",
-      "number": "23-595",
-      "title": "Centers of Research Excellence in Science and Technology (CREST)",
-      "status": "posted",
-      "openDate": "05/25/2023",
-      "closeDate": "12/04/2026",
-      "hash": "071b05c01dc87215d23cd594156035acf157780ac3d689e03e9a18df836f9b1c"
-    },
-    {
       "id": "359499",
       "number": "25-537",
       "title": "NSF-DFG Lead Agency Opportunity in Chemistry and Chemical Process and Transport Systems",
@@ -10065,15 +9930,6 @@
       "hash": "b1ef1e0f80f8e87b87ade2c79c3a6fe97d35fdffd5df70a44a1670a4736906dd"
     },
     {
-      "id": "364173",
-      "number": "TI-27-006",
-      "title": "First Responders-Comprehensive Addiction and Recovery Act",
-      "status": "forecasted",
-      "openDate": "10/30/2026",
-      "closeDate": "",
-      "hash": "2303d730078ca3a2a0df18414c861b5c82e14e2ff95a9b597a46dfd15faeec74"
-    },
-    {
       "id": "347679",
       "number": "23-580",
       "title": "Infrastructure Capacity for Biological Research (Capacity)",
@@ -10090,15 +9946,6 @@
       "openDate": "04/21/2023",
       "closeDate": "10/30/2076",
       "hash": "adad5c4345abe935642f29d1ce3737320c3f852ff7e3f6eb8ed1de6c0fe8f479"
-    },
-    {
-      "id": "363759",
-      "number": "NNH25ZDA001N-CRYO",
-      "title": "ROSES 2025: A.16 Cryosphere",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "12/04/2026",
-      "hash": "34c960bf063b085673fa973b33044736e61f05c2978b775f095b15ad735c73f0"
     },
     {
       "id": "364188",
@@ -10450,15 +10297,6 @@
       "openDate": "11/02/2026",
       "closeDate": "12/23/2026",
       "hash": "7dfac546f634d441382a7eb0820ac1f61e98f23fb4de6f798d724acf07215c4e"
-    },
-    {
-      "id": "364176",
-      "number": "G27AS00166",
-      "title": "Cooperative Agreement for affiliated Partner with the Great Rivers Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "10/30/2026",
-      "closeDate": "12/04/2026",
-      "hash": "db48cecdc8d388e8deb90d28d4e13d38319b0ee6f85bf004c657dc3c73b3b66b"
     },
     {
       "id": "363481",
@@ -10963,15 +10801,6 @@
       "openDate": "12/02/2026",
       "closeDate": "09/05/2029",
       "hash": "338baca54c4fd6a0315ced09a50ca325bbb6c8fe630c95a31b42ecd72d231823"
-    },
-    {
-      "id": "364134",
-      "number": "HHS-2027-ACF-ORR-ZU-0045",
-      "title": "Residential Services for Unaccompanied Alien Children",
-      "status": "posted",
-      "openDate": "10/30/2026",
-      "closeDate": "12/29/2026",
-      "hash": "67266880bc3508334bdef4d61b292c72cb20111cb4ca2e0d5f91c5fed29e2f6f"
     },
     {
       "id": "361606",
@@ -12090,13 +11919,13 @@
       "hash": "a0defd38e3d03f61b8698ae2cc2821b3064baef75bd578b26567437bf476e3d9"
     },
     {
-      "id": "362108",
-      "number": "PAR-28-010",
-      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+      "id": "363222",
+      "number": "HHS-2027-ACF-ECD-TH-0003",
+      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
       "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "11/09/2029",
-      "hash": "20b55d17b9bfe003d74ee4e5acf2b65ef66aec1b9814bdeec9c7fd375985025f"
+      "openDate": "12/03/2026",
+      "closeDate": "03/05/2027",
+      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
     },
     {
       "id": "361522",
@@ -12108,6 +11937,15 @@
       "hash": "6ae99072f973d555f784e19f70f52d36234ffed93b0635b2ab118b7aa2ef950d"
     },
     {
+      "id": "362108",
+      "number": "PAR-28-010",
+      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "11/09/2029",
+      "hash": "20b55d17b9bfe003d74ee4e5acf2b65ef66aec1b9814bdeec9c7fd375985025f"
+    },
+    {
       "id": "361448",
       "number": "RFA-MH-28-100",
       "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
@@ -12115,24 +11953,6 @@
       "openDate": "12/04/2026",
       "closeDate": "06/26/2029",
       "hash": "93e8d0dae3887a1522fa197324b6fde151d7feed3491ab11c1592e6f111eecc7"
-    },
-    {
-      "id": "364344",
-      "number": "EPA-OA-OASES-26-11",
-      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/03/2027",
-      "hash": "2a1c92fdabaf6e183a9ffe50f32ba43db3d2081965a6496a0519247ffedb6a3b"
-    },
-    {
-      "id": "357140",
-      "number": "PA-25-168",
-      "title": "Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)",
-      "status": "posted",
-      "openDate": "11/15/2024",
-      "closeDate": "05/04/2028",
-      "hash": "850bd5131f3d9c641f9bb085e37ed6a7ef46b1ee0949cee5b60d459157e362c7"
     },
     {
       "id": "364345",
@@ -12162,15 +11982,6 @@
       "hash": "33cbc2563e7bc5827b69c7427aa9d19188192d83befd1f0997b4d69f26159a05"
     },
     {
-      "id": "363222",
-      "number": "HHS-2027-ACF-ECD-TH-0003",
-      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-      "status": "posted",
-      "openDate": "12/03/2026",
-      "closeDate": "03/05/2027",
-      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
-    },
-    {
       "id": "363804",
       "number": "RD-RBS-26-03-MPPEP",
       "title": "MPPEP Phase 3 Invasive Wild-Caught Catfish",
@@ -12178,6 +11989,42 @@
       "openDate": "09/08/2026",
       "closeDate": "12/07/2026",
       "hash": "72794611dd6f735245600d57c94bd20535798415ac8f32a04df3e96e09db16c9"
+    },
+    {
+      "id": "364344",
+      "number": "EPA-OA-OASES-26-11",
+      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "2a1c92fdabaf6e183a9ffe50f32ba43db3d2081965a6496a0519247ffedb6a3b"
+    },
+    {
+      "id": "357140",
+      "number": "PA-25-168",
+      "title": "Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)",
+      "status": "posted",
+      "openDate": "11/15/2024",
+      "closeDate": "05/04/2028",
+      "hash": "850bd5131f3d9c641f9bb085e37ed6a7ef46b1ee0949cee5b60d459157e362c7"
+    },
+    {
+      "id": "359656",
+      "number": "PAR-26-138",
+      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "02/05/2026",
+      "closeDate": "01/26/2027",
+      "hash": "e6c4bac55c5ed3b3962168293d6c599a51832acb1e060c69e72cc018130600df"
+    },
+    {
+      "id": "356620",
+      "number": "PAR-25-020",
+      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/02/2024",
+      "closeDate": "12/05/2026",
+      "hash": "99098b45ab5efa15a730aa4cdbd1c1179d5ae661f5dac0d5351cf81d39ae3d4a"
     },
     {
       "id": "364347",
@@ -12189,13 +12036,112 @@
       "hash": "e2a8d6e4262b7547fbdfd02c93d16bbaac304f01ccef56fcc0b467bea1b4edcc"
     },
     {
-      "id": "356620",
-      "number": "PAR-25-020",
-      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
+      "id": "363806",
+      "number": "TI-27-001",
+      "title": "Providers Clinical Support System &ndash; Universities",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "7eba5b52ea4b1e15a70e6fd4d64e7f3e24e88265dcb44b5625ce697beaba577b"
+    },
+    {
+      "id": "363809",
+      "number": "SM-27-001",
+      "title": "GLS Campus Suicide Prevention",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "5ad133413e96a1e31f2c8f9ad75224b23e1cebe60d5f68c7d1636dccbf4a6501"
+    },
+    {
+      "id": "363807",
+      "number": "TI-27-002",
+      "title": "Residential Treatment for Pregnant and Postpartum Women",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "3d7a5ac1d0939347a327203ff50bea2caa6b6ab6c14c0cece357bd11b734b122"
+    },
+    {
+      "id": "364348",
+      "number": "O-OJJDP-2026-172835",
+      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
       "status": "posted",
-      "openDate": "10/02/2024",
-      "closeDate": "12/05/2026",
-      "hash": "99098b45ab5efa15a730aa4cdbd1c1179d5ae661f5dac0d5351cf81d39ae3d4a"
+      "openDate": "12/04/2026",
+      "closeDate": "12/15/2026",
+      "hash": "26d08ada4785ac05d478110dce77c57bf574eeb1bb58197bf0edca8213cba804"
+    },
+    {
+      "id": "363812",
+      "number": "SM-27-003",
+      "title": "Children's Mental Health Initiative",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "5f893eabdc817050b83ca22bc9e10f5bea4d63582ad8f2043a1520dfc0ee2475"
+    },
+    {
+      "id": "363811",
+      "number": "SM-27-002",
+      "title": "Assisted Outpatient Treatment",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "0b6b2381d19aead858018258519cc83edd8acdc10b7520fa24280e3a0257b30d"
+    },
+    {
+      "id": "364134",
+      "number": "HHS-2027-ACF-ORR-ZU-0045",
+      "title": "Residential Services for Unaccompanied Alien Children",
+      "status": "posted",
+      "openDate": "10/30/2026",
+      "closeDate": "01/04/2027",
+      "hash": "780a6ff11fbaae2c837a1026377406aef1d470be66e05732173807f5885ee030"
+    },
+    {
+      "id": "363808",
+      "number": "TI-27-003",
+      "title": "State Pilot Program for Treatment for Pregnant and Postpartum Women",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "47a52bd7b9e36c1af62529e8f7c31b7ad06a6788672e1d9f7104bdd61a898944"
+    },
+    {
+      "id": "363813",
+      "number": "TI-27-005",
+      "title": "Emergency Department Alternatives to Opioids Program",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "8cdbe5584718af58aa9cd3f3a958b0024458d0c86f6d096875aa8906e4ed9e62"
+    },
+    {
+      "id": "364173",
+      "number": "TI-27-006",
+      "title": "First Responders-Comprehensive Addiction and Recovery Act",
+      "status": "forecasted",
+      "openDate": "10/30/2026",
+      "closeDate": "",
+      "hash": "2303d730078ca3a2a0df18414c861b5c82e14e2ff95a9b597a46dfd15faeec74"
+    },
+    {
+      "id": "363810",
+      "number": "TI-27-004",
+      "title": "Building Communities of Recovery",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "d613168dfd35abbeba611c280b4a988a9550e6172423ae30f0d519c6c2d3ef24"
+    },
+    {
+      "id": "363861",
+      "number": "RFA-ES-27-009",
+      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "58024c0e9fca7ad8b94c76bfc9c809b552f7f1f0d561981917eb6eee7cdeefac"
     }
   ]
 }
