@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T18:47:27.007Z",
-  "hitCount": 1348,
+  "updatedAt": "2026-12-07T23:53:51.002Z",
+  "hitCount": 1351,
   "records": [
     {
       "id": "355824",
@@ -633,15 +633,6 @@
       "hash": "776ca64bfa3c9c773b55f1244fc96d1cd7269ec8a131438e373f44aba2905625"
     },
     {
-      "id": "358826",
-      "number": "NOT-AA-25-010",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24) (Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "05/05/2025",
-      "closeDate": "",
-      "hash": "9fa88fd5556e5707541cbc6c15ab72669a708e356947de2c22050d09d26edfe3"
-    },
-    {
       "id": "358811",
       "number": "PAS-CY600-FY25-0001",
       "title": "Strengthening ties between the U.S. and Cyprus",
@@ -649,24 +640,6 @@
       "openDate": "05/05/2025",
       "closeDate": "",
       "hash": "fb7663bc0b9db9ed23ba8f4e69a538878c63986e38b7321281d6aa89b84bcb22"
-    },
-    {
-      "id": "358821",
-      "number": "NOT-AA-25-009",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24) (Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "05/06/2025",
-      "closeDate": "",
-      "hash": "f8315a92dbe784764f00a2a9d5144c606d14f94e645d01e9a3a07725f35b52c8"
-    },
-    {
-      "id": "358827",
-      "number": "NOT-AA-25-011",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "05/06/2025",
-      "closeDate": "",
-      "hash": "a7ba0ade14cf244421830033322a0f505c08768e20e47b95694ab223fc1b3544"
     },
     {
       "id": "358870",
@@ -3909,15 +3882,6 @@
       "hash": "eccb52fadf4fd96da7a159872b4d4b98ebd7895020a90293018ed93d12a5b9da"
     },
     {
-      "id": "360385",
-      "number": "RFA-NS-25-031",
-      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
-      "status": "forecasted",
-      "openDate": "08/28/2025",
-      "closeDate": "",
-      "hash": "cb74c5fea7994cf4925d822942e63dc1267651b1a6f54edcf0b5aa124dfe6c89"
-    },
-    {
       "id": "360375",
       "number": "PAR-26-052",
       "title": "Dental Primary Care Practice-Based Research Network: Clinical Trial or Observational Study Planning and Implementation Cooperative Agreement",
@@ -4278,24 +4242,6 @@
       "hash": "b021216a66d34e08815fb83fae0f7f7bce4490583d22ac38fe3afbadbddc310e"
     },
     {
-      "id": "360622",
-      "number": "RFA-DK-27-124",
-      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center",
-      "status": "forecasted",
-      "openDate": "09/18/2025",
-      "closeDate": "",
-      "hash": "c7f4b3b73bb204f76270acb3bfc4f352713137c9eb1ad13dd36466ef1cdcb288"
-    },
-    {
-      "id": "360621",
-      "number": "RFA-DK-27-116",
-      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers",
-      "status": "forecasted",
-      "openDate": "09/18/2025",
-      "closeDate": "",
-      "hash": "17f6e0963be634e95ac33ee4eddebf32d095a38516dce31b69c21783e14e072e"
-    },
-    {
       "id": "360634",
       "number": "PAR-26-025",
       "title": "Bioengineering Research, Innovation and Technology Education (BRITE) Program (R25 Clinical Trial Not Allowed)",
@@ -4512,24 +4458,6 @@
       "hash": "79e8e63fc200ecab53f7ee777092ecdcb92b1630fcd1432868b4b28658c2f58b"
     },
     {
-      "id": "361452",
-      "number": "RFA-NS-26-032",
-      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer&rsquo;s disease-related dementias (ADRD)",
-      "status": "forecasted",
-      "openDate": "03/11/2026",
-      "closeDate": "",
-      "hash": "9ad13921e509c2b82dc084c92954b5a640fc487de177b41b05baca80a06eec7c"
-    },
-    {
-      "id": "361451",
-      "number": "RFA-NS-26-031",
-      "title": "Exposomic Contributions to ADRD Pathology and Resilience",
-      "status": "forecasted",
-      "openDate": "03/11/2026",
-      "closeDate": "",
-      "hash": "933ef7d0fb4bf48755d146e77906e6ad2700d0df5427869f83f563d84f9dca11"
-    },
-    {
       "id": "361450",
       "number": "RFA-NS-26-034",
       "title": "Functional Target Validation for Alzheimer's Disease-Related Dementias",
@@ -4654,15 +4582,6 @@
       "openDate": "01/20/2026",
       "closeDate": "12/31/2026",
       "hash": "b0fa7c1cc50240fdd48c4b87884758abacd0ed3a2d94f11e7f487b383dcbf278"
-    },
-    {
-      "id": "361205",
-      "number": "RFA-DA-27-011",
-      "title": "BRAIN Initiative: Brain-Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level",
-      "status": "forecasted",
-      "openDate": "01/26/2026",
-      "closeDate": "",
-      "hash": "4ae4cd5e1d30ea82d7e091a14d7bd2f5d2f31e8382c99ca96aed8524bc2b8924"
     },
     {
       "id": "361214",
@@ -4881,24 +4800,6 @@
       "hash": "abbe7c176f538f2dcb5133ca149d48c93538cf32f96a6bf0dcee1f273a96f54c"
     },
     {
-      "id": "362276",
-      "number": "PAR-27-088",
-      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "05/06/2026",
-      "closeDate": "",
-      "hash": "eaa185afc201927c0b34061ee521943c21aff7ffa3e5a2c7289930fe018e33cd"
-    },
-    {
-      "id": "359732",
-      "number": "PAR-27-082",
-      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "05/07/2026",
-      "closeDate": "05/25/2029",
-      "hash": "c5f38fc65aa7b492d06095e6c399ba95599848b568c59ab26fecb3e9bc06f0a7"
-    },
-    {
       "id": "345938",
       "number": "HQ003423NFOEASD01",
       "title": "NDEP STEM Open NFO",
@@ -4915,15 +4816,6 @@
       "openDate": "05/08/2026",
       "closeDate": "",
       "hash": "d92a6664fe043be388e40310a03f00eca92c5c88e268616e80b071ba533b93b1"
-    },
-    {
-      "id": "362313",
-      "number": "RFA-DA-27-012",
-      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System",
-      "status": "forecasted",
-      "openDate": "05/07/2026",
-      "closeDate": "",
-      "hash": "dd88b0a8d70c517a937a9970e7fb038b35993c58366e6af38a3ca2bd0853290a"
     },
     {
       "id": "362314",
@@ -5520,15 +5412,6 @@
       "hash": "9ba8e3ad8bdcf195c1190d3c2518515b1af785ab6b41e2e428a100c3297e7319"
     },
     {
-      "id": "359073",
-      "number": "PAR-27-049",
-      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "06/12/2025",
-      "closeDate": "",
-      "hash": "4f73202cd30d414a36736f1dad6cdad90624d7c80b95275cec5d25bf3a4332b7"
-    },
-    {
       "id": "362749",
       "number": "F26AS00083",
       "title": "F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative",
@@ -5572,15 +5455,6 @@
       "openDate": "06/16/2026",
       "closeDate": "02/10/2027",
       "hash": "6834b3f424c3dd089ae5db0101a0e85bca57744b1cbe6339d110e92ab870f10b"
-    },
-    {
-      "id": "362755",
-      "number": "R26AS00349",
-      "title": "WaterSMART Cooperative Watershed Management Program",
-      "status": "posted",
-      "openDate": "06/10/2026",
-      "closeDate": "02/15/2028",
-      "hash": "ba25fb47a1a31bac55b95c6950fb88684230d1b1789d114988a7857604a99ef2"
     },
     {
       "id": "360008",
@@ -5664,15 +5538,6 @@
       "hash": "ba7202236d80009074ce73529914ebe06659607971ba5a55d235549b5e986453"
     },
     {
-      "id": "362395",
-      "number": "R26AS00034",
-      "title": "WaterSMART: Desalination Construction Projects",
-      "status": "posted",
-      "openDate": "05/14/2026",
-      "closeDate": "08/26/2027",
-      "hash": "77bd58c39286183ba177807523bfeb4f8050fa632f072597cafcd0a8039753f3"
-    },
-    {
       "id": "362454",
       "number": "RFA-AG-27-005",
       "title": "The NIA Genetics of Alzheimer's Disease Data Storage Site (NIAGADS)",
@@ -5725,15 +5590,6 @@
       "openDate": "05/20/2026",
       "closeDate": "12/31/2026",
       "hash": "b430d38a48063b9f3ed8baf2dffffc86276e24ac2e0d86b07cd854debc9083fb"
-    },
-    {
-      "id": "362396",
-      "number": "R26AS00079",
-      "title": "Title XVI Water Reclamation and Reuse Projects",
-      "status": "posted",
-      "openDate": "05/14/2026",
-      "closeDate": "08/26/2027",
-      "hash": "be1a565e07a8e30d9aeb130aeae499e9d49aa4bff93fe003104b9a3cfbb36a26"
     },
     {
       "id": "359892",
@@ -6229,24 +6085,6 @@
       "openDate": "08/14/2026",
       "closeDate": "",
       "hash": "7ae7e54624bd879d35d3aea3fc17fb14ce528e527cff94da21fd0f46aba9e91d"
-    },
-    {
-      "id": "362394",
-      "number": "R26AS00017",
-      "title": "WaterSMART Enhancing Water Resources Projects",
-      "status": "posted",
-      "openDate": "05/14/2026",
-      "closeDate": "09/08/2027",
-      "hash": "93d2047162825efc6bfd14111e2aba59413f937537200860e68454df2cacc73d"
-    },
-    {
-      "id": "363052",
-      "number": "RFA-DK-28-112",
-      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "hash": "7de6ddfab8b6fd1ce72982dfcb29c2126ac78c46e48893afde795eb3a34062f9"
     },
     {
       "id": "363107",
@@ -7077,15 +6915,6 @@
       "hash": "cb8a6249dc8bbc76937bb7b691b9d1e287d5d7f93624789699d6330e48671acb"
     },
     {
-      "id": "362957",
-      "number": "RFA-AI-28-006",
-      "title": "Clinical Data, Safety and Statistical Centers (CDSSC)",
-      "status": "forecasted",
-      "openDate": "06/24/2026",
-      "closeDate": "",
-      "hash": "5554d616f4ba882ef67cc8c354813e5dfc2fa02fd2bd1fcbefd3cf5fbe4c9ca4"
-    },
-    {
       "id": "362948",
       "number": "RFA-AI-28-018",
       "title": "Improved Drug Susceptibility Testing (DST) for Mycobacteria",
@@ -7606,33 +7435,6 @@
       "openDate": "08/05/2026",
       "closeDate": "",
       "hash": "9915b56e2a0de538014afe1d42b88ffc5df46dee54257d9b2055a7aa797c0c3b"
-    },
-    {
-      "id": "363384",
-      "number": "DFOP0018774",
-      "title": "TIP Office International Programs to Combat Human Trafficking Annual Program Statement",
-      "status": "posted",
-      "openDate": "07/29/2026",
-      "closeDate": "01/01/2099",
-      "hash": "41a68cbb28582a027c46a9604829d7a367aa3111f7d53a2173bc04599ccb668a"
-    },
-    {
-      "id": "363383",
-      "number": "DFOP0018775",
-      "title": "Child Protection Compact Annual Program Statement",
-      "status": "posted",
-      "openDate": "07/29/2026",
-      "closeDate": "01/01/2099",
-      "hash": "0b0651fdf8746d4bc59db26368f703604300e90b8b7cd48b4147be85e744c9fe"
-    },
-    {
-      "id": "363381",
-      "number": "DFOP0018770",
-      "title": "Program to End Modern Slavery Annual Program Statement",
-      "status": "posted",
-      "openDate": "07/29/2026",
-      "closeDate": "01/01/2099",
-      "hash": "622a43003f132b649e217d05d264d79ff08721fc30a98e6a795051903cbed58e"
     },
     {
       "id": "363126",
@@ -8175,15 +7977,6 @@
       "hash": "35d927f48be1ba7d5f1d80094c70309bf5487980fbb1b3182d89c58b3e65826d"
     },
     {
-      "id": "363749",
-      "number": "CDC-RFA-JG-27-0070",
-      "title": "Capacity Building for National Immunization Programs in the Eastern Mediterranean Region",
-      "status": "forecasted",
-      "openDate": "08/31/2026",
-      "closeDate": "",
-      "hash": "15033238d6838eb5220ab3a7258f3dec0b3f45382bff9182eb411848c377a3d8"
-    },
-    {
       "id": "360393",
       "number": "PAR-28-062",
       "title": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
@@ -8425,15 +8218,6 @@
       "openDate": "02/05/2026",
       "closeDate": "09/28/2027",
       "hash": "a1bbde85b82349b1e2dc085f2819d81aa7833d199fcfd031c3056030c50e6b1e"
-    },
-    {
-      "id": "362905",
-      "number": "HR001126S0011",
-      "title": "Information Processing Techniques Office Office-Wide",
-      "status": "posted",
-      "openDate": "06/22/2026",
-      "closeDate": "06/22/2027",
-      "hash": "9aa34dd5282fecba9f084dce6e891ece325cbf1fd6d7c00022c5c2e8ea49ef1e"
     },
     {
       "id": "340828",
@@ -9210,15 +8994,6 @@
       "hash": "d6c760f04bb53b93b17b75c8645e0b2d1c7b2976d9e814ecf720cb602f10570b"
     },
     {
-      "id": "363684",
-      "number": "26-516",
-      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
-      "status": "posted",
-      "openDate": "08/21/2026",
-      "closeDate": "10/27/2076",
-      "hash": "cccda55a492db9513ab14f822534edcc3f9be7ac70133c5c530e87a202df4366"
-    },
-    {
       "id": "361380",
       "number": "RFA-EB-28-004",
       "title": "NextTech: Translational Development of Next-Generation Diagnostic and Therapeutic Devices (R18 Clinical Trial Not Allowed)",
@@ -9523,15 +9298,6 @@
       "openDate": "10/30/2018",
       "closeDate": "",
       "hash": "996ce11e2592abcf43ba9f4a0d5bf211657f63dfe675940b2e66a0247385ef05"
-    },
-    {
-      "id": "364125",
-      "number": "EPA-I-R1-SNEP-2026A",
-      "title": "Southeast New England Program (SNEP) Innovative Restoration Grants",
-      "status": "posted",
-      "openDate": "10/20/2026",
-      "closeDate": "12/11/2026",
-      "hash": "48507d934c7257240e22ce20ce0cfb294c6afdcee3345fa51cac2ba235be4e8c"
     },
     {
       "id": "364127",
@@ -10155,15 +9921,6 @@
       "hash": "a3a392097b088883e07d33c4e1e26c9bcf2918edb231da3bed26cf8ad87a2394"
     },
     {
-      "id": "363591",
-      "number": "CDC-RFA-JG-27-0069",
-      "title": "Capacity Building for Global, Regional, and National Immunization Programs",
-      "status": "forecasted",
-      "openDate": "08/14/2026",
-      "closeDate": "",
-      "hash": "11cbd7af372f2a830405c52cb2cd3add4a33876f5fb056b673828349c1c7e44b"
-    },
-    {
       "id": "359325",
       "number": "23-589",
       "title": "Community Infrastructure for Research in Computer and Information Science and Engineering (CIRC)",
@@ -10614,15 +10371,6 @@
       "hash": "a796e08c8521da6e126c078139388f577abe20662153c196cca0920d0504c9fc"
     },
     {
-      "id": "324369",
-      "number": "PD-20-144Y",
-      "title": "Foundational Research in Robotics (FRR)",
-      "status": "posted",
-      "openDate": "02/12/2020",
-      "closeDate": "11/10/2076",
-      "hash": "05772e45347e6504e21494ebbef0e8d3b62b2864952720c35c97327b1a919933"
-    },
-    {
       "id": "364253",
       "number": "NEAPS2604",
       "title": "US-Greece &amp; US-UK Artist Exchange, FY 2027",
@@ -10747,15 +10495,6 @@
       "openDate": "04/21/2026",
       "closeDate": "",
       "hash": "0a32fd80b8323eb0698793e11019ae7c6016a6cb7343b34b69e1be2c394781e4"
-    },
-    {
-      "id": "364243",
-      "number": "27-500",
-      "title": "Major Research Instrumentation Program: (MRI)",
-      "status": "posted",
-      "openDate": "11/06/2026",
-      "closeDate": "01/29/2027",
-      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
     },
     {
       "id": "364294",
@@ -10900,15 +10639,6 @@
       "openDate": "11/17/2026",
       "closeDate": "12/30/2026",
       "hash": "34a5eb723f8d373ab048b29eff4406bbc30c9ca5eb0dd4d9e23972c38abde5db"
-    },
-    {
-      "id": "364240",
-      "number": "DFOP0019913",
-      "title": "Strengthening Moldova&rsquo;s Energy and Trade Security",
-      "status": "posted",
-      "openDate": "11/06/2026",
-      "closeDate": "12/06/2026",
-      "hash": "db0e8e1f04bac5fa4d303556b4a2a3f169f57a794f045e57dc1f7206c84ccdd9"
     },
     {
       "id": "364277",
@@ -11424,15 +11154,6 @@
       "hash": "b7fa5bbf1e39d5e7c30a3cd4466f951169fbe5397b3a35955c4c504c6d06a36b"
     },
     {
-      "id": "364301",
-      "number": "USDA-FAS-10627-0700-25-26-P",
-      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
-      "status": "posted",
-      "openDate": "11/23/2026",
-      "closeDate": "01/07/2027",
-      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
-    },
-    {
       "id": "364302",
       "number": "NNH25ZDA001N-HFORT",
       "title": "ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology",
@@ -11467,15 +11188,6 @@
       "openDate": "11/24/2026",
       "closeDate": "01/14/2027",
       "hash": "751445a2aa07a251b9206d2c11d8438bf4226c0e41b8a137e7afe7e6381d9bdc"
-    },
-    {
-      "id": "364008",
-      "number": "W911NF-27-R-A001",
-      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "12/17/2026",
-      "hash": "93a95675be559b2e0489ce3160dc3e18dea6466d473482abcdac443d45d853c8"
     },
     {
       "id": "363829",
@@ -12009,15 +11721,6 @@
       "hash": "850bd5131f3d9c641f9bb085e37ed6a7ef46b1ee0949cee5b60d459157e362c7"
     },
     {
-      "id": "359656",
-      "number": "PAR-26-138",
-      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "02/05/2026",
-      "closeDate": "01/26/2027",
-      "hash": "e6c4bac55c5ed3b3962168293d6c599a51832acb1e060c69e72cc018130600df"
-    },
-    {
       "id": "364347",
       "number": "27-504",
       "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
@@ -12081,6 +11784,159 @@
       "hash": "0b6b2381d19aead858018258519cc83edd8acdc10b7520fa24280e3a0257b30d"
     },
     {
+      "id": "361205",
+      "number": "RFA-DA-28-014",
+      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "10/13/2028",
+      "hash": "77ae87d73841871bdacf8028745db1d2f1e80602e9d2b05d88b4f441889d3a78"
+    },
+    {
+      "id": "362313",
+      "number": "RFA-DA-28-015",
+      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/09/2027",
+      "hash": "de0ee68974e67a71229fff3ab9f58eea25229a8e70d8ee35ad3b7cb3626bb59a"
+    },
+    {
+      "id": "359073",
+      "number": "PAR-28-102",
+      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "10/15/2029",
+      "hash": "e4e174dbf83fcb46d9dd2fbc0703e5616fbb87d0a3231b186c707da5c7b00e3c"
+    },
+    {
+      "id": "363384",
+      "number": "DFOP0018774",
+      "title": "TIP Office International Programs to Combat Human Trafficking Annual Program Statement",
+      "status": "posted",
+      "openDate": "07/29/2026",
+      "closeDate": "01/01/2099",
+      "hash": "41a68cbb28582a027c46a9604829d7a367aa3111f7d53a2173bc04599ccb668a"
+    },
+    {
+      "id": "363383",
+      "number": "DFOP0018775",
+      "title": "Child Protection Compact Annual Program Statement",
+      "status": "posted",
+      "openDate": "07/29/2026",
+      "closeDate": "01/01/2099",
+      "hash": "0b0651fdf8746d4bc59db26368f703604300e90b8b7cd48b4147be85e744c9fe"
+    },
+    {
+      "id": "362276",
+      "number": "PAR-28-069",
+      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/15/2029",
+      "hash": "6dc42d36375013d5a897bc0704f17bb4cd49163758279233476f78e71a34d723"
+    },
+    {
+      "id": "363381",
+      "number": "DFOP0018770",
+      "title": "Program to End Modern Slavery Annual Program Statement",
+      "status": "posted",
+      "openDate": "07/29/2026",
+      "closeDate": "01/01/2099",
+      "hash": "622a43003f132b649e217d05d264d79ff08721fc30a98e6a795051903cbed58e"
+    },
+    {
+      "id": "364351",
+      "number": "F27AS00018",
+      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "03/13/2027",
+      "hash": "24987ed7aadec0caa2f3453baf8a7e91538e518d7fa09c42eb1fb4ca0c1a68d8"
+    },
+    {
+      "id": "363591",
+      "number": "CDC-RFA-JG-27-0069",
+      "title": "Capacity Building for Global, Regional, and National Immunization Programs",
+      "status": "forecasted",
+      "openDate": "08/14/2026",
+      "closeDate": "",
+      "hash": "11cbd7af372f2a830405c52cb2cd3add4a33876f5fb056b673828349c1c7e44b"
+    },
+    {
+      "id": "363749",
+      "number": "CDC-RFA-JG-27-0070",
+      "title": "Capacity Building for National Immunization Programs in the Eastern Mediterranean Region",
+      "status": "forecasted",
+      "openDate": "08/31/2026",
+      "closeDate": "",
+      "hash": "15033238d6838eb5220ab3a7258f3dec0b3f45382bff9182eb411848c377a3d8"
+    },
+    {
+      "id": "363052",
+      "number": "RFA-DK-28-112",
+      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "05/30/2030",
+      "hash": "3b57985173c351af3fc8751f17055e1770b08b24abeb6751882e9efde5831fbd"
+    },
+    {
+      "id": "360385",
+      "number": "RFA-NS-28-017",
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "09/28/2028",
+      "hash": "890817226e19b69f7bf5da71044b5824aa04166ecf6b25bfc20c3b2f58858cea"
+    },
+    {
+      "id": "362957",
+      "number": "RFA-AI-28-006",
+      "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "06/17/2027",
+      "hash": "b8d4bf7956c91c6fbd013a0d9a3d4789514d2986268374beb4cfbd64c32ec778"
+    },
+    {
+      "id": "362905",
+      "number": "HR001126S0011",
+      "title": "Information Processing Techniques Office Office-Wide",
+      "status": "posted",
+      "openDate": "06/22/2026",
+      "closeDate": "06/22/2027",
+      "hash": "9aa34dd5282fecba9f084dce6e891ece325cbf1fd6d7c00022c5c2e8ea49ef1e"
+    },
+    {
+      "id": "362802",
+      "number": "USDA-NIFA-OP-011980",
+      "title": "Research Facilities Act Program",
+      "status": "posted",
+      "openDate": "06/15/2026",
+      "closeDate": "12/08/2026",
+      "hash": "847b8fb3b02682bae23c324bfbba1c826bb16f999c7d9e44c563b7ec0959cc54"
+    },
+    {
+      "id": "363684",
+      "number": "26-516",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+      "status": "posted",
+      "openDate": "08/21/2026",
+      "closeDate": "12/07/2076",
+      "hash": "253461fd48cdbdf24ad4fa326bfc76649b9f670d90ac346ac23e32a415f2aef4"
+    },
+    {
+      "id": "364352",
+      "number": "O-OJJDP-2026-172836",
+      "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "12/16/2026",
+      "hash": "eae0d396309edb4f7e5eacf85cc77845fd26555b2dc81d989647861b0e501b3f"
+    },
+    {
       "id": "364134",
       "number": "HHS-2027-ACF-ORR-ZU-0045",
       "title": "Residential Services for Unaccompanied Alien Children",
@@ -12108,6 +11964,69 @@
       "hash": "8cdbe5584718af58aa9cd3f3a958b0024458d0c86f6d096875aa8906e4ed9e62"
     },
     {
+      "id": "360622",
+      "number": "RFA-DK-28-215",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "hash": "1452c5fc50cfd2d7a17b24a52822309e9d3b8fb8df6dac256c6619c5d61f94c2"
+    },
+    {
+      "id": "360621",
+      "number": "RFA-DK-28-212",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "03/05/2027",
+      "hash": "a45861d09e5774337bac1327c5cc2058e8bfaad890b6f29dc2c2accb1475080d"
+    },
+    {
+      "id": "363861",
+      "number": "RFA-ES-27-009",
+      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "58024c0e9fca7ad8b94c76bfc9c809b552f7f1f0d561981917eb6eee7cdeefac"
+    },
+    {
+      "id": "364301",
+      "number": "USDA-FAS-10627-0700-25-26-P",
+      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
+      "status": "posted",
+      "openDate": "11/23/2026",
+      "closeDate": "01/07/2027",
+      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
+    },
+    {
+      "id": "364125",
+      "number": "EPA-I-R1-SNEP-2026A",
+      "title": "Southeast New England Program (SNEP) Innovative Restoration Grants",
+      "status": "posted",
+      "openDate": "10/20/2026",
+      "closeDate": "12/11/2026",
+      "hash": "48507d934c7257240e22ce20ce0cfb294c6afdcee3345fa51cac2ba235be4e8c"
+    },
+    {
+      "id": "364349",
+      "number": "RFA-HG-28-009",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+      "status": "forecasted",
+      "openDate": "12/07/2026",
+      "closeDate": "",
+      "hash": "367a6d2cdd8ec244dca0f4e05b65c12318b287436c1293e0c0b031ecfa5336b5"
+    },
+    {
+      "id": "364350",
+      "number": "RFA-HG-28-010",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "12/07/2026",
+      "closeDate": "",
+      "hash": "a21403abe75850a4388c01342a8f23087a31a3405fe4d1086e787fcd1c693119"
+    },
+    {
       "id": "364173",
       "number": "TI-27-006",
       "title": "First Responders-Comprehensive Addiction and Recovery Act",
@@ -12126,13 +12045,121 @@
       "hash": "d613168dfd35abbeba611c280b4a988a9550e6172423ae30f0d519c6c2d3ef24"
     },
     {
-      "id": "363861",
-      "number": "RFA-ES-27-009",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "id": "362395",
+      "number": "R26AS00034",
+      "title": "WaterSMART: Desalination Construction Projects",
       "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/03/2027",
-      "hash": "58024c0e9fca7ad8b94c76bfc9c809b552f7f1f0d561981917eb6eee7cdeefac"
+      "openDate": "05/14/2026",
+      "closeDate": "08/26/2027",
+      "hash": "77bd58c39286183ba177807523bfeb4f8050fa632f072597cafcd0a8039753f3"
+    },
+    {
+      "id": "362394",
+      "number": "R26AS00017",
+      "title": "WaterSMART Enhancing Water Resources Projects",
+      "status": "posted",
+      "openDate": "05/14/2026",
+      "closeDate": "09/08/2027",
+      "hash": "93d2047162825efc6bfd14111e2aba59413f937537200860e68454df2cacc73d"
+    },
+    {
+      "id": "361452",
+      "number": "RFA-NS-28-015",
+      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/19/2027",
+      "hash": "7b8f2cd68b9d1ac483004cf8f1efb3754fea2578afc8324e103aaa137021f967"
+    },
+    {
+      "id": "362396",
+      "number": "R26AS00079",
+      "title": "Title XVI Water Reclamation and Reuse Projects",
+      "status": "posted",
+      "openDate": "05/14/2026",
+      "closeDate": "08/26/2027",
+      "hash": "be1a565e07a8e30d9aeb130aeae499e9d49aa4bff93fe003104b9a3cfbb36a26"
+    },
+    {
+      "id": "362755",
+      "number": "R26AS00349",
+      "title": "WaterSMART Cooperative Watershed Management Program",
+      "status": "posted",
+      "openDate": "06/10/2026",
+      "closeDate": "02/15/2028",
+      "hash": "ba25fb47a1a31bac55b95c6950fb88684230d1b1789d114988a7857604a99ef2"
+    },
+    {
+      "id": "359732",
+      "number": "PAR-27-082",
+      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "05/07/2026",
+      "closeDate": "12/07/2026",
+      "hash": "1038a0d3ea1c165318e28ba0fc1bc5c4bdcd194aa05584e3a6f420e5c1ecc7a3"
+    },
+    {
+      "id": "361451",
+      "number": "RFA-NS-28-018",
+      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "10/21/2027",
+      "hash": "1abfef27a5286ec6fbd4eea55ac132571041a9df6ce853c90b38c784ab213f3f"
+    },
+    {
+      "id": "358821",
+      "number": "RFA-AA-28-005",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "hash": "073b8100cf9bc8d8f88ac96c4f8cc8eeb5b173586a647ea379e3fc79beaa58c2"
+    },
+    {
+      "id": "358827",
+      "number": "RFA-AA-28-007",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "hash": "c6bf5db49bb9c4177dedbd7aab594211a1dc09381d3434b56e1b3896017baffc"
+    },
+    {
+      "id": "358826",
+      "number": "RFA-AA-28-006",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/07/2026",
+      "closeDate": "02/10/2027",
+      "hash": "b7f82095850b45f54a8b45bee8af2922a41d1978b37a021d66c53f86db2d9ce1"
+    },
+    {
+      "id": "364243",
+      "number": "27-500",
+      "title": "Major Research Instrumentation Program: (MRI)",
+      "status": "posted",
+      "openDate": "11/06/2026",
+      "closeDate": "01/29/2027",
+      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
+    },
+    {
+      "id": "324369",
+      "number": "PD-20-144Y",
+      "title": "Foundational Research in Robotics (FRR)",
+      "status": "posted",
+      "openDate": "02/12/2020",
+      "closeDate": "",
+      "hash": "19eecb0c924c50c51db29d650ec229569c3f4219265e1a2d9069b9de339adf6b"
+    },
+    {
+      "id": "364008",
+      "number": "W911NF-27-R-A001",
+      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
+      "status": "posted",
+      "openDate": "09/30/2026",
+      "closeDate": "12/17/2026",
+      "hash": "93a95675be559b2e0489ce3160dc3e18dea6466d473482abcdac443d45d853c8"
     }
   ]
 }
