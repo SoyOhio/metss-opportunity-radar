@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T21:59:50.195Z",
-  "inventoryCheckedAt": "2026-12-08T21:59:46.440Z",
+  "generatedAt": "2026-12-10T00:58:38.815Z",
+  "inventoryCheckedAt": "2026-12-10T00:58:34.913Z",
   "screeningSnapshotAt": "2026-09-06T14:31:26.709Z",
   "screeningCriteriaVersion": "metss-corporation-v2",
-  "currentActiveSourceRecords": 1335,
-  "historicalSourceRecords": 2659,
+  "currentActiveSourceRecords": 1333,
+  "historicalSourceRecords": 2663,
   "previouslyScreenedSnapshotRecords": 1586,
-  "currentRecordsCoveredBySnapshot": 529,
-  "currentRecordsRequiringScreening": 806,
-  "newRecordsRequiringScreening": 243,
-  "changedRecordsRequiringScreening": 563,
+  "currentRecordsCoveredBySnapshot": 534,
+  "currentRecordsRequiringScreening": 799,
+  "newRecordsRequiringScreening": 244,
+  "changedRecordsRequiringScreening": 555,
   "publishedMetssMatches": 5,
   "historicalOpportunityNumberReuses": [
     [
