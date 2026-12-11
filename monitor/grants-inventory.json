@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T00:58:34.913Z",
-  "hitCount": 1333,
+  "updatedAt": "2026-12-11T03:38:35.630Z",
+  "hitCount": 1339,
   "records": [
     {
       "id": "355824",
@@ -3063,24 +3063,6 @@
       "hash": "e939099a4c30fd8badadf864fcfbbcf31004afcb098be51e13a422b3d213b0cd"
     },
     {
-      "id": "360893",
-      "number": "RFA-AG-26-021",
-      "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias",
-      "status": "forecasted",
-      "openDate": "11/20/2025",
-      "closeDate": "",
-      "hash": "a8073bab7803fbc211760fa16f8ebb1cb4f0c70416bc5f1d1c5af703e309e143"
-    },
-    {
-      "id": "360894",
-      "number": "RFA-AG-26-018",
-      "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias",
-      "status": "forecasted",
-      "openDate": "11/20/2025",
-      "closeDate": "",
-      "hash": "20f6675b6a4bcd06f9b9b7d04e64247a633f76418e2b691191a0021e004ac748"
-    },
-    {
       "id": "360258",
       "number": "FA238424S2233",
       "title": "Continuing Human Enabling Enhancing Restoring and Sustaining",
@@ -3214,15 +3196,6 @@
       "openDate": "11/14/2024",
       "closeDate": "04/20/2027",
       "hash": "1c4807841272567a3b0e3d888c08f8c065401221a83e751e31e668d3e8e2872a"
-    },
-    {
-      "id": "360546",
-      "number": "RFA-OD-26-006",
-      "title": "High-Priority Research in Tobacco Regulatory Science (Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "09/09/2025",
-      "closeDate": "",
-      "hash": "aaf5e98fdeec603374e5ad4cef72a6a47479f5fceda1a0b3164c70bdf379eece"
     },
     {
       "id": "358937",
@@ -4231,15 +4204,6 @@
       "openDate": "12/08/2025",
       "closeDate": "03/06/2027",
       "hash": "5ffaaced9315e04852dd2bab5c0f84619857f865c2a9ca26c14fd8c41cf8b2da"
-    },
-    {
-      "id": "360954",
-      "number": "NNH26ZTR001N",
-      "title": "Space Technology Research, Development, Demonstration, and Infusion (SpaceTech REDDI-2026)",
-      "status": "posted",
-      "openDate": "12/09/2025",
-      "closeDate": "",
-      "hash": "b021216a66d34e08815fb83fae0f7f7bce4490583d22ac38fe3afbadbddc310e"
     },
     {
       "id": "360634",
@@ -5457,15 +5421,6 @@
       "hash": "c1778709e7794460a85374f465eaf6b8ff37a6ae478646621823eb2765433adc"
     },
     {
-      "id": "362025",
-      "number": "PAR-28-009",
-      "title": "A Holistic Approach to Study Non-Addictive Natural Products for Pain Management",
-      "status": "forecasted",
-      "openDate": "04/22/2026",
-      "closeDate": "",
-      "hash": "2627fef332bf692717937b81871e401b93b5ac084bed63a6b68233c8d5628c4f"
-    },
-    {
       "id": "362034",
       "number": "NOAA-NMFS-AK-2026-33268",
       "title": "2026 Alaska Marine Education and Training Mini-Grant Program",
@@ -6420,24 +6375,6 @@
       "hash": "f4262536abae3408ebce307b8d5960033ee7e83c74bce21bc3dc0e9b26864850"
     },
     {
-      "id": "363160",
-      "number": "HRSA-27-063",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-      "status": "forecasted",
-      "openDate": "07/13/2026",
-      "closeDate": "",
-      "hash": "dfc8d0dc6afb431ef17502ec1104643e9ae0e017f562f699f70104a3c2497aad"
-    },
-    {
-      "id": "363275",
-      "number": "HRSA-27-064",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
-      "status": "forecasted",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "hash": "94291a3b270689e55e15c462bf194d0dcced2679915c5ff5cab4079c91492ce1"
-    },
-    {
       "id": "359701",
       "number": "PAR-26-106",
       "title": "Development of Collaborative Research Facilities or Research-Resource Facilities (C06 Clinical Trial Not Allowed)",
@@ -6499,15 +6436,6 @@
       "openDate": "08/10/2026",
       "closeDate": "04/05/2027",
       "hash": "49936e61085d5593abe9815543b4b9bb318ed0e65624123dabad810314b8a6bd"
-    },
-    {
-      "id": "363880",
-      "number": "20261209-EDK-EDU",
-      "title": "Landmarks of History and Culture and Summer Institutes",
-      "status": "posted",
-      "openDate": "09/17/2026",
-      "closeDate": "12/09/2026",
-      "hash": "353e8bcd577f7201f2b79ddeb80a11bd067bc0991a2cca95d4a2d14e7debe2be"
     },
     {
       "id": "363715",
@@ -6753,15 +6681,6 @@
       "hash": "c6ae7cf5ee683a8ed553bf27bd4bee2c8a02b447aeab9958eeb2311f8a596403"
     },
     {
-      "id": "363971",
-      "number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
-      "title": "Field Initiated Projects Program (Development)",
-      "status": "forecasted",
-      "openDate": "09/25/2026",
-      "closeDate": "",
-      "hash": "efffb4a8d5f62c722eda17a97e9667bc3429a216a6492de7d2ae432ff6267aaf"
-    },
-    {
       "id": "363958",
       "number": "NOAA-NOS-NCCOS-2026-32934",
       "title": "Advancing coastal flood protection through public-private partnerships, innovative insurance products, and improved sediment management.",
@@ -6769,15 +6688,6 @@
       "openDate": "09/25/2026",
       "closeDate": "02/12/2027",
       "hash": "f86bbbbcdb2a39098934e5a65eee2ecbcf9ec402a1a7efed30c1ba6c74412897"
-    },
-    {
-      "id": "363972",
-      "number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
-      "title": "Field Initiated Projects Program (Research)",
-      "status": "forecasted",
-      "openDate": "09/25/2026",
-      "closeDate": "",
-      "hash": "20d3db447dc4f7b22fee089d69760c70f46a92829ff457b9320bead2d4aec833"
     },
     {
       "id": "363973",
@@ -7021,1833 +6931,6 @@
       "openDate": "06/25/2026",
       "closeDate": "07/01/2028",
       "hash": "d491841af4254f5f0a5635c5c06066cd4900590cd1dd410627e4aead79360707"
-    },
-    {
-      "id": "343653",
-      "number": "W81XWH-22-DHAPP",
-      "title": "Department of Defense HIV/AIDS Prevention Program",
-      "status": "posted",
-      "openDate": "09/19/2022",
-      "closeDate": "09/18/2027",
-      "hash": "b4becae8e366fdc271bbfd88568452a636e4eec7ac4db98ffcf4e2b73ffaf579"
-    },
-    {
-      "id": "363142",
-      "number": "CDC-RFA-PS-27-0011",
-      "title": "National Viral Hepatitis Education, Awareness, and Capacity Building for Communities and Providers",
-      "status": "forecasted",
-      "openDate": "07/09/2026",
-      "closeDate": "",
-      "hash": "d201285078b0e5b5854246aa5c3f5b3dcdd8b79731bbc28743c2d5db5d9e7db1"
-    },
-    {
-      "id": "363153",
-      "number": "CDC-RFA-CK-27-0046",
-      "title": "Continuing Enhanced National Surveillance for Prion Diseases in the United States",
-      "status": "forecasted",
-      "openDate": "07/10/2026",
-      "closeDate": "",
-      "hash": "fc3bf0e55f110f509935818ed5a108aab52c6d87f4ff9fb8a8e11130fe149cde"
-    },
-    {
-      "id": "363059",
-      "number": "RFA-CE-27-019",
-      "title": "New Investigator Grants to Conduct Research to Prevent Interpersonal Violence and Suicide Among Children and Adolescents (K01)",
-      "status": "forecasted",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "hash": "741263db2b1b47d3e856cc4ab2b7e648b1897fa9e3504ffb0b22dcfc6352c33f"
-    },
-    {
-      "id": "363168",
-      "number": "RFA-CA-28-002",
-      "title": "Advanced Development and Validation of Emerging Technologies for Basic and Clinical Cancer Research (R33 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/14/2026",
-      "closeDate": "",
-      "hash": "29dfc3eeb8f957d36f8320f426a83923a3cc14d46837d8738e65e68944f3e00c"
-    },
-    {
-      "id": "363169",
-      "number": "RFA-CA-28-001",
-      "title": "Early-Stage Innovative Technology Development for Basic and Clinical Cancer Research (R61 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/14/2026",
-      "closeDate": "",
-      "hash": "ea841438b5f66a3371fc98f4b4f60791156dff51fcf230c1b6e56801b23d50c6"
-    },
-    {
-      "id": "363166",
-      "number": "HRSA-27-069",
-      "title": "Ryan White HIV/AIDS Program Part C Capacity Development Program",
-      "status": "forecasted",
-      "openDate": "07/13/2026",
-      "closeDate": "",
-      "hash": "5ba156f7c56e44f4c53c4e02cc5b525a090639724930595b69d8341a1f1c319f"
-    },
-    {
-      "id": "363148",
-      "number": "PDR-2600-DC-0079",
-      "title": "Eviction Protection Grant Program",
-      "status": "forecasted",
-      "openDate": "07/10/2026",
-      "closeDate": "",
-      "hash": "ff907f1c7352959d563a64d585fc84b06f0dc7d813853bc9d8c9cdddb8518666"
-    },
-    {
-      "id": "363151",
-      "number": "DHS-26-MT-144-000-99",
-      "title": "Fiscal Year 2026 Flood Mitigation Assistance Swift Current",
-      "status": "posted",
-      "openDate": "07/14/2026",
-      "closeDate": "01/31/2028",
-      "hash": "b9267cf4a9f9e47377bf15c2d8019edeff625a577e7ddf9d605917cc831cb230"
-    },
-    {
-      "id": "363049",
-      "number": "PAR-28-039",
-      "title": "Digital Health Technology and Reciprocal Innovation to Improve Clinical and Public Health Outcomes",
-      "status": "forecasted",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "hash": "8b2cae4a444f88815d018a25fd1514ba4ed69a7d18693438b48d97a0c7a9182a"
-    },
-    {
-      "id": "363036",
-      "number": "RFA-DK-28-312",
-      "title": "KUH P30 Resource Core Center (P30 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/01/2026",
-      "closeDate": "",
-      "hash": "11ff33bdc92d93cd27820fbeab9632eeb95be121cea5bdce84015858632928a9"
-    },
-    {
-      "id": "363039",
-      "number": "RFA-DK-28-313",
-      "title": "KUH U24 Center Coordinating Hub (U24 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/01/2026",
-      "closeDate": "",
-      "hash": "7a4d94cebbdd9a34d587aecaec6e77804d7f7798d74523b47284f2ff6257e857"
-    },
-    {
-      "id": "363050",
-      "number": "PAR-28-040",
-      "title": "International Research Scientist Development Award (IRSDA)",
-      "status": "forecasted",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "hash": "25622d69b67e0c5937e61e56ba5c339fd972727a3d067bf792760617b810d8c9"
-    },
-    {
-      "id": "363210",
-      "number": "RFA-HD-28-003",
-      "title": "Elucidation and Validation of the role of Transporters in the Placenta, Lactating Mammary Gland, Developing Gut, and Blood Brain Barrier",
-      "status": "forecasted",
-      "openDate": "07/16/2026",
-      "closeDate": "",
-      "hash": "2285a265e912d932c8a19724dca99bf1fb7bac81d9031d0ce3a79d57b62f894f"
-    },
-    {
-      "id": "363204",
-      "number": "PAR-28-045",
-      "title": "Opportunities for Collaborative Research with the NIH Intramural Research Program (U01 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/16/2026",
-      "closeDate": "",
-      "hash": "6204931c528d31c44310dea5978951b3488945a13ff3bafbfa84710b0d3f5d36"
-    },
-    {
-      "id": "363217",
-      "number": "RFA-MD-27-001",
-      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/16/2026",
-      "closeDate": "",
-      "hash": "ce4bdd6aaa98dbacaacbaa030a25ad518ee727a5f12f97d9929de18df04d7f56"
-    },
-    {
-      "id": "357807",
-      "number": "PA-25-304",
-      "title": "NIH Exploratory/Developmental Research Project Grant (Parent R21 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "12/18/2024",
-      "closeDate": "01/07/2028",
-      "hash": "0f45fc7fc963087fd3cf22bf42076c40ec84c3b2ea886196243395be2a5b5fe6"
-    },
-    {
-      "id": "362077",
-      "number": "CPD-2600-DC-0099",
-      "title": "Preservation and Reinvestment Initiative for Community Enhancement (PRICE)",
-      "status": "forecasted",
-      "openDate": "04/27/2026",
-      "closeDate": "",
-      "hash": "b63d14c798bbeb27227e3edfab385d0ba9e7437d5c87435d0660088692624442"
-    },
-    {
-      "id": "363277",
-      "number": "HRSA-27-044",
-      "title": "Telehealth Nutrition Services Network Grant Program",
-      "status": "forecasted",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "hash": "a7b55222334e5543bec4fa697d2d43d45a1092ae90ba5314a9d863959c79202c"
-    },
-    {
-      "id": "362574",
-      "number": "PAR-28-024",
-      "title": "Single Source: Institutional Development Award (IDeA) Clinical Research Resource Center (I-CRRC)",
-      "status": "forecasted",
-      "openDate": "05/27/2026",
-      "closeDate": "",
-      "hash": "da42361073fa54f0e66724800b53d54ed088ab17fedad032f206ac752b7d1b89"
-    },
-    {
-      "id": "363274",
-      "number": "HRSA-27-055",
-      "title": "Chronic Care Telehealth Centers of Excellence Program",
-      "status": "forecasted",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "hash": "24c7e2f898a21b10692437a9afb5619ca18e05e79eb9cc8260c07b2a196f3ead"
-    },
-    {
-      "id": "363272",
-      "number": "HRSA-27-062",
-      "title": "Centers of Excellence (COE)",
-      "status": "forecasted",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "hash": "4d2eb2b384a7b202adb7f05f20acd5c08970bf15d158c37529bf327336aa85df"
-    },
-    {
-      "id": "363291",
-      "number": "RFA-OH-27-042",
-      "title": "NIOSH Support for Conferences and Scientific Meetings (U13 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/22/2026",
-      "closeDate": "",
-      "hash": "9581e45edfb672ee98f1638264ba848e7e45528b87578d3440b68476b2c22fbc"
-    },
-    {
-      "id": "363412",
-      "number": "HRSA-27-038",
-      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
-    },
-    {
-      "id": "363413",
-      "number": "HRSA-27-057",
-      "title": "Family-to-Family Health Information Centers (F2F HIC)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "1b8bc3b839cb6b42e502c207580b4108302e9b4ae6d6c082839672a569ef1a19"
-    },
-    {
-      "id": "363410",
-      "number": "HRSA-27-034",
-      "title": "Leadership Education in Adolescent Health (LEAH)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "dae6ba0460bdd71f53188ea5eeab65a6e8ceb45b5b1ac648e7425da002b2a620"
-    },
-    {
-      "id": "363411",
-      "number": "HRSA-27-036",
-      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "7bf3809892941a32e3aad7f520908e092b4511db2644290bd9a1fded411d6fa9"
-    },
-    {
-      "id": "363416",
-      "number": "CDC-RFA-TO-23-00010101SUPP27",
-      "title": "Strengthening Public Health Systems and Services in Indian Country",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "e32bb85a2d818816c14fdaa51206f87f973bec9d742dcb681e312ccdf9025fe5"
-    },
-    {
-      "id": "363415",
-      "number": "HRSA-27-068",
-      "title": "Ryan White HIV/AIDS Program Part D - Women, Infants, Children and Youth Grant Supplemental Funding",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "2430ac25fcdd23d3ebe493aa4cf0d11c7abd965a2dd3e6cae090e77a040c313b"
-    },
-    {
-      "id": "363414",
-      "number": "HRSA-27-078",
-      "title": "Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "1905f6ca17c1ceb30d4f75fefe03c8a1a51ae5d81c0ae7ac6bc6083b87c30fb8"
-    },
-    {
-      "id": "363242",
-      "number": "DOT-HASS-FY26-DIIG",
-      "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
-      "status": "forecasted",
-      "openDate": "07/20/2026",
-      "closeDate": "",
-      "hash": "eac13aac4a6fbd836f21b209fbd7e62ce4909437ef7a20a82662e5d79ee20b5e"
-    },
-    {
-      "id": "363398",
-      "number": "CDC-RFA-CE-27-0039",
-      "title": "Core State Injury Prevention Program (Core SIPP)",
-      "status": "forecasted",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "hash": "53bd618b8ca0b15ffb4024094644eeab263c77d2d72927e363237c4aaba8799c"
-    },
-    {
-      "id": "363069",
-      "number": "VA-NCA-VLGP-FY2027",
-      "title": "Veterans Legacy Grants Program",
-      "status": "forecasted",
-      "openDate": "07/06/2026",
-      "closeDate": "",
-      "hash": "47151aece91f59164e1ba4f7f1483c0508b4e6dec4c6aa0d1b15357b0c925af5"
-    },
-    {
-      "id": "363342",
-      "number": "RFA-IP-27-035",
-      "title": "Expanded Surveillance for Pediatric Infectious Diseases",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "6c296b0dee0ffc41602eeb6ee5807ce7a7cbf4ee59f6643cba6dcb712537e49d"
-    },
-    {
-      "id": "363332",
-      "number": "RFA-CK-27-106",
-      "title": "Early Detection, Response, and Control of Global Rabies Outbreaks and Associated Threats to America's Dog-Rabies Free Status",
-      "status": "forecasted",
-      "openDate": "07/27/2026",
-      "closeDate": "",
-      "hash": "979c6bcf11d75bdae2ccd3dcefff217d6abeff2db036a128d59b5e67d7a8ffbe"
-    },
-    {
-      "id": "349586",
-      "number": "HT9425-23-S-SOC1",
-      "title": "BROAD AGENCY ANNOUNCEMENT (BAA) for Extramural Biomedical and Human Performance Research and Development Department of Defense",
-      "status": "posted",
-      "openDate": "07/27/2023",
-      "closeDate": "07/31/2028",
-      "hash": "562f74428d2eefd6c4826241f2a7f8767ce2a0446bc72756b33a63a061cbac99"
-    },
-    {
-      "id": "363391",
-      "number": "PAR-28-037",
-      "title": "Investigator-Focused Award (Parent R35)",
-      "status": "forecasted",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "hash": "2694eba1fd5c55411a86bbbf606c225c41ea227e8219f3fe9c6127d1527d6d8b"
-    },
-    {
-      "id": "363389",
-      "number": "CDC-RFA-PS-27-0061",
-      "title": "Demonstration Projects for Whole-Person Health Models for Women Living with HIV in the South",
-      "status": "forecasted",
-      "openDate": "07/29/2026",
-      "closeDate": "",
-      "hash": "cdd291ec5db9accbdfef0b248477593868f2f51b827db8bedf1c76880a5973c4"
-    },
-    {
-      "id": "363454",
-      "number": "RFA-DK-28-115",
-      "title": "Single Source Competition for Continuation of Understanding and Targeting the Pathophysiology of Youth-Onset Type 2 Diabetes Clinical Centers (U01 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "08/04/2026",
-      "closeDate": "",
-      "hash": "0dd8ee9d67dfd291f0079792c5a78b9b17e61b56b6a6001b6a6b236f42c85415"
-    },
-    {
-      "id": "363473",
-      "number": "RFA-RM-28-005",
-      "title": "RNomics Technology Enhancement Centers",
-      "status": "forecasted",
-      "openDate": "08/05/2026",
-      "closeDate": "",
-      "hash": "9915b56e2a0de538014afe1d42b88ffc5df46dee54257d9b2055a7aa797c0c3b"
-    },
-    {
-      "id": "363126",
-      "number": "RFA-OD-28-001",
-      "title": "Tobacco Centers of Regulatory Science (TCORS) (Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/09/2026",
-      "closeDate": "",
-      "hash": "d02a6f78911a9aba8acf887034f94ce74d6cab2d20e8c251694aaef7ec3e538a"
-    },
-    {
-      "id": "359996",
-      "number": "NNH25ZDA001N-RRNES",
-      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
-      "status": "posted",
-      "openDate": "07/11/2025",
-      "closeDate": "12/31/2026",
-      "hash": "b4b12d2510e755263d6127e821f4d2ab8ac52fa36d90c533c20572ad87636588"
-    },
-    {
-      "id": "363054",
-      "number": "RFA-OH-27-031",
-      "title": "World Trade Center Health Program Mentored Research Scientist Career Development Award (K01)",
-      "status": "forecasted",
-      "openDate": "07/02/2026",
-      "closeDate": "",
-      "hash": "1eb16e0c6182f14d9a59e68c1b46c401a879db1b5a4b4ec4361d4123c64b0d36"
-    },
-    {
-      "id": "363167",
-      "number": "HRSA-27-079",
-      "title": "Ryan White HIV/AIDS Program (RWHAP) Integrated HIV/AIDS Planning Resource Allocation Cooperative Agreement",
-      "status": "forecasted",
-      "openDate": "07/13/2026",
-      "closeDate": "",
-      "hash": "a702648c2a6db5a3ab3ca5336309a8f2b50c2d9452be4cd00af94e560f8efb74"
-    },
-    {
-      "id": "363163",
-      "number": "HRSA-27-070",
-      "title": "Ryan White HIV/AIDS Program Part B States/Territories Supplemental Grant Program",
-      "status": "forecasted",
-      "openDate": "07/13/2026",
-      "closeDate": "",
-      "hash": "7127ff12d73b4b7a4e058262a82952a02c97beb0ac7e05b6053fde163987ce80"
-    },
-    {
-      "id": "362996",
-      "number": "RFA-ES-27-003",
-      "title": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "06/29/2026",
-      "closeDate": "",
-      "hash": "2f666fcef7a0636901df5da9bd00fd68feeecbad2e62ce440178de764b994142"
-    },
-    {
-      "id": "363025",
-      "number": "PAR-27-125",
-      "title": "Multi-Site Investigator-Initiated Clinical Trials (Collaborative UG3/UH3 Clinical Trial Required)",
-      "status": "forecasted",
-      "openDate": "07/01/2026",
-      "closeDate": "",
-      "hash": "2f4e3e1eb03171c819028424fd5ff66075c79b940b172cc9181640df7fadead0"
-    },
-    {
-      "id": "363037",
-      "number": "RFA-DK-28-114",
-      "title": "NIDDK Multi-Purpose Resource-Related, Multi-Component Research Services Centers Cooperative Agreement (U2C - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/01/2026",
-      "closeDate": "",
-      "hash": "03458d1953fac49f1f37973c81d26516ae5864573966174fd2c48b54279f5e9f"
-    },
-    {
-      "id": "363350",
-      "number": "RFA-CA-28-003",
-      "title": "Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "39336df6e156a79e974272d8ff2a714959c39a1e9dc9a802a8a79bb3f9285abc"
-    },
-    {
-      "id": "363353",
-      "number": "CDC-RFA-CE-27-0058",
-      "title": "Drug-Free Communities (DFC) Support Program &ndash; NEW (Year 1)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "e78f545c46ea2cb0d14d5c51275a2ea234b523c0b0a5b308c24f96b481ee5e20"
-    },
-    {
-      "id": "363329",
-      "number": "CDC-RFA-CE-27-0024",
-      "title": "Comprehensive Suicide Prevention Program for States",
-      "status": "forecasted",
-      "openDate": "07/27/2026",
-      "closeDate": "",
-      "hash": "e338f968397ec414494036666780caf488b2cbf2d37aced9eab4dbfed289bc2b"
-    },
-    {
-      "id": "363330",
-      "number": "CDC-RFA-DP-27-0043",
-      "title": "Statewide Perinatal Quality Collaboratives: Improving Perinatal Care and Outcomes",
-      "status": "forecasted",
-      "openDate": "07/27/2026",
-      "closeDate": "",
-      "hash": "6b78b5e3f8bd5f578e1ea06082f9fe93f3877f2e2dbcfee84a6c59870f5b7eb3"
-    },
-    {
-      "id": "330175",
-      "number": "FA7000-21-S-0001",
-      "title": "Research Interests of the United States Air Force Academy (formerly USAFA-BAA-2021)",
-      "status": "posted",
-      "openDate": "12/02/2020",
-      "closeDate": "",
-      "hash": "d44c197d19796efb0f470b3741d5b0bd0419327f26c223fa15a7358033e76645"
-    },
-    {
-      "id": "363343",
-      "number": "RFA-IP-27-026",
-      "title": "Improving Protection against Influenza and Other Respiratory Pathogens: the US Flu VE Network",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "3b3070ae2319f7635dd6c1f76614f0ff091d0c544964d7ca710df2f6108fae44"
-    },
-    {
-      "id": "363341",
-      "number": "RFA-DP-27-030",
-      "title": "Health Promotion and Disease Prevention Research Centers:  2027 Special Interest Project Supplements (SIPS)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "d526b7d1ddd6d03847b1aa4aa569e77b45e65daa800e1f0bed28073bd511781d"
-    },
-    {
-      "id": "363356",
-      "number": "CDC-RFA-PS-27-0005",
-      "title": "The National Network of STI Prevention Training Centers (NNPTC)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "a8d9f6d7559eab0bea044b0dae11b429310d95e513832a0cab61db38bbbb0424"
-    },
-    {
-      "id": "363650",
-      "number": "HHS-2027-IHS-BH2I-0001",
-      "title": "Behavioral Health Integration Initiative",
-      "status": "forecasted",
-      "openDate": "08/18/2026",
-      "closeDate": "",
-      "hash": "de3102960ed315aeb383722e67856e531352b1f4836f067072622f8209368da7"
-    },
-    {
-      "id": "363652",
-      "number": "HHS-2027-IHS-SAPTA-0001",
-      "title": "Substance Abuse Prevention, Treatment, and Aftercare",
-      "status": "forecasted",
-      "openDate": "08/18/2026",
-      "closeDate": "",
-      "hash": "7dc8f190e01122cc875c531aa34fcdb05b74c8261279131690f3c8d50cd053bf"
-    },
-    {
-      "id": "363653",
-      "number": "HHS-2027-IHS-ZSI-0001",
-      "title": "Zero Suicide Initiative",
-      "status": "forecasted",
-      "openDate": "08/18/2026",
-      "closeDate": "",
-      "hash": "ef40769d6852d5492a49d15b9c9f1a5c3edeb6ff40979eb8ac5ba03f594d8df5"
-    },
-    {
-      "id": "363680",
-      "number": "RFA-DA-28-001",
-      "title": "Single Cell Opioid Responses in the Context of HIV (SCORCH) Program: Phase 2",
-      "status": "forecasted",
-      "openDate": "08/20/2026",
-      "closeDate": "",
-      "hash": "70fc05404a00ad9f37ee17055393edafae5064069b8cdb25a209799a8df4e67b"
-    },
-    {
-      "id": "363679",
-      "number": "PAR-28-059",
-      "title": "Translational Research in Maternal and Pediatric Pharmacology and Therapeutics",
-      "status": "forecasted",
-      "openDate": "08/20/2026",
-      "closeDate": "",
-      "hash": "692f6ad05c283f3d5c3f3b6a8e763c1adcccf07cdc969fb0ac5bb24d2efa9c42"
-    },
-    {
-      "id": "363681",
-      "number": "RFA-HD-28-004",
-      "title": "Senator Paul D. Wellstone Muscular Dystrophy Specialized Research Centers (MDSRC)",
-      "status": "forecasted",
-      "openDate": "08/20/2026",
-      "closeDate": "",
-      "hash": "3ba5b1ad1fef9367370a0c8ff74e6bcad54d52a9c3170d065d8392dff207be1c"
-    },
-    {
-      "id": "363677",
-      "number": "HQ003426NFOECAD06",
-      "title": "National Center for Narrative Intelligence (NCNI)",
-      "status": "posted",
-      "openDate": "08/20/2026",
-      "closeDate": "08/19/2031",
-      "hash": "08bcdece2a536836f5a3d186134624705190ecb64193224e90441337826717bc"
-    },
-    {
-      "id": "362063",
-      "number": "PD-26-366Y",
-      "title": "Transport Phenomena (TP)",
-      "status": "posted",
-      "openDate": "04/24/2026",
-      "closeDate": "08/20/2076",
-      "hash": "aa2dc6df04bb341c0345c6621b6069090f89cfacdfc2b56b6bbe2172a3934539"
-    },
-    {
-      "id": "363678",
-      "number": "RFA-DK-28-116",
-      "title": "Multimodal AI to Accelerate Precision Medicine for Type 1 Diabetes (U01- Clinical Trials Not Allowed)",
-      "status": "forecasted",
-      "openDate": "08/20/2026",
-      "closeDate": "",
-      "hash": "c2c42812fb51b199db6f618473ffc84be62cb6a654f9383a33608d695709f0fe"
-    },
-    {
-      "id": "363683",
-      "number": "CDC-RFA-CE-27-0006",
-      "title": "Modernizing Violent Death and Suicide Surveillance Using the National Violent Death Reporting System (NVDRS)",
-      "status": "forecasted",
-      "openDate": "08/20/2026",
-      "closeDate": "",
-      "hash": "32d096db2a072c2c87c491bf95e10a9a971437a5ac6eb4c00f2cba612d0cc1ab"
-    },
-    {
-      "id": "351404",
-      "number": "HM047623BAA0001",
-      "title": "Boosting Innovative GEOINT - Science &amp; Technology  Broad Agency Announcement (BIG-ST BAA)",
-      "status": "posted",
-      "openDate": "12/15/2023",
-      "closeDate": "12/14/2026",
-      "hash": "b2f7639a49585d00df7592f905d13e89404e35f4bc516eed695d3237dabe1043"
-    },
-    {
-      "id": "360205",
-      "number": "USDA-NIFA-AFRI-011134",
-      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
-      "status": "posted",
-      "openDate": "08/01/2025",
-      "closeDate": "12/31/2026",
-      "hash": "c5db516e176c64c1595c22843b5ccb87c0f35cd0b3c82d25265c8aa50a80aefd"
-    },
-    {
-      "id": "363693",
-      "number": "HRSA-27-037",
-      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "75e8f4e12a4091cd86a2b3b99e5ea981cc3b005fa0dd7b3fe8ea467942fa63c4"
-    },
-    {
-      "id": "363694",
-      "number": "HRSA-27-050",
-      "title": "Children and Youth with Special Health Care Needs Research Network",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "a8b6b6f839abd8827213168fe2ce0dba5286e81b8c151bfa2e17641c0b17e3c2"
-    },
-    {
-      "id": "363695",
-      "number": "PAR-28-060",
-      "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "2127d0ff8f96401bb2aae8112d0ce259279a91f0d07b360463d74baec04c2923"
-    },
-    {
-      "id": "360883",
-      "number": "PAR-27-056",
-      "title": "Limited Competition: Institutional Development Award (IDeA) for Clinical &amp; Translational Research (CTR) (P30 - CT Optional)",
-      "status": "posted",
-      "openDate": "08/19/2026",
-      "closeDate": "05/30/2029",
-      "hash": "426644c3f425917e243756f7a741cff4e666388a7e50c2f5cd1acfa23bd2e19c"
-    },
-    {
-      "id": "360611",
-      "number": "PAR-27-054",
-      "title": "Limited Competition: Centers of Biomedical Research Excellence: Development Phase (COBRE-D) (P30 - Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "08/19/2026",
-      "closeDate": "05/26/2029",
-      "hash": "ab89183bc9ac5fad06652b58edd38a7449d640071683d5a6a524c48218836c09"
-    },
-    {
-      "id": "362681",
-      "number": "FA955026S0001",
-      "title": "Research Interests of the Air Force Office of Scientific Research",
-      "status": "posted",
-      "openDate": "06/04/2026",
-      "closeDate": "",
-      "hash": "43278608a0b8a680fbac034d5e409a948a6f36f7e57a2fe6f31f2cd3f4d357f2"
-    },
-    {
-      "id": "363713",
-      "number": "RFA-MD-27-004",
-      "title": "Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "08/25/2026",
-      "closeDate": "",
-      "hash": "4f1cc496e3b63aab8760942af68ddcf9dcc326d047e14b66f2400c83735c8f7d"
-    },
-    {
-      "id": "363407",
-      "number": "HRSA-27-028",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "b4083928b1dd7cdd4c049bcc9e55bc8ace3539dc9fdc37f63280032de581e3a8"
-    },
-    {
-      "id": "358991",
-      "number": "PAR-27-026",
-      "title": "Avant Garde/Avenir Awards for Investigators Conducting High Risk/High Reward Research on HIV and Substance Use (or Substance Use Disorders) (DP1 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "06/09/2026",
-      "closeDate": "09/25/2028",
-      "hash": "51c95df2d9d6f0e8e832a8bf9df1eea28ad242a5d3e952e46f09f861e9434d32"
-    },
-    {
-      "id": "363729",
-      "number": "NOAA-NMFS-SE-2027-33642",
-      "title": "SEFSC Bluefin Tuna Research Program",
-      "status": "posted",
-      "openDate": "08/27/2026",
-      "closeDate": "12/31/2026",
-      "hash": "67356017863716057326b9d67c2871e8932f5d690b6bc40ae9d632b4d6948b56"
-    },
-    {
-      "id": "362984",
-      "number": "2027FCAHDOM02",
-      "title": "NEA Arts and Artifacts Domestic Indemnity Program 2, FY2027 (6/27)",
-      "status": "posted",
-      "openDate": "06/26/2026",
-      "closeDate": "06/07/2027",
-      "hash": "4a3701de210571703dcdf17606f031304a9a22955fe8096cb54a8611a97c35c5"
-    },
-    {
-      "id": "360543",
-      "number": "PAR-27-072",
-      "title": "Bioengineering Research Grants (BRG) (R01 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "05/04/2026",
-      "closeDate": "07/05/2029",
-      "hash": "d053cae16b726b5614956e8ffec65944f3eb2f351cbe1f63becce2177902b4b4"
-    },
-    {
-      "id": "363692",
-      "number": "NOAA-NMFS-FHQ-2027-33398",
-      "title": "National Bycatch Reduction Engineering Program (BREP) - FY2026/27",
-      "status": "posted",
-      "openDate": "08/24/2026",
-      "closeDate": "01/22/2027",
-      "hash": "8c3033f4170da965418896d3fed0db3ff860636fc58d67d620945ed951e064a9"
-    },
-    {
-      "id": "363699",
-      "number": "F26AS00105",
-      "title": "F26AS00105 National Fish Passage Program",
-      "status": "posted",
-      "openDate": "08/24/2026",
-      "closeDate": "04/30/2027",
-      "hash": "bf7b21161e7ce10e3ef50827f1f65fae6a8c0e4920e2a9408a349c5c9413fa42"
-    },
-    {
-      "id": "363697",
-      "number": "HRSA-27-053",
-      "title": "Appalachian Region Healthcare Support Program",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "e93adf8b28a36abded176d66f2783205ddd72bdcdfed03e034dfe8499d314249"
-    },
-    {
-      "id": "363446",
-      "number": "NHTSA-693JJ926R000024-FY26",
-      "title": "Innovative Traffic Safety Enforcement (ITSE) Grant Program",
-      "status": "posted",
-      "openDate": "08/03/2026",
-      "closeDate": "09/01/2027",
-      "hash": "7061e1a8e4d300f006af9705f7d91b06d1b57cd695a7f806048da1a80342c9d2"
-    },
-    {
-      "id": "363354",
-      "number": "CDC-RFA-CE22-22050601CONT27",
-      "title": "Drug-Free Communities (DFC) Support Program &ndash; Competing Continuation (Year 6)",
-      "status": "forecasted",
-      "openDate": "07/28/2026",
-      "closeDate": "",
-      "hash": "5b5d6fc59a99c1af354b802f03c031c981d129f901f11090b674964b8d1fd61c"
-    },
-    {
-      "id": "363781",
-      "number": "HRSA-27-013",
-      "title": "Native Hawaiian Health Care Improvement Act Program",
-      "status": "forecasted",
-      "openDate": "09/01/2026",
-      "closeDate": "",
-      "hash": "37da1f4b12da7df31fd073045dbada55dcb5330f3a6c61946675d7d77706beb2"
-    },
-    {
-      "id": "359940",
-      "number": "PAR-27-096",
-      "title": "Grants for Early Medical/Surgical Specialists' Transition to Aging Research (GEMSSTAR) (R03 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "07/16/2028",
-      "hash": "9c5ca1e5494ea733a95ad3eb129586618abe09539537bc8f3c6de1ea52be60e4"
-    },
-    {
-      "id": "360909",
-      "number": "PAR-27-112",
-      "title": "Paul B. Beeson Emerging Leaders Career Development Award in Aging (K76 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "06/12/2028",
-      "hash": "a09c6d37b24c7b82572a7efec9350189d527f99ebdadebd83ec95b616d34957e"
-    },
-    {
-      "id": "363782",
-      "number": "CDC-RFA-CE-27-0062",
-      "title": "Supporting Community Application of Life-Saving Evidence to Prevent Injury and Violence (SCALE)",
-      "status": "forecasted",
-      "openDate": "09/01/2026",
-      "closeDate": "",
-      "hash": "ef090c2e795314da76cbbec4a364ef283724e287f51bd3328c144ba0d625533d"
-    },
-    {
-      "id": "363786",
-      "number": "DFOP0018819",
-      "title": "Egypt  Annual Program Statement",
-      "status": "posted",
-      "openDate": "09/02/2026",
-      "closeDate": "01/01/2099",
-      "hash": "a3c7b3d8da729ed768636cdc98844b7c29a97a3e0b0e687f5cf26ccf3648108a"
-    },
-    {
-      "id": "363800",
-      "number": "RFA-RM-28-004",
-      "title": "NIH Director's Early Independence Award (DP5 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "b17133d4a6c661036a88be4cc67be82b4582209da9da2547cf8d151c9107c169"
-    },
-    {
-      "id": "363801",
-      "number": "RFA-RM-28-001",
-      "title": "NIH Director's Pioneer Award (DP1 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "d0597ef97263aa6a9038b5de3a45ee719af3cc0c47de018461f320548fdcf9a4"
-    },
-    {
-      "id": "363799",
-      "number": "RFA-RM-28-002",
-      "title": "NIH Director's New Innovator Award (DP2 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "ea4c14a7f20eaf7db34694ca217007de8e4413a5eb2b5acc43ba801aa52799a9"
-    },
-    {
-      "id": "363802",
-      "number": "RFA-RM-28-003",
-      "title": "NIH Director's Transformative Research Award (R01 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "083f284c2c273ca8a72e4673965819653ef89426089dbeb6b6566a3aed218d55"
-    },
-    {
-      "id": "359675",
-      "number": "RFA-HL-27-004",
-      "title": "Limited Competition: Small Grant Program for NHLBI K01/K08/K23/K25 Recipients (R03 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "05/12/2026",
-      "closeDate": "11/07/2028",
-      "hash": "14fa56ab2a79c43bcad69996c91ca8120ba9f3b237b5eef4321402b9fb08bf6a"
-    },
-    {
-      "id": "363696",
-      "number": "AC-08-28-26",
-      "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants",
-      "status": "posted",
-      "openDate": "08/28/2026",
-      "closeDate": "01/13/2027",
-      "hash": "ebb6a79a1db1dfec4db7b74d2d43d7972356bed13bbd208e17e579e56ba823ee"
-    },
-    {
-      "id": "363738",
-      "number": "HR001126S0015",
-      "title": "Defense Sciences Office (DSO) Office-wide BAA",
-      "status": "posted",
-      "openDate": "08/28/2026",
-      "closeDate": "08/27/2027",
-      "hash": "6a2e17e06220aecda458b32659f97146a98ac97628d3295bc8ac27c7cc1a7f83"
-    },
-    {
-      "id": "360404",
-      "number": "PAR-27-065",
-      "title": "NINDS Efficacy and Exploratory Clinical Trials (UG3/UH3 - Clinical Trial Required)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "03/09/2029",
-      "hash": "7e3f3ca37e7f6858457be52f69ab2eda0001c4b6cfdeb858f8d02866fe0b1226"
-    },
-    {
-      "id": "360398",
-      "number": "RFA-NS-27-002",
-      "title": "BRAIN Initiative: Integrative Team-Research BRAIN Circuits Program - iBCP (RM1 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "06/23/2028",
-      "hash": "35d927f48be1ba7d5f1d80094c70309bf5487980fbb1b3182d89c58b3e65826d"
-    },
-    {
-      "id": "360393",
-      "number": "PAR-28-062",
-      "title": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "01/25/2027",
-      "hash": "6f90b9450fcc36a27c205c545351a265c4b0ec61c7c1f96e982deb7699165b40"
-    },
-    {
-      "id": "360947",
-      "number": "PAR-27-068",
-      "title": "Limited Competition: NIGMS Mature Synchrotron Resources (MSR) for Structural Biology (P30 - Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "10/02/2028",
-      "hash": "f5307d4fddbdcedf8bb5e900151f9bbbc4db51e44c2554f6f45aa04bbdd44505"
-    },
-    {
-      "id": "361518",
-      "number": "PAR-27-053",
-      "title": "Exploratory Clinical Neuroscience Research on Substance Use Disorders (R61/R33 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "06/16/2028",
-      "hash": "c27a55a1214a5d200a9b5e0202065336f3d211481b3a4e03dfa5cdf6e3640fa3"
-    },
-    {
-      "id": "363745",
-      "number": "FA955026S0002",
-      "title": "Air Force Basic Research Sciences Conference and Workshop Support",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "08/31/2029",
-      "hash": "ae66d5c91c9447b975adf96a7b51f4140c504372255dccdd3571b63c0475603d"
-    },
-    {
-      "id": "361833",
-      "number": "RFA-AI-27-014",
-      "title": "Development of Candidate Medical Countermeasures (MCMs) and Technologies Against Radiological/Nuclear or Chemical Threats (U01 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "10/09/2028",
-      "hash": "52208cf2a113062183d71b7d2e2d268a06507ad503d05169cd93abfd286de33e"
-    },
-    {
-      "id": "358684",
-      "number": "PD-25-275Y",
-      "title": "The Research on Research Security Program (RoRS)",
-      "status": "posted",
-      "openDate": "04/16/2025",
-      "closeDate": "09/01/2076",
-      "hash": "9cbee34ecd49fef2c5fce91f99f9b72a790a8cc399e1162ddc78da9aea8ae704"
-    },
-    {
-      "id": "360574",
-      "number": "PAR-27-127",
-      "title": "Silvio O. Conte Centers for Basic Neuroscience or Translational Mental Health Research (P50 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "09/01/2026",
-      "closeDate": "05/25/2028",
-      "hash": "43833e065f20a4e9bd86ace8ae290f8f01a53407e43b352c8f741406dd25902b"
-    },
-    {
-      "id": "363748",
-      "number": "CDC-RFA-JG-27-0077",
-      "title": "Informing global polio eradication efforts through innovative modeling approaches",
-      "status": "forecasted",
-      "openDate": "08/31/2026",
-      "closeDate": "",
-      "hash": "a4df8e14ba4509ab8c54417613c1629626053f7d24d51f2b3571fa765185348e"
-    },
-    {
-      "id": "363751",
-      "number": "HHS-2027-ACF-IOAS-OTIP-TV-0004",
-      "title": "Human Trafficking Youth Prevention Education (HTYPE) Demonstration Program",
-      "status": "forecasted",
-      "openDate": "08/31/2026",
-      "closeDate": "",
-      "hash": "7517c3106b1d395e592c51cde8b1dba6ae26c6190f0a663ed2f3df447014af5f"
-    },
-    {
-      "id": "360402",
-      "number": "RFA-NS-28-010",
-      "title": "BRAIN Initiative: Research Opportunities Using Invasive Neural Recording and Stimulating Technologies in the Human Brain (R01 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "02/08/2029",
-      "hash": "280d02b23f2785b419f8473d030d0a482faac70fcdbeefbbc1cc34407ae2f822"
-    },
-    {
-      "id": "362717",
-      "number": "P26AS00146",
-      "title": "Readiness and Recreation Initiative (RARI) &ndash; Recurring 5 Year Notice",
-      "status": "posted",
-      "openDate": "06/08/2026",
-      "closeDate": "11/30/2030",
-      "hash": "17430d69979a6f48b7041d1bd9b77155950add428e8736fa95289a524a6b2b63"
-    },
-    {
-      "id": "363991",
-      "number": "PAR-28-074",
-      "title": "Early to Definitive Clinical Trials (R61/R33 Clinical Trial Required)",
-      "status": "forecasted",
-      "openDate": "09/29/2026",
-      "closeDate": "",
-      "hash": "c5325db9ea00a8a061e7caa3fc089cec0fec70448b63f67c56a9aefd8ce5a908"
-    },
-    {
-      "id": "352741",
-      "number": "N00173-24-S-BA01",
-      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
-      "status": "posted",
-      "openDate": "03/01/2024",
-      "closeDate": "12/30/2026",
-      "hash": "ab381a03ab76a53b3f97073a6612f421c657904ee2fd7fad3baea65eb9f03f98"
-    },
-    {
-      "id": "342475",
-      "number": "22-615",
-      "title": "NSF Dynamic Language Infrastructure - NEH Documenting Endangered Languages (DLI-DEL)",
-      "status": "posted",
-      "openDate": "07/17/2022",
-      "closeDate": "02/16/2027",
-      "hash": "d6b0a69d611a9378c4477166a21ac63e489a8c8ef41c4ca53be7f204e0508b28"
-    },
-    {
-      "id": "360606",
-      "number": "RFA-CA-27-005",
-      "title": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "01/11/2027",
-      "hash": "4a402670576d8b301e13c76dc4f5ddf8969031e4c04302311acc3d842ba0efe4"
-    },
-    {
-      "id": "359657",
-      "number": "RFA-MH-27-125",
-      "title": "Mechanistic Evaluation of Therapeutic Targets derived from Treatable Traits to Improve CNS Outcomes in People with HIV (R21/R33 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "10/28/2027",
-      "hash": "a8deed696a2465fa220660917b1a7715361e689f6528ca7ad9002dd619ec1453"
-    },
-    {
-      "id": "344715",
-      "number": "23-525",
-      "title": "Oceanographic Facilities and Equipment Support",
-      "status": "posted",
-      "openDate": "12/01/2022",
-      "closeDate": "01/11/2027",
-      "hash": "1f975ab4ad5e9d341d70b03a9fdd71ffd2a7311034788f5e8e347d091948e3cf"
-    },
-    {
-      "id": "364021",
-      "number": "NNH25ZDA001N-GEO",
-      "title": "ROSES 2025: A.18 Geosphere",
-      "status": "posted",
-      "openDate": "10/02/2026",
-      "closeDate": "01/15/2027",
-      "hash": "734f3ff2af2cb70959799f79370f0cc0c24278a800f85571638ea05ddd729715"
-    },
-    {
-      "id": "357724",
-      "number": "25-522",
-      "title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Incubators for STEM Excellence (E-RISE)",
-      "status": "posted",
-      "openDate": "12/14/2024",
-      "closeDate": "08/10/2027",
-      "hash": "643030f2b0cb579d814e52dfa6f045a56f46227866c74fb8fdc8071a99d0db63"
-    },
-    {
-      "id": "346203",
-      "number": "PD-23-221Y",
-      "title": "Growing Research Access for Nationally Transformative Economic Development (GRANTED)",
-      "status": "posted",
-      "openDate": "02/17/2023",
-      "closeDate": "10/02/2076",
-      "hash": "3a0bdea924ee803fd6defaa5ff1d3228d7f7c1dccef939749ee2c2f58206e66f"
-    },
-    {
-      "id": "354269",
-      "number": "24-573",
-      "title": "EPSCoR Research Infrastructure Improvement Program: Focused EPSCoR Collaborations (FEC)",
-      "status": "posted",
-      "openDate": "05/17/2024",
-      "closeDate": "01/26/2027",
-      "hash": "c88888c34cd68059721fb9db6e3b10f220c84ecc4ce02a3c0c06ce5e08e42fe5"
-    },
-    {
-      "id": "357725",
-      "number": "25-523",
-      "title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Collaborations for Optimizing Research Ecosystems (E-CORE)",
-      "status": "posted",
-      "openDate": "12/14/2024",
-      "closeDate": "07/20/2027",
-      "hash": "592baf6ad385d6dfaf617c1d3877cbc0f22c986e5ed0a8dd841f88ceddfb59be"
-    },
-    {
-      "id": "344608",
-      "number": "23-520",
-      "title": "Training-based Workforce Development for Advanced Cyberinfrastructure",
-      "status": "posted",
-      "openDate": "11/22/2022",
-      "closeDate": "01/21/2027",
-      "hash": "6d2e4fc8622fd8a1bdf87f2a16116ce8e0bdd0684a0e4a3bfe1afb00ee0ed9fd"
-    },
-    {
-      "id": "327047",
-      "number": "20-576",
-      "title": "Plant Biotic Interactions",
-      "status": "posted",
-      "openDate": "05/14/2020",
-      "closeDate": "10/05/2076",
-      "hash": "8f45cba9b14d2bc577baa8e4759c0f358f41fe7815ff29ae52f0d09084fb3126"
-    },
-    {
-      "id": "361249",
-      "number": "26-504",
-      "title": "Postdoctoral Research Fellowships in Biology (PRFB)",
-      "status": "posted",
-      "openDate": "02/05/2026",
-      "closeDate": "09/28/2027",
-      "hash": "a1bbde85b82349b1e2dc085f2819d81aa7833d199fcfd031c3056030c50e6b1e"
-    },
-    {
-      "id": "340828",
-      "number": "22-600",
-      "title": "Joint DMS/NIGMS Initiative to Support Research at the Interface of the Biological and Mathematical Sciences",
-      "status": "posted",
-      "openDate": "06/01/2022",
-      "closeDate": "09/20/2027",
-      "hash": "926e5fd7ecb62c258823bf5471395a18ae81ce101496fe0cd1e19101bf502ea3"
-    },
-    {
-      "id": "355196",
-      "number": "24-586",
-      "title": "NSF National Quantum Virtual Laboratory (NQVL)",
-      "status": "posted",
-      "openDate": "06/28/2024",
-      "closeDate": "04/06/2027",
-      "hash": "90539893139a73ebdbe8db11b5f77520f59286e6106123fcb39a3aaa8479c245"
-    },
-    {
-      "id": "363622",
-      "number": "26-524",
-      "title": "EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI-2026/27): Wave-Based Computing ( EFRI-WBC)",
-      "status": "posted",
-      "openDate": "08/17/2026",
-      "closeDate": "02/11/2027",
-      "hash": "d5cf480566313c382571b344f1c676e1d8801f927b3c7a25b261a7a8dc84b4f3"
-    },
-    {
-      "id": "314126",
-      "number": "19-570",
-      "title": "High-Risk Research in Biological Anthropology and Archaeology (HRRBAA)",
-      "status": "posted",
-      "openDate": "03/23/2019",
-      "closeDate": "10/01/2076",
-      "hash": "91a27d12fd35ab21463090a359d6f2f5878679056749285fae51f183b5be96a9"
-    },
-    {
-      "id": "364013",
-      "number": "PAS-28-073",
-      "title": "HIV Prevention and Alcohol (R61/R33 Clinical Trials Optional)",
-      "status": "forecasted",
-      "openDate": "10/01/2026",
-      "closeDate": "",
-      "hash": "a8d31c7c8f369f6e05f7f78d54cc1ff3ac5df9f1fc96ce7aaec1ea478922d55f"
-    },
-    {
-      "id": "361050",
-      "number": "RFA-AI-28-031",
-      "title": "Centers for Structural Biology of HIV and Other Infectious Diseases (U54 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/02/2026",
-      "closeDate": "05/28/2027",
-      "hash": "2b5b9d709d3f8d086d867dca038b67ce70ead3b180a30d042231a835c4466ee8"
-    },
-    {
-      "id": "364022",
-      "number": "PDR-2700-DC-0054",
-      "title": "Distressed Cities Technical Assistance (DCTA) Program for Fiscal Years 2026 and 2027",
-      "status": "forecasted",
-      "openDate": "10/02/2026",
-      "closeDate": "",
-      "hash": "59ac66455e23edaf29977acdebbd922df46f42c913354ea0972fd061436f79b3"
-    },
-    {
-      "id": "361915",
-      "number": "26-509",
-      "title": "Integrated Data Systems &amp; Services (IDSS)",
-      "status": "posted",
-      "openDate": "04/15/2026",
-      "closeDate": "07/27/2027",
-      "hash": "e7bfa1c1ad6a20e88b8665e4dd30598c6f6c9c8720ef78d0b780c08670772f3e"
-    },
-    {
-      "id": "358036",
-      "number": "25-533",
-      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
-      "status": "posted",
-      "openDate": "01/07/2025",
-      "closeDate": "04/14/2027",
-      "hash": "8c792ab48e1b7e0d1e87142b42b78f60e796076dd0a689c4c70c33187788a006"
-    },
-    {
-      "id": "357554",
-      "number": "25-515",
-      "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
-      "status": "posted",
-      "openDate": "12/06/2024",
-      "closeDate": "01/25/2027",
-      "hash": "833db5cd42bccaa82cc19875d55fca14b354a19c5e34b449900cb7929d1f6afe"
-    },
-    {
-      "id": "360149",
-      "number": "25-543",
-      "title": "Computer and Information Science and Engineering (CISE): Future Computing Research (Future CoRe)",
-      "status": "posted",
-      "openDate": "07/25/2025",
-      "closeDate": "02/04/2027",
-      "hash": "d5442bf0fceb3bf3345e80bc8242f7c51b641affd9a83b0493f0cbf8a34b0230"
-    },
-    {
-      "id": "363623",
-      "number": "26-525",
-      "title": "Expeditions in Computing (Expeditions)",
-      "status": "posted",
-      "openDate": "08/17/2026",
-      "closeDate": "07/27/2027",
-      "hash": "3fb95bb97e4ba2348e2814e69580a0683b6eb1c6ccd5c8f917383358488178ee"
-    },
-    {
-      "id": "358004",
-      "number": "25-531",
-      "title": "Cybersecurity Innovation for Cyberinfrastructure (CICI)",
-      "status": "posted",
-      "openDate": "01/04/2025",
-      "closeDate": "01/20/2027",
-      "hash": "52efbf2e7a395f4dce32b7e90a8f6a3652f1eb397f9087c326886daba2bc8fbc"
-    },
-    {
-      "id": "361896",
-      "number": "20-597",
-      "title": "Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG)  Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",
-      "status": "posted",
-      "openDate": "04/14/2026",
-      "closeDate": "12/15/2026",
-      "hash": "43ad3cafd534cb9faac9cc7f99786f0030cd56d61814ff18c202ae924bddef13"
-    },
-    {
-      "id": "364027",
-      "number": "RFA-AI-28-020",
-      "title": "Centers for Research on Neglected Infectious Diseases",
-      "status": "forecasted",
-      "openDate": "10/06/2026",
-      "closeDate": "",
-      "hash": "6ff1c1acbea39a9e06631e8a6e22fc7528d607c160188ef6b69ecfaeb3edcc1e"
-    },
-    {
-      "id": "364028",
-      "number": "RFA-AA-28-002",
-      "title": "Collaborative Initiative on Fetal Alcohol Spectrum Disorders (CIFASD), Research Program (U19 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "10/06/2026",
-      "closeDate": "",
-      "hash": "1f46d9fcca8c9462336f8f7c5576ac80c2514ec45ce136a9e41aa378d1dd801b"
-    },
-    {
-      "id": "361008",
-      "number": "26-501",
-      "title": "Collaboratory to Advance Mathematics Education and Learning (CAMEL) for K-12",
-      "status": "posted",
-      "openDate": "12/12/2025",
-      "closeDate": "10/05/2076",
-      "hash": "12db6e9dcbaaaa10120d6ecbb8c435d8c7b887f9e7a8a8799b5d76df50184d80"
-    },
-    {
-      "id": "363616",
-      "number": "26-518",
-      "title": "Engineering (ENG): Chemical, Bioengineering, Energy, and Transport Systems (CBET)",
-      "status": "posted",
-      "openDate": "08/17/2026",
-      "closeDate": "10/05/2076",
-      "hash": "584cf367d5804a62435393607c3d616fb9f62a44c3d3a0e913a2bcd645de0708"
-    },
-    {
-      "id": "363613",
-      "number": "26-514",
-      "title": "Engineering (ENG): Electrical, Communications, and Computing Systems (ECCS)",
-      "status": "posted",
-      "openDate": "08/17/2026",
-      "closeDate": "10/05/2076",
-      "hash": "3242a33bbb596befd01acd559183d97eccede5c3b93d7e68f509f4aaf87d7cff"
-    },
-    {
-      "id": "360664",
-      "number": "25-549",
-      "title": "National Science Foundation National Innovation Corps Teams (NSF National I-CorpsTM Teams) Program",
-      "status": "posted",
-      "openDate": "09/26/2025",
-      "closeDate": "10/06/2076",
-      "hash": "fba57c8731626f42b92a80b96d625dc06a82be01615afdd538ae31b0c076a355"
-    },
-    {
-      "id": "361333",
-      "number": "26-506",
-      "title": "Pathways to Enable Secure Open-Source Ecosystems (PESOSE)",
-      "status": "posted",
-      "openDate": "02/19/2026",
-      "closeDate": "03/02/2027",
-      "hash": "38f228bd3965af8a79d0cf5d86cfecc9202c12fcc5a851da1b5123289f1122d1"
-    },
-    {
-      "id": "357826",
-      "number": "25-526",
-      "title": "Antarctic Research Not Requiring U.S. Antarctic Program (USAP) Field Support",
-      "status": "posted",
-      "openDate": "12/19/2024",
-      "closeDate": "01/15/2027",
-      "hash": "72229d2cfc5376c5dac5a8805f88cdecbfe5adcec42073651b11ffb10bf1ef92"
-    },
-    {
-      "id": "360366",
-      "number": "RFA-DA-28-012",
-      "title": "HEAL Initiative: Integrative Management of chronic Pain and OUD for Whole Recovery (IMPOWR) - Building Engagement, Assistance, Capacity, Outreach, and Networks (BEACON) Center (U2C Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/06/2026",
-      "closeDate": "01/26/2027",
-      "hash": "bb06056a5fc56f5b8ccf8d8ff484be382aa37ed33b7801c664324d7d5aea6620"
-    },
-    {
-      "id": "360048",
-      "number": "RFA-DA-28-011",
-      "title": "HEAL Initiative: Integrative Management of Chronic Pain and OUD for Whole Recovery (IMPOWR): Research Centers (RM1 Clinical Trial Required)",
-      "status": "posted",
-      "openDate": "10/06/2026",
-      "closeDate": "01/26/2027",
-      "hash": "99a4b263f5f020afa4168a51c998b710681884b632bab56ca3a51aaf876e4d43"
-    },
-    {
-      "id": "362715",
-      "number": "P26AS00125",
-      "title": "Outdoor Recreation Legacy Partnership Program (ORLP) Recurring Notice 5 Year",
-      "status": "posted",
-      "openDate": "06/08/2026",
-      "closeDate": "11/01/2030",
-      "hash": "b7cc7ac466138bbd55630e00731575969773ab4bb01065ef01b3c7897bc0e782"
-    },
-    {
-      "id": "359676",
-      "number": "RFA-HL-27-010",
-      "title": "Limited Competition: Stimulating Access to Research in Residency Transition Scholar (StARRTS) (K38 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "10/13/2028",
-      "hash": "7151a3ac1c0dca19dee85c6a561b60e334f7a20f6ca3cdf9bd7999ec5e25eb03"
-    },
-    {
-      "id": "360562",
-      "number": "RFA-DA-28-013",
-      "title": "Neural Ensembles &amp; Used Substances (NExUS) Collaboratory: Building a Multimodal Inventory of Cell Ensembles Encoding the Effects of Addictive Substances (U01 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "02/08/2027",
-      "hash": "534c27c887d94570982c9359e2f9dffe5b650b7effa05852f0aac974076eced0"
-    },
-    {
-      "id": "359170",
-      "number": "RFA-HG-27-010",
-      "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "875b962c4dcfd2a39c9df4bb57e2a05177ac6c8fc16f0b8301cf69a7ca3ffa4b"
-    },
-    {
-      "id": "358854",
-      "number": "RFA-HG-27-007",
-      "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "771bd510b0355178e4fc82bfd236e0afa270e8060b2c206a661eae0d594f7d75"
-    },
-    {
-      "id": "359277",
-      "number": "RFA-HG-27-009",
-      "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "4a0682e6d86013cc8df3a27283189d6f3d729cee5dccea738ee3b02a71013cc4"
-    },
-    {
-      "id": "358855",
-      "number": "RFA-HG-27-008",
-      "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "a6a7b17dba013e1b75735ad389a04f782f95d28423f3c59002dcc7a151969dbf"
-    },
-    {
-      "id": "364030",
-      "number": "20270113-PJ",
-      "title": "National Digital Newspaper Program",
-      "status": "posted",
-      "openDate": "10/06/2026",
-      "closeDate": "01/13/2027",
-      "hash": "a09a35f8295612c7690f91656f952365bb3354328573aa07826e09e0ff5703c8"
-    },
-    {
-      "id": "344124",
-      "number": "23-510",
-      "title": "Improving Undergraduate STEM Education: Directorate for STEM Education (IUSE: EDU)",
-      "status": "posted",
-      "openDate": "10/20/2022",
-      "closeDate": "01/20/2027",
-      "hash": "4ca55cf258cbd134044939047b24206e1d31fc77d8da30bb801ad849048f8693"
-    },
-    {
-      "id": "348985",
-      "number": "23-601",
-      "title": "Research Experiences for Undergraduates (REU)",
-      "status": "posted",
-      "openDate": "06/29/2023",
-      "closeDate": "08/18/2027",
-      "hash": "5fd29cd8c1c66f5567c94eee35b360134bb31a8866faf7366a7839fe3915f59a"
-    },
-    {
-      "id": "355270",
-      "number": "24-588",
-      "title": "EPSCoR Graduate Fellowship Program (EGFP)",
-      "status": "posted",
-      "openDate": "07/04/2024",
-      "closeDate": "06/01/2027",
-      "hash": "851a8f513d54f8998969a6e5cfc00dc0a06180967f165dafa4285f458d95fbab"
-    },
-    {
-      "id": "357498",
-      "number": "25-514",
-      "title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics (S-STEM)",
-      "status": "posted",
-      "openDate": "12/03/2024",
-      "closeDate": "03/02/2027",
-      "hash": "a01dc01b442ecec3be9989a2ee39266c82b841b66ea65c136b5a2a274efd231f"
-    },
-    {
-      "id": "363752",
-      "number": "23-584",
-      "title": "IUSE: Innovation in Two-Year College STEM Education (ITYC)",
-      "status": "posted",
-      "openDate": "08/31/2026",
-      "closeDate": "12/09/2026",
-      "hash": "ee7d6655bdfa00f43e8fa7b493adf0c89800c52a500b090d8a105a0a15c185a2"
-    },
-    {
-      "id": "360350",
-      "number": "25-545",
-      "title": "NSF STEM K-12 (STEM K-12)",
-      "status": "posted",
-      "openDate": "08/22/2025",
-      "closeDate": "10/07/2076",
-      "hash": "80df0a4ddfe938fa7b473995b27a53ddeaea28b701824dd2e6fbcaa5de44f13c"
-    },
-    {
-      "id": "361238",
-      "number": "26-503",
-      "title": "Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS)",
-      "status": "posted",
-      "openDate": "02/04/2026",
-      "closeDate": "04/05/2027",
-      "hash": "342fd648024eb14684999a45a3381eda425834e8c6a7c6a475d6782f6eb4cfed"
-    },
-    {
-      "id": "361832",
-      "number": "RFA-AI-28-024",
-      "title": "Accelerating Research and Development of Next Generation Vaccines against Malaria - a Model for Mosquito-Borne Diseases (R61/R33 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/13/2026",
-      "closeDate": "02/11/2027",
-      "hash": "5ac4f02d1047723dea1411ac08762e36a023d1ecfeb2f2e3a41133012afffb78"
-    },
-    {
-      "id": "364065",
-      "number": "RFA-AG-28-002",
-      "title": "Coordinating Center for the Claude D. Pepper Older Americans Independence Centers (OAICs)",
-      "status": "forecasted",
-      "openDate": "10/13/2026",
-      "closeDate": "",
-      "hash": "2e506058e116e8ffb6547b389f0fd629470b560c119b36f0be157ba6e179b665"
-    },
-    {
-      "id": "334326",
-      "number": "21-595",
-      "title": "Tribal Colleges and Universities Program (TCUP)",
-      "status": "posted",
-      "openDate": "06/24/2021",
-      "closeDate": "01/11/2027",
-      "hash": "703d785cad84c44b650601a28cac9e85bafd8a6cbed4bd3582ba7c6a65043012"
-    },
-    {
-      "id": "350802",
-      "number": "24-503",
-      "title": "Research Experiences for Teachers (RET) in Engineering and Computer Science",
-      "status": "posted",
-      "openDate": "10/31/2023",
-      "closeDate": "10/13/2027",
-      "hash": "0e18c40f982b792ca7473aeacdbaa41b37ca53c98f980d7f6beb7986694000ba"
-    },
-    {
-      "id": "342747",
-      "number": "22-621",
-      "title": "NSF Astronomy and Astrophysics Postdoctoral Fellowships (AAPF)",
-      "status": "posted",
-      "openDate": "07/27/2022",
-      "closeDate": "10/15/2027",
-      "hash": "afe00ebc08aff04494cbdd31c7dcac7735bba0997b5a53a34b395fa71a153cc2"
-    },
-    {
-      "id": "348058",
-      "number": "PD-23-1321",
-      "title": "Decision, Risk and Management Sciences (DRMS)",
-      "status": "posted",
-      "openDate": "05/11/2023",
-      "closeDate": "01/19/2027",
-      "hash": "6e1e6ddeb575f9eba966b0a869b6378a15e5a2d49abe0fc8d5294f7ff5e7f709"
-    },
-    {
-      "id": "361216",
-      "number": "RFA-AA-28-001",
-      "title": "Specialized Alcohol Research Centers (P50 Clinical trial Optional)",
-      "status": "posted",
-      "openDate": "10/15/2026",
-      "closeDate": "01/27/2027",
-      "hash": "d097faf927b412a16d5b14f9e3af993ec3ffe87f4407d78498e89a0abd2ea32b"
-    },
-    {
-      "id": "361134",
-      "number": "RFA-CA-28-004",
-      "title": "Limited Competition: Biospecimen Banks to support NCI National Clinical Trials Network Biospecimen Banks (NCTN Biobanks) and the NCI Early-Phase and Experimental Clinical Trials Biospecimen Bank (EET Biobank) (U24 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/15/2026",
-      "closeDate": "02/11/2027",
-      "hash": "f5b7a2a5bf336570d14a9382786db37ba9fe72e00994404d8717832254295316"
-    },
-    {
-      "id": "344634",
-      "number": "PD-22-1332",
-      "title": "Social Psychology",
-      "status": "posted",
-      "openDate": "11/22/2022",
-      "closeDate": "01/15/2027",
-      "hash": "644d75b90bf90b868dfe7b853ebc7d88d0de5ca690a15b70102c9c009302f022"
-    },
-    {
-      "id": "45812",
-      "number": "PD-98-1311",
-      "title": "Linguistics",
-      "status": "posted",
-      "openDate": "03/06/2009",
-      "closeDate": "01/15/2027",
-      "hash": "23fd20a086176b6f5c46e20e30828f15829afbc385202fa2a14133a3311f02c1"
-    },
-    {
-      "id": "314743",
-      "number": "19-575",
-      "title": "Methodology, Measurement, and Statistics (MMS)",
-      "status": "posted",
-      "openDate": "04/10/2019",
-      "closeDate": "01/28/2027",
-      "hash": "607bb751385e90b8bfdd30f8d1041384b50a80bc4d54f61ff3664b37cef65e9b"
-    },
-    {
-      "id": "320087",
-      "number": "PD-19-118Y",
-      "title": "Security and Preparedness (SAP)",
-      "status": "posted",
-      "openDate": "08/30/2019",
-      "closeDate": "10/15/2076",
-      "hash": "b062544a4b3a4264144603479c19463dbacce3a734e658c3a46f93f1a5e2c83f"
-    },
-    {
-      "id": "45810",
-      "number": "PD-98-1331",
-      "title": "Sociology",
-      "status": "posted",
-      "openDate": "03/06/2009",
-      "closeDate": "10/15/2076",
-      "hash": "a9b337098eac6eac17789bf20c572012c02d1d1c18641f0ae9716085b06e6a82"
-    },
-    {
-      "id": "350561",
-      "number": "PD-24-1699",
-      "title": "Cognitive Neuroscience (CogNeuro)",
-      "status": "posted",
-      "openDate": "10/12/2023",
-      "closeDate": "02/01/2027",
-      "hash": "8c12ac21b97acd0a63559ce5d8e3113416c4bf9052e0a684df085fb0ed8855e0"
-    },
-    {
-      "id": "348164",
-      "number": "PD-23-1320",
-      "title": "Economics",
-      "status": "posted",
-      "openDate": "05/17/2023",
-      "closeDate": "10/15/2076",
-      "hash": "2bfb36477c6605d9fbe46d54ad8d6e292126feb187f796af5a5c19532b46440a"
-    },
-    {
-      "id": "343285",
-      "number": "22-629",
-      "title": "Science and Technology Studies (STS)",
-      "status": "posted",
-      "openDate": "08/27/2022",
-      "closeDate": "02/02/2027",
-      "hash": "b67ac5413ab002de6aaa141865e8abc9490d0200a8ba5255108fac9b99579add"
-    },
-    {
-      "id": "320753",
-      "number": "PD-19-127Y",
-      "title": "Science of Learning and Augmented Intelligence (SL)",
-      "status": "posted",
-      "openDate": "09/19/2019",
-      "closeDate": "02/10/2027",
-      "hash": "2cad22fca3a1aa85eb6c200ef67d61b774d0ac0d31a1159fe6ba1ce90357b8e9"
-    },
-    {
-      "id": "352455",
-      "number": "24-544",
-      "title": "Developmental Sciences (DS)",
-      "status": "posted",
-      "openDate": "02/15/2024",
-      "closeDate": "02/01/2027",
-      "hash": "864a0036f0804e368f48abb6c491178550a9e4903b56b9eafdec1dfa59bbc00c"
-    },
-    {
-      "id": "320098",
-      "number": "PD-19-120Y",
-      "title": "Accountable Institutions and Behavior (AIB)",
-      "status": "posted",
-      "openDate": "08/30/2019",
-      "closeDate": "10/15/2076",
-      "hash": "7eeca33629529168a040019ff6bc65d14c7fa09349169c83948de6e7fcc21089"
-    },
-    {
-      "id": "112354",
-      "number": "PD-11-8031",
-      "title": "Science of Organizations (SoO)",
-      "status": "posted",
-      "openDate": "08/08/2011",
-      "closeDate": "10/15/2076",
-      "hash": "6373606cfa6778ce7ebad942864a4590c20d2ff8647e9030ce0ea241ca0ff04d"
-    },
-    {
-      "id": "358882",
-      "number": "PD-19-126Y",
-      "title": "Science of Science: Discovery, Communication and Impact (SoS:DCI)",
-      "status": "posted",
-      "openDate": "05/09/2025",
-      "closeDate": "10/15/2076",
-      "hash": "b53c59c67d40f8ba08d28dfa2a644e894186fdb4de97a4d1c08206047ba920e5"
-    },
-    {
-      "id": "359941",
-      "number": "PAR-28-091",
-      "title": "Assessing the Feasibility of Incorporating Mechanisms in Multi-site Clinical Trials of Mind and Body Interventions on Whole Person Health Restoration (R33 Clinical Trial Required)",
-      "status": "posted",
-      "openDate": "10/15/2026",
-      "closeDate": "11/16/2029",
-      "hash": "3f8e8996f1c29c6b1b15abef3c9c796a5c16d07f88d0fdbe3ede1e1c551661f0"
-    },
-    {
-      "id": "363491",
-      "number": "HHS-2027-IHS-DVP-0001",
-      "title": "Domestic Violence Prevention",
-      "status": "forecasted",
-      "openDate": "08/06/2026",
-      "closeDate": "",
-      "hash": "d220e54c288de53fe0c1720d6bbdb4b8daa5741bbc60d3c2a340d1e91c97cb69"
-    },
-    {
-      "id": "363492",
-      "number": "HHS-2027-IHS-EPI-0001",
-      "title": "Tribal Epidemiology Centers",
-      "status": "forecasted",
-      "openDate": "08/06/2026",
-      "closeDate": "",
-      "hash": "27207134dafcc0f0ec7a9a08ea81083edc7209a60e5207961bc14d449d4b0cec"
-    },
-    {
-      "id": "363651",
-      "number": "HHS-2027-IHS-HLY-0001",
-      "title": "Healthy Lifestyles in Youth",
-      "status": "forecasted",
-      "openDate": "08/18/2026",
-      "closeDate": "",
-      "hash": "c33e85d12e09c6d4805a1d70fe304425f412128b4c02fbd73e7f0b37d307d05c"
-    },
-    {
-      "id": "363498",
-      "number": "HHS-2027-IHS-TMD-0001",
-      "title": "Tribal Management Development",
-      "status": "forecasted",
-      "openDate": "08/06/2026",
-      "closeDate": "",
-      "hash": "7fbde57f0ec7e32fca9344f3eb201abeb96529c3e08a6d3b99416774a8975347"
-    },
-    {
-      "id": "348260",
-      "number": "23-568",
-      "title": "Human Networks and Data Science (HNDS)",
-      "status": "posted",
-      "openDate": "05/20/2023",
-      "closeDate": "01/14/2027",
-      "hash": "64194c68b945467237c89d31795fb7fc735a392323ec94223572185d445185f3"
-    },
-    {
-      "id": "329432",
-      "number": "PD-21-128Y",
-      "title": "Law &amp; Science (LS)",
-      "status": "posted",
-      "openDate": "10/15/2020",
-      "closeDate": "10/15/2076",
-      "hash": "59cd7ec98fe81897c690938c81f698c4a491aeb045f3e56482b76c4fc79b3d10"
-    },
-    {
-      "id": "364099",
-      "number": "NOAA-NMFS-FHQ-2027-33600",
-      "title": "FY 2027 &ndash; 2029 Broad Agency Announcement (BAA), National Marine Fisheries Service",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "09/30/2028",
-      "hash": "894f65c66869bfd7da781cee1db8d22d80d2757e0f6aa6b316dc75f584ddc9a6"
-    },
-    {
-      "id": "364087",
-      "number": "ED-GRANTS-101526-002",
-      "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Transformative Research in Special Education, Assistance Listing Number (ALN) 84.324T",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "12/11/2026",
-      "hash": "06164c0b13a06fd030606508ee57c8d5d00f8014b94b92f26aeea92484362af6"
-    },
-    {
-      "id": "364086",
-      "number": "ED-GRANTS-101526-001",
-      "title": "Institute of Education Sciences (IES): National Center on Education Research (NCER): From Seedlings to Scale, Assistance Listing Number (ALN) 84.305J",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "12/11/2026",
-      "hash": "e9cd4225cf1e3322379971fb1477a74d3b8824c0a8c8aae5fb100a32ae04163b"
-    },
-    {
-      "id": "364032",
-      "number": "NNH25ZDA001N-LCAS",
-      "title": "ROSES 2025: B.7 The Heliophysics Low-Cost Access to Space",
-      "status": "posted",
-      "openDate": "10/07/2026",
-      "closeDate": "03/16/2027",
-      "hash": "fb980a8f2e47aed37c540d17ff98b3015d4e6f8093b0bd6b46bca2992d03baf7"
-    },
-    {
-      "id": "356659",
-      "number": "25-502",
-      "title": "Cultural Anthropology Program Senior Research Awards (CA-SR)",
-      "status": "posted",
-      "openDate": "10/08/2024",
-      "closeDate": "01/15/2027",
-      "hash": "382fa254898c7c1d62395546fe610d65a53b22825695aecf894c19a2fd163b00"
-    },
-    {
-      "id": "344001",
-      "number": "23-503",
-      "title": "Biological Anthropology Program Senior Research Awards (BA-SR)",
-      "status": "posted",
-      "openDate": "10/12/2022",
-      "closeDate": "02/01/2027",
-      "hash": "a41ec70670cdaa48efa60fcc8fd111cd3922ac82ec5630151c5f213df48bfa8a"
-    },
-    {
-      "id": "363844",
-      "number": "HHS-2027-IHS-NPHR-0001",
-      "title": "Native Public Health Resilience",
-      "status": "forecasted",
-      "openDate": "09/10/2026",
-      "closeDate": "",
-      "hash": "7223cd23555ba4a9dcf63d62a05031f20f04473f63cc1a83adc9902690786dae"
-    },
-    {
-      "id": "360581",
-      "number": "PA-26-002",
-      "title": "NIH Collaborative International Research Project (Parent PF5 Clinical Trial Optional)",
-      "status": "posted",
-      "openDate": "01/20/2026",
-      "closeDate": "05/07/2029",
-      "hash": "cbffe2e6bd041324634bf69dad1f840ccf830acb44db99262edc3bafd354c3cd"
-    },
-    {
-      "id": "360869",
-      "number": "PAR-28-090",
-      "title": "Centers for AIDS Research (CFAR) and Developmental Centers for AIDS Research (D-CFAR) (P30 Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "05/25/2029",
-      "hash": "bd796296abfe7f8b95e2567c7c66cd84cc66a735f1721cd0ad0a709a8dc34cb1"
-    },
-    {
-      "id": "359702",
-      "number": "PA-27-037",
-      "title": "Predoctoral to Postdoctoral Transition Award (Parent F99/K00 - Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "06/16/2026",
-      "closeDate": "04/08/2029",
-      "hash": "68bc628c3473f11e3ef7428e643acdf3f3ac2b479d3692b58118c00971df89ff"
-    },
-    {
-      "id": "361318",
-      "number": "RFA-LM-28-001",
-      "title": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "02/11/2027",
-      "hash": "54ab9ed8ee3ea8256715d2a38145035558a39f98429be6dbeb1b95746be0a99e"
-    },
-    {
-      "id": "364165",
-      "number": "FA955027S0002",
-      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
-      "status": "posted",
-      "openDate": "10/28/2026",
-      "closeDate": "02/19/2027",
-      "hash": "67b8a92810d5b5b51b2cb315121fd9af11799e6d84e2d9b072a763ae5457c13d"
     },
     {
       "id": "364150",
@@ -9606,6 +7689,1932 @@
       "hash": "adad5c4345abe935642f29d1ce3737320c3f852ff7e3f6eb8ed1de6c0fe8f479"
     },
     {
+      "id": "363692",
+      "number": "NOAA-NMFS-FHQ-2027-33398",
+      "title": "National Bycatch Reduction Engineering Program (BREP) - FY2026/27",
+      "status": "posted",
+      "openDate": "08/24/2026",
+      "closeDate": "01/22/2027",
+      "hash": "8c3033f4170da965418896d3fed0db3ff860636fc58d67d620945ed951e064a9"
+    },
+    {
+      "id": "363699",
+      "number": "F26AS00105",
+      "title": "F26AS00105 National Fish Passage Program",
+      "status": "posted",
+      "openDate": "08/24/2026",
+      "closeDate": "04/30/2027",
+      "hash": "bf7b21161e7ce10e3ef50827f1f65fae6a8c0e4920e2a9408a349c5c9413fa42"
+    },
+    {
+      "id": "363697",
+      "number": "HRSA-27-053",
+      "title": "Appalachian Region Healthcare Support Program",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "e93adf8b28a36abded176d66f2783205ddd72bdcdfed03e034dfe8499d314249"
+    },
+    {
+      "id": "363446",
+      "number": "NHTSA-693JJ926R000024-FY26",
+      "title": "Innovative Traffic Safety Enforcement (ITSE) Grant Program",
+      "status": "posted",
+      "openDate": "08/03/2026",
+      "closeDate": "09/01/2027",
+      "hash": "7061e1a8e4d300f006af9705f7d91b06d1b57cd695a7f806048da1a80342c9d2"
+    },
+    {
+      "id": "363354",
+      "number": "CDC-RFA-CE22-22050601CONT27",
+      "title": "Drug-Free Communities (DFC) Support Program &ndash; Competing Continuation (Year 6)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "5b5d6fc59a99c1af354b802f03c031c981d129f901f11090b674964b8d1fd61c"
+    },
+    {
+      "id": "363781",
+      "number": "HRSA-27-013",
+      "title": "Native Hawaiian Health Care Improvement Act Program",
+      "status": "forecasted",
+      "openDate": "09/01/2026",
+      "closeDate": "",
+      "hash": "37da1f4b12da7df31fd073045dbada55dcb5330f3a6c61946675d7d77706beb2"
+    },
+    {
+      "id": "359940",
+      "number": "PAR-27-096",
+      "title": "Grants for Early Medical/Surgical Specialists' Transition to Aging Research (GEMSSTAR) (R03 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "09/01/2026",
+      "closeDate": "07/16/2028",
+      "hash": "9c5ca1e5494ea733a95ad3eb129586618abe09539537bc8f3c6de1ea52be60e4"
+    },
+    {
+      "id": "360909",
+      "number": "PAR-27-112",
+      "title": "Paul B. Beeson Emerging Leaders Career Development Award in Aging (K76 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "09/01/2026",
+      "closeDate": "06/12/2028",
+      "hash": "a09c6d37b24c7b82572a7efec9350189d527f99ebdadebd83ec95b616d34957e"
+    },
+    {
+      "id": "363782",
+      "number": "CDC-RFA-CE-27-0062",
+      "title": "Supporting Community Application of Life-Saving Evidence to Prevent Injury and Violence (SCALE)",
+      "status": "forecasted",
+      "openDate": "09/01/2026",
+      "closeDate": "",
+      "hash": "ef090c2e795314da76cbbec4a364ef283724e287f51bd3328c144ba0d625533d"
+    },
+    {
+      "id": "363786",
+      "number": "DFOP0018819",
+      "title": "Egypt  Annual Program Statement",
+      "status": "posted",
+      "openDate": "09/02/2026",
+      "closeDate": "01/01/2099",
+      "hash": "a3c7b3d8da729ed768636cdc98844b7c29a97a3e0b0e687f5cf26ccf3648108a"
+    },
+    {
+      "id": "363800",
+      "number": "RFA-RM-28-004",
+      "title": "NIH Director's Early Independence Award (DP5 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "b17133d4a6c661036a88be4cc67be82b4582209da9da2547cf8d151c9107c169"
+    },
+    {
+      "id": "363801",
+      "number": "RFA-RM-28-001",
+      "title": "NIH Director's Pioneer Award (DP1 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "d0597ef97263aa6a9038b5de3a45ee719af3cc0c47de018461f320548fdcf9a4"
+    },
+    {
+      "id": "363799",
+      "number": "RFA-RM-28-002",
+      "title": "NIH Director's New Innovator Award (DP2 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "ea4c14a7f20eaf7db34694ca217007de8e4413a5eb2b5acc43ba801aa52799a9"
+    },
+    {
+      "id": "363802",
+      "number": "RFA-RM-28-003",
+      "title": "NIH Director's Transformative Research Award (R01 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "083f284c2c273ca8a72e4673965819653ef89426089dbeb6b6566a3aed218d55"
+    },
+    {
+      "id": "359675",
+      "number": "RFA-HL-27-004",
+      "title": "Limited Competition: Small Grant Program for NHLBI K01/K08/K23/K25 Recipients (R03 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "05/12/2026",
+      "closeDate": "11/07/2028",
+      "hash": "14fa56ab2a79c43bcad69996c91ca8120ba9f3b237b5eef4321402b9fb08bf6a"
+    },
+    {
+      "id": "363696",
+      "number": "AC-08-28-26",
+      "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants",
+      "status": "posted",
+      "openDate": "08/28/2026",
+      "closeDate": "01/13/2027",
+      "hash": "ebb6a79a1db1dfec4db7b74d2d43d7972356bed13bbd208e17e579e56ba823ee"
+    },
+    {
+      "id": "363738",
+      "number": "HR001126S0015",
+      "title": "Defense Sciences Office (DSO) Office-wide BAA",
+      "status": "posted",
+      "openDate": "08/28/2026",
+      "closeDate": "08/27/2027",
+      "hash": "6a2e17e06220aecda458b32659f97146a98ac97628d3295bc8ac27c7cc1a7f83"
+    },
+    {
+      "id": "360404",
+      "number": "PAR-27-065",
+      "title": "NINDS Efficacy and Exploratory Clinical Trials (UG3/UH3 - Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "03/09/2029",
+      "hash": "7e3f3ca37e7f6858457be52f69ab2eda0001c4b6cfdeb858f8d02866fe0b1226"
+    },
+    {
+      "id": "360398",
+      "number": "RFA-NS-27-002",
+      "title": "BRAIN Initiative: Integrative Team-Research BRAIN Circuits Program - iBCP (RM1 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "06/23/2028",
+      "hash": "35d927f48be1ba7d5f1d80094c70309bf5487980fbb1b3182d89c58b3e65826d"
+    },
+    {
+      "id": "360393",
+      "number": "PAR-28-062",
+      "title": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "01/25/2027",
+      "hash": "6f90b9450fcc36a27c205c545351a265c4b0ec61c7c1f96e982deb7699165b40"
+    },
+    {
+      "id": "360947",
+      "number": "PAR-27-068",
+      "title": "Limited Competition: NIGMS Mature Synchrotron Resources (MSR) for Structural Biology (P30 - Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "10/02/2028",
+      "hash": "f5307d4fddbdcedf8bb5e900151f9bbbc4db51e44c2554f6f45aa04bbdd44505"
+    },
+    {
+      "id": "361518",
+      "number": "PAR-27-053",
+      "title": "Exploratory Clinical Neuroscience Research on Substance Use Disorders (R61/R33 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "06/16/2028",
+      "hash": "c27a55a1214a5d200a9b5e0202065336f3d211481b3a4e03dfa5cdf6e3640fa3"
+    },
+    {
+      "id": "363745",
+      "number": "FA955026S0002",
+      "title": "Air Force Basic Research Sciences Conference and Workshop Support",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "08/31/2029",
+      "hash": "ae66d5c91c9447b975adf96a7b51f4140c504372255dccdd3571b63c0475603d"
+    },
+    {
+      "id": "361833",
+      "number": "RFA-AI-27-014",
+      "title": "Development of Candidate Medical Countermeasures (MCMs) and Technologies Against Radiological/Nuclear or Chemical Threats (U01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "09/01/2026",
+      "closeDate": "10/09/2028",
+      "hash": "52208cf2a113062183d71b7d2e2d268a06507ad503d05169cd93abfd286de33e"
+    },
+    {
+      "id": "358684",
+      "number": "PD-25-275Y",
+      "title": "The Research on Research Security Program (RoRS)",
+      "status": "posted",
+      "openDate": "04/16/2025",
+      "closeDate": "09/01/2076",
+      "hash": "9cbee34ecd49fef2c5fce91f99f9b72a790a8cc399e1162ddc78da9aea8ae704"
+    },
+    {
+      "id": "360574",
+      "number": "PAR-27-127",
+      "title": "Silvio O. Conte Centers for Basic Neuroscience or Translational Mental Health Research (P50 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "09/01/2026",
+      "closeDate": "05/25/2028",
+      "hash": "43833e065f20a4e9bd86ace8ae290f8f01a53407e43b352c8f741406dd25902b"
+    },
+    {
+      "id": "363748",
+      "number": "CDC-RFA-JG-27-0077",
+      "title": "Informing global polio eradication efforts through innovative modeling approaches",
+      "status": "forecasted",
+      "openDate": "08/31/2026",
+      "closeDate": "",
+      "hash": "a4df8e14ba4509ab8c54417613c1629626053f7d24d51f2b3571fa765185348e"
+    },
+    {
+      "id": "363680",
+      "number": "RFA-DA-28-001",
+      "title": "Single Cell Opioid Responses in the Context of HIV (SCORCH) Program: Phase 2",
+      "status": "forecasted",
+      "openDate": "08/20/2026",
+      "closeDate": "",
+      "hash": "70fc05404a00ad9f37ee17055393edafae5064069b8cdb25a209799a8df4e67b"
+    },
+    {
+      "id": "363679",
+      "number": "PAR-28-059",
+      "title": "Translational Research in Maternal and Pediatric Pharmacology and Therapeutics",
+      "status": "forecasted",
+      "openDate": "08/20/2026",
+      "closeDate": "",
+      "hash": "692f6ad05c283f3d5c3f3b6a8e763c1adcccf07cdc969fb0ac5bb24d2efa9c42"
+    },
+    {
+      "id": "363681",
+      "number": "RFA-HD-28-004",
+      "title": "Senator Paul D. Wellstone Muscular Dystrophy Specialized Research Centers (MDSRC)",
+      "status": "forecasted",
+      "openDate": "08/20/2026",
+      "closeDate": "",
+      "hash": "3ba5b1ad1fef9367370a0c8ff74e6bcad54d52a9c3170d065d8392dff207be1c"
+    },
+    {
+      "id": "363677",
+      "number": "HQ003426NFOECAD06",
+      "title": "National Center for Narrative Intelligence (NCNI)",
+      "status": "posted",
+      "openDate": "08/20/2026",
+      "closeDate": "08/19/2031",
+      "hash": "08bcdece2a536836f5a3d186134624705190ecb64193224e90441337826717bc"
+    },
+    {
+      "id": "362063",
+      "number": "PD-26-366Y",
+      "title": "Transport Phenomena (TP)",
+      "status": "posted",
+      "openDate": "04/24/2026",
+      "closeDate": "08/20/2076",
+      "hash": "aa2dc6df04bb341c0345c6621b6069090f89cfacdfc2b56b6bbe2172a3934539"
+    },
+    {
+      "id": "363678",
+      "number": "RFA-DK-28-116",
+      "title": "Multimodal AI to Accelerate Precision Medicine for Type 1 Diabetes (U01- Clinical Trials Not Allowed)",
+      "status": "forecasted",
+      "openDate": "08/20/2026",
+      "closeDate": "",
+      "hash": "c2c42812fb51b199db6f618473ffc84be62cb6a654f9383a33608d695709f0fe"
+    },
+    {
+      "id": "363683",
+      "number": "CDC-RFA-CE-27-0006",
+      "title": "Modernizing Violent Death and Suicide Surveillance Using the National Violent Death Reporting System (NVDRS)",
+      "status": "forecasted",
+      "openDate": "08/20/2026",
+      "closeDate": "",
+      "hash": "32d096db2a072c2c87c491bf95e10a9a971437a5ac6eb4c00f2cba612d0cc1ab"
+    },
+    {
+      "id": "351404",
+      "number": "HM047623BAA0001",
+      "title": "Boosting Innovative GEOINT - Science &amp; Technology  Broad Agency Announcement (BIG-ST BAA)",
+      "status": "posted",
+      "openDate": "12/15/2023",
+      "closeDate": "12/14/2026",
+      "hash": "b2f7639a49585d00df7592f905d13e89404e35f4bc516eed695d3237dabe1043"
+    },
+    {
+      "id": "360205",
+      "number": "USDA-NIFA-AFRI-011134",
+      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
+      "status": "posted",
+      "openDate": "08/01/2025",
+      "closeDate": "12/31/2026",
+      "hash": "c5db516e176c64c1595c22843b5ccb87c0f35cd0b3c82d25265c8aa50a80aefd"
+    },
+    {
+      "id": "363693",
+      "number": "HRSA-27-037",
+      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "75e8f4e12a4091cd86a2b3b99e5ea981cc3b005fa0dd7b3fe8ea467942fa63c4"
+    },
+    {
+      "id": "363694",
+      "number": "HRSA-27-050",
+      "title": "Children and Youth with Special Health Care Needs Research Network",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "a8b6b6f839abd8827213168fe2ce0dba5286e81b8c151bfa2e17641c0b17e3c2"
+    },
+    {
+      "id": "363695",
+      "number": "PAR-28-060",
+      "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "2127d0ff8f96401bb2aae8112d0ce259279a91f0d07b360463d74baec04c2923"
+    },
+    {
+      "id": "360883",
+      "number": "PAR-27-056",
+      "title": "Limited Competition: Institutional Development Award (IDeA) for Clinical &amp; Translational Research (CTR) (P30 - CT Optional)",
+      "status": "posted",
+      "openDate": "08/19/2026",
+      "closeDate": "05/30/2029",
+      "hash": "426644c3f425917e243756f7a741cff4e666388a7e50c2f5cd1acfa23bd2e19c"
+    },
+    {
+      "id": "360611",
+      "number": "PAR-27-054",
+      "title": "Limited Competition: Centers of Biomedical Research Excellence: Development Phase (COBRE-D) (P30 - Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "08/19/2026",
+      "closeDate": "05/26/2029",
+      "hash": "ab89183bc9ac5fad06652b58edd38a7449d640071683d5a6a524c48218836c09"
+    },
+    {
+      "id": "362681",
+      "number": "FA955026S0001",
+      "title": "Research Interests of the Air Force Office of Scientific Research",
+      "status": "posted",
+      "openDate": "06/04/2026",
+      "closeDate": "",
+      "hash": "43278608a0b8a680fbac034d5e409a948a6f36f7e57a2fe6f31f2cd3f4d357f2"
+    },
+    {
+      "id": "363713",
+      "number": "RFA-MD-27-004",
+      "title": "Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "08/25/2026",
+      "closeDate": "",
+      "hash": "4f1cc496e3b63aab8760942af68ddcf9dcc326d047e14b66f2400c83735c8f7d"
+    },
+    {
+      "id": "363407",
+      "number": "HRSA-27-028",
+      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "b4083928b1dd7cdd4c049bcc9e55bc8ace3539dc9fdc37f63280032de581e3a8"
+    },
+    {
+      "id": "358991",
+      "number": "PAR-27-026",
+      "title": "Avant Garde/Avenir Awards for Investigators Conducting High Risk/High Reward Research on HIV and Substance Use (or Substance Use Disorders) (DP1 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "06/09/2026",
+      "closeDate": "09/25/2028",
+      "hash": "51c95df2d9d6f0e8e832a8bf9df1eea28ad242a5d3e952e46f09f861e9434d32"
+    },
+    {
+      "id": "363729",
+      "number": "NOAA-NMFS-SE-2027-33642",
+      "title": "SEFSC Bluefin Tuna Research Program",
+      "status": "posted",
+      "openDate": "08/27/2026",
+      "closeDate": "12/31/2026",
+      "hash": "67356017863716057326b9d67c2871e8932f5d690b6bc40ae9d632b4d6948b56"
+    },
+    {
+      "id": "362984",
+      "number": "2027FCAHDOM02",
+      "title": "NEA Arts and Artifacts Domestic Indemnity Program 2, FY2027 (6/27)",
+      "status": "posted",
+      "openDate": "06/26/2026",
+      "closeDate": "06/07/2027",
+      "hash": "4a3701de210571703dcdf17606f031304a9a22955fe8096cb54a8611a97c35c5"
+    },
+    {
+      "id": "360543",
+      "number": "PAR-27-072",
+      "title": "Bioengineering Research Grants (BRG) (R01 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "05/04/2026",
+      "closeDate": "07/05/2029",
+      "hash": "d053cae16b726b5614956e8ffec65944f3eb2f351cbe1f63becce2177902b4b4"
+    },
+    {
+      "id": "356605",
+      "number": "N0001425SB001",
+      "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
+      "status": "posted",
+      "openDate": "10/01/2024",
+      "closeDate": "03/31/2027",
+      "hash": "49db2588608bae3297ac4a5c1e9aa63f5be6a547361150b7539e7f0bd9444771"
+    },
+    {
+      "id": "360546",
+      "number": "RFA-OD-27-007",
+      "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/11/2028",
+      "hash": "f25add6e0408fa10692eb211557fc1e363cc07a3df83d71a12883a7c59d4821c"
+    },
+    {
+      "id": "364346",
+      "number": "EPA-OA-OASES-26-13",
+      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "33cbc2563e7bc5827b69c7427aa9d19188192d83befd1f0997b4d69f26159a05"
+    },
+    {
+      "id": "363752",
+      "number": "23-584",
+      "title": "IUSE: Innovation in Two-Year College STEM Education (ITYC)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "12/08/2027",
+      "hash": "ed7f4525ed6708134bbdf753e5dd2261fc8ef66b00098d222f694ecbf5ccc175"
+    },
+    {
+      "id": "360893",
+      "number": "RFA-AG-28-008",
+      "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias (R01 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "11/20/2025",
+      "closeDate": "",
+      "hash": "2a54df2f565a7124b0c8d33d2352f1dfc653a9e7f0feb8bd905ab2df307fe42a"
+    },
+    {
+      "id": "360894",
+      "number": "RFA-AG-28-007",
+      "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias (R01 Clinical Trials Optional)",
+      "status": "forecasted",
+      "openDate": "11/20/2025",
+      "closeDate": "",
+      "hash": "f6dc010a6edb0b8c6ff55a313d1cfb1509aa6221a733320f284bea27a9bf09b8"
+    },
+    {
+      "id": "364031",
+      "number": "PIH-2600-DC-0023",
+      "title": "Community Development Block Grant Program for Indian Tribes and Alaska Native Villages",
+      "status": "forecasted",
+      "openDate": "10/06/2026",
+      "closeDate": "",
+      "hash": "ca7afd0dd7a662d4f20ad6bd966e86345db959a44268e76378e5f1143038f62f"
+    },
+    {
+      "id": "364363",
+      "number": "2027NEA01GAP1",
+      "title": "NEA Grants for Arts Projects 1, FY 2028",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/11/2027",
+      "hash": "583cdc86c48858085a5e94056843b079cb8e0d3b9baf2587af0e74730bf15176"
+    },
+    {
+      "id": "363516",
+      "number": "HRSA-27-022",
+      "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
+      "status": "forecasted",
+      "openDate": "08/10/2026",
+      "closeDate": "",
+      "hash": "fec0b568308e0a71dae490a3997bbb266dfe10c2042dcad8e170729753689d7c"
+    },
+    {
+      "id": "364365",
+      "number": "2027NEA01RESEARCHLABS",
+      "title": "NEA Research Labs, FY 2028",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "03/29/2027",
+      "hash": "96ad60db39712ac82d629fb030c8d9bfde3e1b7d2bbb884262beba91dca76a6b"
+    },
+    {
+      "id": "364364",
+      "number": "2027NEA01RESEARCHGRANTS",
+      "title": "NEA Research Grants in the Arts, FY 2028",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "03/29/2027",
+      "hash": "03ece75b1ae1dfd33f869e4a94f696ac8f4a2b7951899ad452699505a372fb1b"
+    },
+    {
+      "id": "364097",
+      "number": "O-BJA-2026-172793",
+      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
+      "status": "posted",
+      "openDate": "10/15/2026",
+      "closeDate": "12/22/2026",
+      "hash": "4d3fe9cf81285dc0ed6b49e5f718f4731c88031a99faeb517de5d68b65468f2c"
+    },
+    {
+      "id": "364358",
+      "number": "O-OJJDP-2025-172837",
+      "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
+      "status": "posted",
+      "openDate": "12/09/2026",
+      "closeDate": "01/15/2027",
+      "hash": "b9dbc0f523cc45645c7e2f53187d4ef93df7fd1c95852f208b143e1f4798d888"
+    },
+    {
+      "id": "363972",
+      "number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
+      "title": "Field Initiated Projects Program (Research)",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "4b692521dc85dc080462d315b449921cbf56bd1c764a2ee23ed3cead0bab9f1a"
+    },
+    {
+      "id": "363971",
+      "number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
+      "title": "Field Initiated Projects Program (Development)",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "db21873e872db8fa1b2ac2ab61350f2be51920111ace8f39d56a43bd064131b7"
+    },
+    {
+      "id": "343653",
+      "number": "W81XWH-22-DHAPP",
+      "title": "Department of Defense HIV/AIDS Prevention Program",
+      "status": "posted",
+      "openDate": "09/19/2022",
+      "closeDate": "09/18/2027",
+      "hash": "b4becae8e366fdc271bbfd88568452a636e4eec7ac4db98ffcf4e2b73ffaf579"
+    },
+    {
+      "id": "363142",
+      "number": "CDC-RFA-PS-27-0011",
+      "title": "National Viral Hepatitis Education, Awareness, and Capacity Building for Communities and Providers",
+      "status": "forecasted",
+      "openDate": "07/09/2026",
+      "closeDate": "",
+      "hash": "d201285078b0e5b5854246aa5c3f5b3dcdd8b79731bbc28743c2d5db5d9e7db1"
+    },
+    {
+      "id": "363153",
+      "number": "CDC-RFA-CK-27-0046",
+      "title": "Continuing Enhanced National Surveillance for Prion Diseases in the United States",
+      "status": "forecasted",
+      "openDate": "07/10/2026",
+      "closeDate": "",
+      "hash": "fc3bf0e55f110f509935818ed5a108aab52c6d87f4ff9fb8a8e11130fe149cde"
+    },
+    {
+      "id": "363059",
+      "number": "RFA-CE-27-019",
+      "title": "New Investigator Grants to Conduct Research to Prevent Interpersonal Violence and Suicide Among Children and Adolescents (K01)",
+      "status": "forecasted",
+      "openDate": "07/02/2026",
+      "closeDate": "",
+      "hash": "741263db2b1b47d3e856cc4ab2b7e648b1897fa9e3504ffb0b22dcfc6352c33f"
+    },
+    {
+      "id": "363168",
+      "number": "RFA-CA-28-002",
+      "title": "Advanced Development and Validation of Emerging Technologies for Basic and Clinical Cancer Research (R33 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/14/2026",
+      "closeDate": "",
+      "hash": "29dfc3eeb8f957d36f8320f426a83923a3cc14d46837d8738e65e68944f3e00c"
+    },
+    {
+      "id": "363169",
+      "number": "RFA-CA-28-001",
+      "title": "Early-Stage Innovative Technology Development for Basic and Clinical Cancer Research (R61 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/14/2026",
+      "closeDate": "",
+      "hash": "ea841438b5f66a3371fc98f4b4f60791156dff51fcf230c1b6e56801b23d50c6"
+    },
+    {
+      "id": "363166",
+      "number": "HRSA-27-069",
+      "title": "Ryan White HIV/AIDS Program Part C Capacity Development Program",
+      "status": "forecasted",
+      "openDate": "07/13/2026",
+      "closeDate": "",
+      "hash": "5ba156f7c56e44f4c53c4e02cc5b525a090639724930595b69d8341a1f1c319f"
+    },
+    {
+      "id": "363148",
+      "number": "PDR-2600-DC-0079",
+      "title": "Eviction Protection Grant Program",
+      "status": "forecasted",
+      "openDate": "07/10/2026",
+      "closeDate": "",
+      "hash": "ff907f1c7352959d563a64d585fc84b06f0dc7d813853bc9d8c9cdddb8518666"
+    },
+    {
+      "id": "363151",
+      "number": "DHS-26-MT-144-000-99",
+      "title": "Fiscal Year 2026 Flood Mitigation Assistance Swift Current",
+      "status": "posted",
+      "openDate": "07/14/2026",
+      "closeDate": "01/31/2028",
+      "hash": "b9267cf4a9f9e47377bf15c2d8019edeff625a577e7ddf9d605917cc831cb230"
+    },
+    {
+      "id": "363049",
+      "number": "PAR-28-039",
+      "title": "Digital Health Technology and Reciprocal Innovation to Improve Clinical and Public Health Outcomes",
+      "status": "forecasted",
+      "openDate": "07/02/2026",
+      "closeDate": "",
+      "hash": "8b2cae4a444f88815d018a25fd1514ba4ed69a7d18693438b48d97a0c7a9182a"
+    },
+    {
+      "id": "363036",
+      "number": "RFA-DK-28-312",
+      "title": "KUH P30 Resource Core Center (P30 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/01/2026",
+      "closeDate": "",
+      "hash": "11ff33bdc92d93cd27820fbeab9632eeb95be121cea5bdce84015858632928a9"
+    },
+    {
+      "id": "363039",
+      "number": "RFA-DK-28-313",
+      "title": "KUH U24 Center Coordinating Hub (U24 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/01/2026",
+      "closeDate": "",
+      "hash": "7a4d94cebbdd9a34d587aecaec6e77804d7f7798d74523b47284f2ff6257e857"
+    },
+    {
+      "id": "363050",
+      "number": "PAR-28-040",
+      "title": "International Research Scientist Development Award (IRSDA)",
+      "status": "forecasted",
+      "openDate": "07/02/2026",
+      "closeDate": "",
+      "hash": "25622d69b67e0c5937e61e56ba5c339fd972727a3d067bf792760617b810d8c9"
+    },
+    {
+      "id": "363210",
+      "number": "RFA-HD-28-003",
+      "title": "Elucidation and Validation of the role of Transporters in the Placenta, Lactating Mammary Gland, Developing Gut, and Blood Brain Barrier",
+      "status": "forecasted",
+      "openDate": "07/16/2026",
+      "closeDate": "",
+      "hash": "2285a265e912d932c8a19724dca99bf1fb7bac81d9031d0ce3a79d57b62f894f"
+    },
+    {
+      "id": "363204",
+      "number": "PAR-28-045",
+      "title": "Opportunities for Collaborative Research with the NIH Intramural Research Program (U01 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "07/16/2026",
+      "closeDate": "",
+      "hash": "6204931c528d31c44310dea5978951b3488945a13ff3bafbfa84710b0d3f5d36"
+    },
+    {
+      "id": "363217",
+      "number": "RFA-MD-27-001",
+      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "07/16/2026",
+      "closeDate": "",
+      "hash": "ce4bdd6aaa98dbacaacbaa030a25ad518ee727a5f12f97d9929de18df04d7f56"
+    },
+    {
+      "id": "357807",
+      "number": "PA-25-304",
+      "title": "NIH Exploratory/Developmental Research Project Grant (Parent R21 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/18/2024",
+      "closeDate": "01/07/2028",
+      "hash": "0f45fc7fc963087fd3cf22bf42076c40ec84c3b2ea886196243395be2a5b5fe6"
+    },
+    {
+      "id": "362077",
+      "number": "CPD-2600-DC-0099",
+      "title": "Preservation and Reinvestment Initiative for Community Enhancement (PRICE)",
+      "status": "forecasted",
+      "openDate": "04/27/2026",
+      "closeDate": "",
+      "hash": "b63d14c798bbeb27227e3edfab385d0ba9e7437d5c87435d0660088692624442"
+    },
+    {
+      "id": "363277",
+      "number": "HRSA-27-044",
+      "title": "Telehealth Nutrition Services Network Grant Program",
+      "status": "forecasted",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "hash": "a7b55222334e5543bec4fa697d2d43d45a1092ae90ba5314a9d863959c79202c"
+    },
+    {
+      "id": "362574",
+      "number": "PAR-28-024",
+      "title": "Single Source: Institutional Development Award (IDeA) Clinical Research Resource Center (I-CRRC)",
+      "status": "forecasted",
+      "openDate": "05/27/2026",
+      "closeDate": "",
+      "hash": "da42361073fa54f0e66724800b53d54ed088ab17fedad032f206ac752b7d1b89"
+    },
+    {
+      "id": "363274",
+      "number": "HRSA-27-055",
+      "title": "Chronic Care Telehealth Centers of Excellence Program",
+      "status": "forecasted",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "hash": "24c7e2f898a21b10692437a9afb5619ca18e05e79eb9cc8260c07b2a196f3ead"
+    },
+    {
+      "id": "363272",
+      "number": "HRSA-27-062",
+      "title": "Centers of Excellence (COE)",
+      "status": "forecasted",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "hash": "4d2eb2b384a7b202adb7f05f20acd5c08970bf15d158c37529bf327336aa85df"
+    },
+    {
+      "id": "363291",
+      "number": "RFA-OH-27-042",
+      "title": "NIOSH Support for Conferences and Scientific Meetings (U13 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "07/22/2026",
+      "closeDate": "",
+      "hash": "9581e45edfb672ee98f1638264ba848e7e45528b87578d3440b68476b2c22fbc"
+    },
+    {
+      "id": "363412",
+      "number": "HRSA-27-038",
+      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
+    },
+    {
+      "id": "363413",
+      "number": "HRSA-27-057",
+      "title": "Family-to-Family Health Information Centers (F2F HIC)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "1b8bc3b839cb6b42e502c207580b4108302e9b4ae6d6c082839672a569ef1a19"
+    },
+    {
+      "id": "363410",
+      "number": "HRSA-27-034",
+      "title": "Leadership Education in Adolescent Health (LEAH)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "dae6ba0460bdd71f53188ea5eeab65a6e8ceb45b5b1ac648e7425da002b2a620"
+    },
+    {
+      "id": "363411",
+      "number": "HRSA-27-036",
+      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "7bf3809892941a32e3aad7f520908e092b4511db2644290bd9a1fded411d6fa9"
+    },
+    {
+      "id": "363416",
+      "number": "CDC-RFA-TO-23-00010101SUPP27",
+      "title": "Strengthening Public Health Systems and Services in Indian Country",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "e32bb85a2d818816c14fdaa51206f87f973bec9d742dcb681e312ccdf9025fe5"
+    },
+    {
+      "id": "363415",
+      "number": "HRSA-27-068",
+      "title": "Ryan White HIV/AIDS Program Part D - Women, Infants, Children and Youth Grant Supplemental Funding",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "2430ac25fcdd23d3ebe493aa4cf0d11c7abd965a2dd3e6cae090e77a040c313b"
+    },
+    {
+      "id": "363414",
+      "number": "HRSA-27-078",
+      "title": "Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "1905f6ca17c1ceb30d4f75fefe03c8a1a51ae5d81c0ae7ac6bc6083b87c30fb8"
+    },
+    {
+      "id": "363242",
+      "number": "DOT-HASS-FY26-DIIG",
+      "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
+      "status": "forecasted",
+      "openDate": "07/20/2026",
+      "closeDate": "",
+      "hash": "eac13aac4a6fbd836f21b209fbd7e62ce4909437ef7a20a82662e5d79ee20b5e"
+    },
+    {
+      "id": "363069",
+      "number": "VA-NCA-VLGP-FY2027",
+      "title": "Veterans Legacy Grants Program",
+      "status": "forecasted",
+      "openDate": "07/06/2026",
+      "closeDate": "",
+      "hash": "47151aece91f59164e1ba4f7f1483c0508b4e6dec4c6aa0d1b15357b0c925af5"
+    },
+    {
+      "id": "363342",
+      "number": "RFA-IP-27-035",
+      "title": "Expanded Surveillance for Pediatric Infectious Diseases",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "6c296b0dee0ffc41602eeb6ee5807ce7a7cbf4ee59f6643cba6dcb712537e49d"
+    },
+    {
+      "id": "363332",
+      "number": "RFA-CK-27-106",
+      "title": "Early Detection, Response, and Control of Global Rabies Outbreaks and Associated Threats to America's Dog-Rabies Free Status",
+      "status": "forecasted",
+      "openDate": "07/27/2026",
+      "closeDate": "",
+      "hash": "979c6bcf11d75bdae2ccd3dcefff217d6abeff2db036a128d59b5e67d7a8ffbe"
+    },
+    {
+      "id": "349586",
+      "number": "HT9425-23-S-SOC1",
+      "title": "BROAD AGENCY ANNOUNCEMENT (BAA) for Extramural Biomedical and Human Performance Research and Development Department of Defense",
+      "status": "posted",
+      "openDate": "07/27/2023",
+      "closeDate": "07/31/2028",
+      "hash": "562f74428d2eefd6c4826241f2a7f8767ce2a0446bc72756b33a63a061cbac99"
+    },
+    {
+      "id": "363391",
+      "number": "PAR-28-037",
+      "title": "Investigator-Focused Award (Parent R35)",
+      "status": "forecasted",
+      "openDate": "07/30/2026",
+      "closeDate": "",
+      "hash": "2694eba1fd5c55411a86bbbf606c225c41ea227e8219f3fe9c6127d1527d6d8b"
+    },
+    {
+      "id": "363389",
+      "number": "CDC-RFA-PS-27-0061",
+      "title": "Demonstration Projects for Whole-Person Health Models for Women Living with HIV in the South",
+      "status": "forecasted",
+      "openDate": "07/29/2026",
+      "closeDate": "",
+      "hash": "cdd291ec5db9accbdfef0b248477593868f2f51b827db8bedf1c76880a5973c4"
+    },
+    {
+      "id": "363454",
+      "number": "RFA-DK-28-115",
+      "title": "Single Source Competition for Continuation of Understanding and Targeting the Pathophysiology of Youth-Onset Type 2 Diabetes Clinical Centers (U01 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "08/04/2026",
+      "closeDate": "",
+      "hash": "0dd8ee9d67dfd291f0079792c5a78b9b17e61b56b6a6001b6a6b236f42c85415"
+    },
+    {
+      "id": "363473",
+      "number": "RFA-RM-28-005",
+      "title": "RNomics Technology Enhancement Centers",
+      "status": "forecasted",
+      "openDate": "08/05/2026",
+      "closeDate": "",
+      "hash": "9915b56e2a0de538014afe1d42b88ffc5df46dee54257d9b2055a7aa797c0c3b"
+    },
+    {
+      "id": "363126",
+      "number": "RFA-OD-28-001",
+      "title": "Tobacco Centers of Regulatory Science (TCORS) (Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "07/09/2026",
+      "closeDate": "",
+      "hash": "d02a6f78911a9aba8acf887034f94ce74d6cab2d20e8c251694aaef7ec3e538a"
+    },
+    {
+      "id": "359996",
+      "number": "NNH25ZDA001N-RRNES",
+      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
+      "status": "posted",
+      "openDate": "07/11/2025",
+      "closeDate": "12/31/2026",
+      "hash": "b4b12d2510e755263d6127e821f4d2ab8ac52fa36d90c533c20572ad87636588"
+    },
+    {
+      "id": "363054",
+      "number": "RFA-OH-27-031",
+      "title": "World Trade Center Health Program Mentored Research Scientist Career Development Award (K01)",
+      "status": "forecasted",
+      "openDate": "07/02/2026",
+      "closeDate": "",
+      "hash": "1eb16e0c6182f14d9a59e68c1b46c401a879db1b5a4b4ec4361d4123c64b0d36"
+    },
+    {
+      "id": "363167",
+      "number": "HRSA-27-079",
+      "title": "Ryan White HIV/AIDS Program (RWHAP) Integrated HIV/AIDS Planning Resource Allocation Cooperative Agreement",
+      "status": "forecasted",
+      "openDate": "07/13/2026",
+      "closeDate": "",
+      "hash": "a702648c2a6db5a3ab3ca5336309a8f2b50c2d9452be4cd00af94e560f8efb74"
+    },
+    {
+      "id": "363163",
+      "number": "HRSA-27-070",
+      "title": "Ryan White HIV/AIDS Program Part B States/Territories Supplemental Grant Program",
+      "status": "forecasted",
+      "openDate": "07/13/2026",
+      "closeDate": "",
+      "hash": "7127ff12d73b4b7a4e058262a82952a02c97beb0ac7e05b6053fde163987ce80"
+    },
+    {
+      "id": "362996",
+      "number": "RFA-ES-27-003",
+      "title": "Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "06/29/2026",
+      "closeDate": "",
+      "hash": "2f666fcef7a0636901df5da9bd00fd68feeecbad2e62ce440178de764b994142"
+    },
+    {
+      "id": "363025",
+      "number": "PAR-27-125",
+      "title": "Multi-Site Investigator-Initiated Clinical Trials (Collaborative UG3/UH3 Clinical Trial Required)",
+      "status": "forecasted",
+      "openDate": "07/01/2026",
+      "closeDate": "",
+      "hash": "2f4e3e1eb03171c819028424fd5ff66075c79b940b172cc9181640df7fadead0"
+    },
+    {
+      "id": "363037",
+      "number": "RFA-DK-28-114",
+      "title": "NIDDK Multi-Purpose Resource-Related, Multi-Component Research Services Centers Cooperative Agreement (U2C - Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "07/01/2026",
+      "closeDate": "",
+      "hash": "03458d1953fac49f1f37973c81d26516ae5864573966174fd2c48b54279f5e9f"
+    },
+    {
+      "id": "363350",
+      "number": "RFA-CA-28-003",
+      "title": "Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "39336df6e156a79e974272d8ff2a714959c39a1e9dc9a802a8a79bb3f9285abc"
+    },
+    {
+      "id": "363353",
+      "number": "CDC-RFA-CE-27-0058",
+      "title": "Drug-Free Communities (DFC) Support Program &ndash; NEW (Year 1)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "e78f545c46ea2cb0d14d5c51275a2ea234b523c0b0a5b308c24f96b481ee5e20"
+    },
+    {
+      "id": "363329",
+      "number": "CDC-RFA-CE-27-0024",
+      "title": "Comprehensive Suicide Prevention Program for States",
+      "status": "forecasted",
+      "openDate": "07/27/2026",
+      "closeDate": "",
+      "hash": "e338f968397ec414494036666780caf488b2cbf2d37aced9eab4dbfed289bc2b"
+    },
+    {
+      "id": "363330",
+      "number": "CDC-RFA-DP-27-0043",
+      "title": "Statewide Perinatal Quality Collaboratives: Improving Perinatal Care and Outcomes",
+      "status": "forecasted",
+      "openDate": "07/27/2026",
+      "closeDate": "",
+      "hash": "6b78b5e3f8bd5f578e1ea06082f9fe93f3877f2e2dbcfee84a6c59870f5b7eb3"
+    },
+    {
+      "id": "330175",
+      "number": "FA7000-21-S-0001",
+      "title": "Research Interests of the United States Air Force Academy (formerly USAFA-BAA-2021)",
+      "status": "posted",
+      "openDate": "12/02/2020",
+      "closeDate": "",
+      "hash": "d44c197d19796efb0f470b3741d5b0bd0419327f26c223fa15a7358033e76645"
+    },
+    {
+      "id": "363343",
+      "number": "RFA-IP-27-026",
+      "title": "Improving Protection against Influenza and Other Respiratory Pathogens: the US Flu VE Network",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "3b3070ae2319f7635dd6c1f76614f0ff091d0c544964d7ca710df2f6108fae44"
+    },
+    {
+      "id": "363341",
+      "number": "RFA-DP-27-030",
+      "title": "Health Promotion and Disease Prevention Research Centers:  2027 Special Interest Project Supplements (SIPS)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "d526b7d1ddd6d03847b1aa4aa569e77b45e65daa800e1f0bed28073bd511781d"
+    },
+    {
+      "id": "363356",
+      "number": "CDC-RFA-PS-27-0005",
+      "title": "The National Network of STI Prevention Training Centers (NNPTC)",
+      "status": "forecasted",
+      "openDate": "07/28/2026",
+      "closeDate": "",
+      "hash": "a8d9f6d7559eab0bea044b0dae11b429310d95e513832a0cab61db38bbbb0424"
+    },
+    {
+      "id": "363650",
+      "number": "HHS-2027-IHS-BH2I-0001",
+      "title": "Behavioral Health Integration Initiative",
+      "status": "forecasted",
+      "openDate": "08/18/2026",
+      "closeDate": "",
+      "hash": "de3102960ed315aeb383722e67856e531352b1f4836f067072622f8209368da7"
+    },
+    {
+      "id": "363652",
+      "number": "HHS-2027-IHS-SAPTA-0001",
+      "title": "Substance Abuse Prevention, Treatment, and Aftercare",
+      "status": "forecasted",
+      "openDate": "08/18/2026",
+      "closeDate": "",
+      "hash": "7dc8f190e01122cc875c531aa34fcdb05b74c8261279131690f3c8d50cd053bf"
+    },
+    {
+      "id": "363653",
+      "number": "HHS-2027-IHS-ZSI-0001",
+      "title": "Zero Suicide Initiative",
+      "status": "forecasted",
+      "openDate": "08/18/2026",
+      "closeDate": "",
+      "hash": "ef40769d6852d5492a49d15b9c9f1a5c3edeb6ff40979eb8ac5ba03f594d8df5"
+    },
+    {
+      "id": "360402",
+      "number": "RFA-NS-28-010",
+      "title": "BRAIN Initiative: Research Opportunities Using Invasive Neural Recording and Stimulating Technologies in the Human Brain (R01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "09/30/2026",
+      "closeDate": "02/08/2029",
+      "hash": "280d02b23f2785b419f8473d030d0a482faac70fcdbeefbbc1cc34407ae2f822"
+    },
+    {
+      "id": "362717",
+      "number": "P26AS00146",
+      "title": "Readiness and Recreation Initiative (RARI) &ndash; Recurring 5 Year Notice",
+      "status": "posted",
+      "openDate": "06/08/2026",
+      "closeDate": "11/30/2030",
+      "hash": "17430d69979a6f48b7041d1bd9b77155950add428e8736fa95289a524a6b2b63"
+    },
+    {
+      "id": "363991",
+      "number": "PAR-28-074",
+      "title": "Early to Definitive Clinical Trials (R61/R33 Clinical Trial Required)",
+      "status": "forecasted",
+      "openDate": "09/29/2026",
+      "closeDate": "",
+      "hash": "c5325db9ea00a8a061e7caa3fc089cec0fec70448b63f67c56a9aefd8ce5a908"
+    },
+    {
+      "id": "352741",
+      "number": "N00173-24-S-BA01",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+      "status": "posted",
+      "openDate": "03/01/2024",
+      "closeDate": "12/30/2026",
+      "hash": "ab381a03ab76a53b3f97073a6612f421c657904ee2fd7fad3baea65eb9f03f98"
+    },
+    {
+      "id": "342475",
+      "number": "22-615",
+      "title": "NSF Dynamic Language Infrastructure - NEH Documenting Endangered Languages (DLI-DEL)",
+      "status": "posted",
+      "openDate": "07/17/2022",
+      "closeDate": "02/16/2027",
+      "hash": "d6b0a69d611a9378c4477166a21ac63e489a8c8ef41c4ca53be7f204e0508b28"
+    },
+    {
+      "id": "360606",
+      "number": "RFA-CA-27-005",
+      "title": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "08/31/2026",
+      "closeDate": "01/11/2027",
+      "hash": "4a402670576d8b301e13c76dc4f5ddf8969031e4c04302311acc3d842ba0efe4"
+    },
+    {
+      "id": "359657",
+      "number": "RFA-MH-27-125",
+      "title": "Mechanistic Evaluation of Therapeutic Targets derived from Treatable Traits to Improve CNS Outcomes in People with HIV (R21/R33 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "09/30/2026",
+      "closeDate": "10/28/2027",
+      "hash": "a8deed696a2465fa220660917b1a7715361e689f6528ca7ad9002dd619ec1453"
+    },
+    {
+      "id": "344715",
+      "number": "23-525",
+      "title": "Oceanographic Facilities and Equipment Support",
+      "status": "posted",
+      "openDate": "12/01/2022",
+      "closeDate": "01/11/2027",
+      "hash": "1f975ab4ad5e9d341d70b03a9fdd71ffd2a7311034788f5e8e347d091948e3cf"
+    },
+    {
+      "id": "364021",
+      "number": "NNH25ZDA001N-GEO",
+      "title": "ROSES 2025: A.18 Geosphere",
+      "status": "posted",
+      "openDate": "10/02/2026",
+      "closeDate": "01/15/2027",
+      "hash": "734f3ff2af2cb70959799f79370f0cc0c24278a800f85571638ea05ddd729715"
+    },
+    {
+      "id": "357724",
+      "number": "25-522",
+      "title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Incubators for STEM Excellence (E-RISE)",
+      "status": "posted",
+      "openDate": "12/14/2024",
+      "closeDate": "08/10/2027",
+      "hash": "643030f2b0cb579d814e52dfa6f045a56f46227866c74fb8fdc8071a99d0db63"
+    },
+    {
+      "id": "346203",
+      "number": "PD-23-221Y",
+      "title": "Growing Research Access for Nationally Transformative Economic Development (GRANTED)",
+      "status": "posted",
+      "openDate": "02/17/2023",
+      "closeDate": "10/02/2076",
+      "hash": "3a0bdea924ee803fd6defaa5ff1d3228d7f7c1dccef939749ee2c2f58206e66f"
+    },
+    {
+      "id": "354269",
+      "number": "24-573",
+      "title": "EPSCoR Research Infrastructure Improvement Program: Focused EPSCoR Collaborations (FEC)",
+      "status": "posted",
+      "openDate": "05/17/2024",
+      "closeDate": "01/26/2027",
+      "hash": "c88888c34cd68059721fb9db6e3b10f220c84ecc4ce02a3c0c06ce5e08e42fe5"
+    },
+    {
+      "id": "357725",
+      "number": "25-523",
+      "title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Collaborations for Optimizing Research Ecosystems (E-CORE)",
+      "status": "posted",
+      "openDate": "12/14/2024",
+      "closeDate": "07/20/2027",
+      "hash": "592baf6ad385d6dfaf617c1d3877cbc0f22c986e5ed0a8dd841f88ceddfb59be"
+    },
+    {
+      "id": "327047",
+      "number": "20-576",
+      "title": "Plant Biotic Interactions",
+      "status": "posted",
+      "openDate": "05/14/2020",
+      "closeDate": "10/05/2076",
+      "hash": "8f45cba9b14d2bc577baa8e4759c0f358f41fe7815ff29ae52f0d09084fb3126"
+    },
+    {
+      "id": "361249",
+      "number": "26-504",
+      "title": "Postdoctoral Research Fellowships in Biology (PRFB)",
+      "status": "posted",
+      "openDate": "02/05/2026",
+      "closeDate": "09/28/2027",
+      "hash": "a1bbde85b82349b1e2dc085f2819d81aa7833d199fcfd031c3056030c50e6b1e"
+    },
+    {
+      "id": "340828",
+      "number": "22-600",
+      "title": "Joint DMS/NIGMS Initiative to Support Research at the Interface of the Biological and Mathematical Sciences",
+      "status": "posted",
+      "openDate": "06/01/2022",
+      "closeDate": "09/20/2027",
+      "hash": "926e5fd7ecb62c258823bf5471395a18ae81ce101496fe0cd1e19101bf502ea3"
+    },
+    {
+      "id": "355196",
+      "number": "24-586",
+      "title": "NSF National Quantum Virtual Laboratory (NQVL)",
+      "status": "posted",
+      "openDate": "06/28/2024",
+      "closeDate": "04/06/2027",
+      "hash": "90539893139a73ebdbe8db11b5f77520f59286e6106123fcb39a3aaa8479c245"
+    },
+    {
+      "id": "363622",
+      "number": "26-524",
+      "title": "EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI-2026/27): Wave-Based Computing ( EFRI-WBC)",
+      "status": "posted",
+      "openDate": "08/17/2026",
+      "closeDate": "02/11/2027",
+      "hash": "d5cf480566313c382571b344f1c676e1d8801f927b3c7a25b261a7a8dc84b4f3"
+    },
+    {
+      "id": "314126",
+      "number": "19-570",
+      "title": "High-Risk Research in Biological Anthropology and Archaeology (HRRBAA)",
+      "status": "posted",
+      "openDate": "03/23/2019",
+      "closeDate": "10/01/2076",
+      "hash": "91a27d12fd35ab21463090a359d6f2f5878679056749285fae51f183b5be96a9"
+    },
+    {
+      "id": "364013",
+      "number": "PAS-28-073",
+      "title": "HIV Prevention and Alcohol (R61/R33 Clinical Trials Optional)",
+      "status": "forecasted",
+      "openDate": "10/01/2026",
+      "closeDate": "",
+      "hash": "a8d31c7c8f369f6e05f7f78d54cc1ff3ac5df9f1fc96ce7aaec1ea478922d55f"
+    },
+    {
+      "id": "361050",
+      "number": "RFA-AI-28-031",
+      "title": "Centers for Structural Biology of HIV and Other Infectious Diseases (U54 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/02/2026",
+      "closeDate": "05/28/2027",
+      "hash": "2b5b9d709d3f8d086d867dca038b67ce70ead3b180a30d042231a835c4466ee8"
+    },
+    {
+      "id": "364022",
+      "number": "PDR-2700-DC-0054",
+      "title": "Distressed Cities Technical Assistance (DCTA) Program for Fiscal Years 2026 and 2027",
+      "status": "forecasted",
+      "openDate": "10/02/2026",
+      "closeDate": "",
+      "hash": "59ac66455e23edaf29977acdebbd922df46f42c913354ea0972fd061436f79b3"
+    },
+    {
+      "id": "361915",
+      "number": "26-509",
+      "title": "Integrated Data Systems &amp; Services (IDSS)",
+      "status": "posted",
+      "openDate": "04/15/2026",
+      "closeDate": "07/27/2027",
+      "hash": "e7bfa1c1ad6a20e88b8665e4dd30598c6f6c9c8720ef78d0b780c08670772f3e"
+    },
+    {
+      "id": "358036",
+      "number": "25-533",
+      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "status": "posted",
+      "openDate": "01/07/2025",
+      "closeDate": "04/14/2027",
+      "hash": "8c792ab48e1b7e0d1e87142b42b78f60e796076dd0a689c4c70c33187788a006"
+    },
+    {
+      "id": "357554",
+      "number": "25-515",
+      "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
+      "status": "posted",
+      "openDate": "12/06/2024",
+      "closeDate": "01/25/2027",
+      "hash": "833db5cd42bccaa82cc19875d55fca14b354a19c5e34b449900cb7929d1f6afe"
+    },
+    {
+      "id": "360149",
+      "number": "25-543",
+      "title": "Computer and Information Science and Engineering (CISE): Future Computing Research (Future CoRe)",
+      "status": "posted",
+      "openDate": "07/25/2025",
+      "closeDate": "02/04/2027",
+      "hash": "d5442bf0fceb3bf3345e80bc8242f7c51b641affd9a83b0493f0cbf8a34b0230"
+    },
+    {
+      "id": "363623",
+      "number": "26-525",
+      "title": "Expeditions in Computing (Expeditions)",
+      "status": "posted",
+      "openDate": "08/17/2026",
+      "closeDate": "07/27/2027",
+      "hash": "3fb95bb97e4ba2348e2814e69580a0683b6eb1c6ccd5c8f917383358488178ee"
+    },
+    {
+      "id": "358004",
+      "number": "25-531",
+      "title": "Cybersecurity Innovation for Cyberinfrastructure (CICI)",
+      "status": "posted",
+      "openDate": "01/04/2025",
+      "closeDate": "01/20/2027",
+      "hash": "52efbf2e7a395f4dce32b7e90a8f6a3652f1eb397f9087c326886daba2bc8fbc"
+    },
+    {
+      "id": "361896",
+      "number": "20-597",
+      "title": "Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG)  Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",
+      "status": "posted",
+      "openDate": "04/14/2026",
+      "closeDate": "12/15/2026",
+      "hash": "43ad3cafd534cb9faac9cc7f99786f0030cd56d61814ff18c202ae924bddef13"
+    },
+    {
+      "id": "364027",
+      "number": "RFA-AI-28-020",
+      "title": "Centers for Research on Neglected Infectious Diseases",
+      "status": "forecasted",
+      "openDate": "10/06/2026",
+      "closeDate": "",
+      "hash": "6ff1c1acbea39a9e06631e8a6e22fc7528d607c160188ef6b69ecfaeb3edcc1e"
+    },
+    {
+      "id": "364028",
+      "number": "RFA-AA-28-002",
+      "title": "Collaborative Initiative on Fetal Alcohol Spectrum Disorders (CIFASD), Research Program (U19 Clinical Trial Optional)",
+      "status": "forecasted",
+      "openDate": "10/06/2026",
+      "closeDate": "",
+      "hash": "1f46d9fcca8c9462336f8f7c5576ac80c2514ec45ce136a9e41aa378d1dd801b"
+    },
+    {
+      "id": "361008",
+      "number": "26-501",
+      "title": "Collaboratory to Advance Mathematics Education and Learning (CAMEL) for K-12",
+      "status": "posted",
+      "openDate": "12/12/2025",
+      "closeDate": "10/05/2076",
+      "hash": "12db6e9dcbaaaa10120d6ecbb8c435d8c7b887f9e7a8a8799b5d76df50184d80"
+    },
+    {
+      "id": "363616",
+      "number": "26-518",
+      "title": "Engineering (ENG): Chemical, Bioengineering, Energy, and Transport Systems (CBET)",
+      "status": "posted",
+      "openDate": "08/17/2026",
+      "closeDate": "10/05/2076",
+      "hash": "584cf367d5804a62435393607c3d616fb9f62a44c3d3a0e913a2bcd645de0708"
+    },
+    {
+      "id": "363613",
+      "number": "26-514",
+      "title": "Engineering (ENG): Electrical, Communications, and Computing Systems (ECCS)",
+      "status": "posted",
+      "openDate": "08/17/2026",
+      "closeDate": "10/05/2076",
+      "hash": "3242a33bbb596befd01acd559183d97eccede5c3b93d7e68f509f4aaf87d7cff"
+    },
+    {
+      "id": "360664",
+      "number": "25-549",
+      "title": "National Science Foundation National Innovation Corps Teams (NSF National I-CorpsTM Teams) Program",
+      "status": "posted",
+      "openDate": "09/26/2025",
+      "closeDate": "10/06/2076",
+      "hash": "fba57c8731626f42b92a80b96d625dc06a82be01615afdd538ae31b0c076a355"
+    },
+    {
+      "id": "361333",
+      "number": "26-506",
+      "title": "Pathways to Enable Secure Open-Source Ecosystems (PESOSE)",
+      "status": "posted",
+      "openDate": "02/19/2026",
+      "closeDate": "03/02/2027",
+      "hash": "38f228bd3965af8a79d0cf5d86cfecc9202c12fcc5a851da1b5123289f1122d1"
+    },
+    {
+      "id": "357826",
+      "number": "25-526",
+      "title": "Antarctic Research Not Requiring U.S. Antarctic Program (USAP) Field Support",
+      "status": "posted",
+      "openDate": "12/19/2024",
+      "closeDate": "01/15/2027",
+      "hash": "72229d2cfc5376c5dac5a8805f88cdecbfe5adcec42073651b11ffb10bf1ef92"
+    },
+    {
+      "id": "360366",
+      "number": "RFA-DA-28-012",
+      "title": "HEAL Initiative: Integrative Management of chronic Pain and OUD for Whole Recovery (IMPOWR) - Building Engagement, Assistance, Capacity, Outreach, and Networks (BEACON) Center (U2C Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/06/2026",
+      "closeDate": "01/26/2027",
+      "hash": "bb06056a5fc56f5b8ccf8d8ff484be382aa37ed33b7801c664324d7d5aea6620"
+    },
+    {
+      "id": "360048",
+      "number": "RFA-DA-28-011",
+      "title": "HEAL Initiative: Integrative Management of Chronic Pain and OUD for Whole Recovery (IMPOWR): Research Centers (RM1 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "10/06/2026",
+      "closeDate": "01/26/2027",
+      "hash": "99a4b263f5f020afa4168a51c998b710681884b632bab56ca3a51aaf876e4d43"
+    },
+    {
+      "id": "362715",
+      "number": "P26AS00125",
+      "title": "Outdoor Recreation Legacy Partnership Program (ORLP) Recurring Notice 5 Year",
+      "status": "posted",
+      "openDate": "06/08/2026",
+      "closeDate": "11/01/2030",
+      "hash": "b7cc7ac466138bbd55630e00731575969773ab4bb01065ef01b3c7897bc0e782"
+    },
+    {
+      "id": "359676",
+      "number": "RFA-HL-27-010",
+      "title": "Limited Competition: Stimulating Access to Research in Residency Transition Scholar (StARRTS) (K38 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "10/13/2028",
+      "hash": "7151a3ac1c0dca19dee85c6a561b60e334f7a20f6ca3cdf9bd7999ec5e25eb03"
+    },
+    {
+      "id": "360562",
+      "number": "RFA-DA-28-013",
+      "title": "Neural Ensembles &amp; Used Substances (NExUS) Collaboratory: Building a Multimodal Inventory of Cell Ensembles Encoding the Effects of Addictive Substances (U01 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "02/08/2027",
+      "hash": "534c27c887d94570982c9359e2f9dffe5b650b7effa05852f0aac974076eced0"
+    },
+    {
+      "id": "359170",
+      "number": "RFA-HG-27-010",
+      "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "12/14/2026",
+      "hash": "875b962c4dcfd2a39c9df4bb57e2a05177ac6c8fc16f0b8301cf69a7ca3ffa4b"
+    },
+    {
+      "id": "358854",
+      "number": "RFA-HG-27-007",
+      "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "12/14/2026",
+      "hash": "771bd510b0355178e4fc82bfd236e0afa270e8060b2c206a661eae0d594f7d75"
+    },
+    {
+      "id": "359277",
+      "number": "RFA-HG-27-009",
+      "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "12/14/2026",
+      "hash": "4a0682e6d86013cc8df3a27283189d6f3d729cee5dccea738ee3b02a71013cc4"
+    },
+    {
+      "id": "358855",
+      "number": "RFA-HG-27-008",
+      "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "12/14/2026",
+      "hash": "a6a7b17dba013e1b75735ad389a04f782f95d28423f3c59002dcc7a151969dbf"
+    },
+    {
+      "id": "364030",
+      "number": "20270113-PJ",
+      "title": "National Digital Newspaper Program",
+      "status": "posted",
+      "openDate": "10/06/2026",
+      "closeDate": "01/13/2027",
+      "hash": "a09a35f8295612c7690f91656f952365bb3354328573aa07826e09e0ff5703c8"
+    },
+    {
+      "id": "344124",
+      "number": "23-510",
+      "title": "Improving Undergraduate STEM Education: Directorate for STEM Education (IUSE: EDU)",
+      "status": "posted",
+      "openDate": "10/20/2022",
+      "closeDate": "01/20/2027",
+      "hash": "4ca55cf258cbd134044939047b24206e1d31fc77d8da30bb801ad849048f8693"
+    },
+    {
+      "id": "348985",
+      "number": "23-601",
+      "title": "Research Experiences for Undergraduates (REU)",
+      "status": "posted",
+      "openDate": "06/29/2023",
+      "closeDate": "08/18/2027",
+      "hash": "5fd29cd8c1c66f5567c94eee35b360134bb31a8866faf7366a7839fe3915f59a"
+    },
+    {
+      "id": "355270",
+      "number": "24-588",
+      "title": "EPSCoR Graduate Fellowship Program (EGFP)",
+      "status": "posted",
+      "openDate": "07/04/2024",
+      "closeDate": "06/01/2027",
+      "hash": "851a8f513d54f8998969a6e5cfc00dc0a06180967f165dafa4285f458d95fbab"
+    },
+    {
+      "id": "357498",
+      "number": "25-514",
+      "title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics (S-STEM)",
+      "status": "posted",
+      "openDate": "12/03/2024",
+      "closeDate": "03/02/2027",
+      "hash": "a01dc01b442ecec3be9989a2ee39266c82b841b66ea65c136b5a2a274efd231f"
+    },
+    {
+      "id": "360350",
+      "number": "25-545",
+      "title": "NSF STEM K-12 (STEM K-12)",
+      "status": "posted",
+      "openDate": "08/22/2025",
+      "closeDate": "10/07/2076",
+      "hash": "80df0a4ddfe938fa7b473995b27a53ddeaea28b701824dd2e6fbcaa5de44f13c"
+    },
+    {
+      "id": "361238",
+      "number": "26-503",
+      "title": "Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS)",
+      "status": "posted",
+      "openDate": "02/04/2026",
+      "closeDate": "04/05/2027",
+      "hash": "342fd648024eb14684999a45a3381eda425834e8c6a7c6a475d6782f6eb4cfed"
+    },
+    {
+      "id": "361832",
+      "number": "RFA-AI-28-024",
+      "title": "Accelerating Research and Development of Next Generation Vaccines against Malaria - a Model for Mosquito-Borne Diseases (R61/R33 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/13/2026",
+      "closeDate": "02/11/2027",
+      "hash": "5ac4f02d1047723dea1411ac08762e36a023d1ecfeb2f2e3a41133012afffb78"
+    },
+    {
+      "id": "364065",
+      "number": "RFA-AG-28-002",
+      "title": "Coordinating Center for the Claude D. Pepper Older Americans Independence Centers (OAICs)",
+      "status": "forecasted",
+      "openDate": "10/13/2026",
+      "closeDate": "",
+      "hash": "2e506058e116e8ffb6547b389f0fd629470b560c119b36f0be157ba6e179b665"
+    },
+    {
+      "id": "334326",
+      "number": "21-595",
+      "title": "Tribal Colleges and Universities Program (TCUP)",
+      "status": "posted",
+      "openDate": "06/24/2021",
+      "closeDate": "01/11/2027",
+      "hash": "703d785cad84c44b650601a28cac9e85bafd8a6cbed4bd3582ba7c6a65043012"
+    },
+    {
+      "id": "350802",
+      "number": "24-503",
+      "title": "Research Experiences for Teachers (RET) in Engineering and Computer Science",
+      "status": "posted",
+      "openDate": "10/31/2023",
+      "closeDate": "10/13/2027",
+      "hash": "0e18c40f982b792ca7473aeacdbaa41b37ca53c98f980d7f6beb7986694000ba"
+    },
+    {
+      "id": "342747",
+      "number": "22-621",
+      "title": "NSF Astronomy and Astrophysics Postdoctoral Fellowships (AAPF)",
+      "status": "posted",
+      "openDate": "07/27/2022",
+      "closeDate": "10/15/2027",
+      "hash": "afe00ebc08aff04494cbdd31c7dcac7735bba0997b5a53a34b395fa71a153cc2"
+    },
+    {
+      "id": "348058",
+      "number": "PD-23-1321",
+      "title": "Decision, Risk and Management Sciences (DRMS)",
+      "status": "posted",
+      "openDate": "05/11/2023",
+      "closeDate": "01/19/2027",
+      "hash": "6e1e6ddeb575f9eba966b0a869b6378a15e5a2d49abe0fc8d5294f7ff5e7f709"
+    },
+    {
+      "id": "361216",
+      "number": "RFA-AA-28-001",
+      "title": "Specialized Alcohol Research Centers (P50 Clinical trial Optional)",
+      "status": "posted",
+      "openDate": "10/15/2026",
+      "closeDate": "01/27/2027",
+      "hash": "d097faf927b412a16d5b14f9e3af993ec3ffe87f4407d78498e89a0abd2ea32b"
+    },
+    {
+      "id": "361134",
+      "number": "RFA-CA-28-004",
+      "title": "Limited Competition: Biospecimen Banks to support NCI National Clinical Trials Network Biospecimen Banks (NCTN Biobanks) and the NCI Early-Phase and Experimental Clinical Trials Biospecimen Bank (EET Biobank) (U24 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/15/2026",
+      "closeDate": "02/11/2027",
+      "hash": "f5b7a2a5bf336570d14a9382786db37ba9fe72e00994404d8717832254295316"
+    },
+    {
+      "id": "344634",
+      "number": "PD-22-1332",
+      "title": "Social Psychology",
+      "status": "posted",
+      "openDate": "11/22/2022",
+      "closeDate": "01/15/2027",
+      "hash": "644d75b90bf90b868dfe7b853ebc7d88d0de5ca690a15b70102c9c009302f022"
+    },
+    {
+      "id": "45812",
+      "number": "PD-98-1311",
+      "title": "Linguistics",
+      "status": "posted",
+      "openDate": "03/06/2009",
+      "closeDate": "01/15/2027",
+      "hash": "23fd20a086176b6f5c46e20e30828f15829afbc385202fa2a14133a3311f02c1"
+    },
+    {
+      "id": "314743",
+      "number": "19-575",
+      "title": "Methodology, Measurement, and Statistics (MMS)",
+      "status": "posted",
+      "openDate": "04/10/2019",
+      "closeDate": "01/28/2027",
+      "hash": "607bb751385e90b8bfdd30f8d1041384b50a80bc4d54f61ff3664b37cef65e9b"
+    },
+    {
+      "id": "320087",
+      "number": "PD-19-118Y",
+      "title": "Security and Preparedness (SAP)",
+      "status": "posted",
+      "openDate": "08/30/2019",
+      "closeDate": "10/15/2076",
+      "hash": "b062544a4b3a4264144603479c19463dbacce3a734e658c3a46f93f1a5e2c83f"
+    },
+    {
+      "id": "45810",
+      "number": "PD-98-1331",
+      "title": "Sociology",
+      "status": "posted",
+      "openDate": "03/06/2009",
+      "closeDate": "10/15/2076",
+      "hash": "a9b337098eac6eac17789bf20c572012c02d1d1c18641f0ae9716085b06e6a82"
+    },
+    {
+      "id": "350561",
+      "number": "PD-24-1699",
+      "title": "Cognitive Neuroscience (CogNeuro)",
+      "status": "posted",
+      "openDate": "10/12/2023",
+      "closeDate": "02/01/2027",
+      "hash": "8c12ac21b97acd0a63559ce5d8e3113416c4bf9052e0a684df085fb0ed8855e0"
+    },
+    {
+      "id": "348164",
+      "number": "PD-23-1320",
+      "title": "Economics",
+      "status": "posted",
+      "openDate": "05/17/2023",
+      "closeDate": "10/15/2076",
+      "hash": "2bfb36477c6605d9fbe46d54ad8d6e292126feb187f796af5a5c19532b46440a"
+    },
+    {
+      "id": "343285",
+      "number": "22-629",
+      "title": "Science and Technology Studies (STS)",
+      "status": "posted",
+      "openDate": "08/27/2022",
+      "closeDate": "02/02/2027",
+      "hash": "b67ac5413ab002de6aaa141865e8abc9490d0200a8ba5255108fac9b99579add"
+    },
+    {
+      "id": "320753",
+      "number": "PD-19-127Y",
+      "title": "Science of Learning and Augmented Intelligence (SL)",
+      "status": "posted",
+      "openDate": "09/19/2019",
+      "closeDate": "02/10/2027",
+      "hash": "2cad22fca3a1aa85eb6c200ef67d61b774d0ac0d31a1159fe6ba1ce90357b8e9"
+    },
+    {
+      "id": "352455",
+      "number": "24-544",
+      "title": "Developmental Sciences (DS)",
+      "status": "posted",
+      "openDate": "02/15/2024",
+      "closeDate": "02/01/2027",
+      "hash": "864a0036f0804e368f48abb6c491178550a9e4903b56b9eafdec1dfa59bbc00c"
+    },
+    {
+      "id": "320098",
+      "number": "PD-19-120Y",
+      "title": "Accountable Institutions and Behavior (AIB)",
+      "status": "posted",
+      "openDate": "08/30/2019",
+      "closeDate": "10/15/2076",
+      "hash": "7eeca33629529168a040019ff6bc65d14c7fa09349169c83948de6e7fcc21089"
+    },
+    {
+      "id": "112354",
+      "number": "PD-11-8031",
+      "title": "Science of Organizations (SoO)",
+      "status": "posted",
+      "openDate": "08/08/2011",
+      "closeDate": "10/15/2076",
+      "hash": "6373606cfa6778ce7ebad942864a4590c20d2ff8647e9030ce0ea241ca0ff04d"
+    },
+    {
+      "id": "358882",
+      "number": "PD-19-126Y",
+      "title": "Science of Science: Discovery, Communication and Impact (SoS:DCI)",
+      "status": "posted",
+      "openDate": "05/09/2025",
+      "closeDate": "10/15/2076",
+      "hash": "b53c59c67d40f8ba08d28dfa2a644e894186fdb4de97a4d1c08206047ba920e5"
+    },
+    {
+      "id": "359941",
+      "number": "PAR-28-091",
+      "title": "Assessing the Feasibility of Incorporating Mechanisms in Multi-site Clinical Trials of Mind and Body Interventions on Whole Person Health Restoration (R33 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "10/15/2026",
+      "closeDate": "11/16/2029",
+      "hash": "3f8e8996f1c29c6b1b15abef3c9c796a5c16d07f88d0fdbe3ede1e1c551661f0"
+    },
+    {
+      "id": "363491",
+      "number": "HHS-2027-IHS-DVP-0001",
+      "title": "Domestic Violence Prevention",
+      "status": "forecasted",
+      "openDate": "08/06/2026",
+      "closeDate": "",
+      "hash": "d220e54c288de53fe0c1720d6bbdb4b8daa5741bbc60d3c2a340d1e91c97cb69"
+    },
+    {
+      "id": "363492",
+      "number": "HHS-2027-IHS-EPI-0001",
+      "title": "Tribal Epidemiology Centers",
+      "status": "forecasted",
+      "openDate": "08/06/2026",
+      "closeDate": "",
+      "hash": "27207134dafcc0f0ec7a9a08ea81083edc7209a60e5207961bc14d449d4b0cec"
+    },
+    {
+      "id": "363651",
+      "number": "HHS-2027-IHS-HLY-0001",
+      "title": "Healthy Lifestyles in Youth",
+      "status": "forecasted",
+      "openDate": "08/18/2026",
+      "closeDate": "",
+      "hash": "c33e85d12e09c6d4805a1d70fe304425f412128b4c02fbd73e7f0b37d307d05c"
+    },
+    {
+      "id": "363498",
+      "number": "HHS-2027-IHS-TMD-0001",
+      "title": "Tribal Management Development",
+      "status": "forecasted",
+      "openDate": "08/06/2026",
+      "closeDate": "",
+      "hash": "7fbde57f0ec7e32fca9344f3eb201abeb96529c3e08a6d3b99416774a8975347"
+    },
+    {
+      "id": "348260",
+      "number": "23-568",
+      "title": "Human Networks and Data Science (HNDS)",
+      "status": "posted",
+      "openDate": "05/20/2023",
+      "closeDate": "01/14/2027",
+      "hash": "64194c68b945467237c89d31795fb7fc735a392323ec94223572185d445185f3"
+    },
+    {
+      "id": "329432",
+      "number": "PD-21-128Y",
+      "title": "Law &amp; Science (LS)",
+      "status": "posted",
+      "openDate": "10/15/2020",
+      "closeDate": "10/15/2076",
+      "hash": "59cd7ec98fe81897c690938c81f698c4a491aeb045f3e56482b76c4fc79b3d10"
+    },
+    {
+      "id": "364099",
+      "number": "NOAA-NMFS-FHQ-2027-33600",
+      "title": "FY 2027 &ndash; 2029 Broad Agency Announcement (BAA), National Marine Fisheries Service",
+      "status": "posted",
+      "openDate": "10/16/2026",
+      "closeDate": "09/30/2028",
+      "hash": "894f65c66869bfd7da781cee1db8d22d80d2757e0f6aa6b316dc75f584ddc9a6"
+    },
+    {
+      "id": "364087",
+      "number": "ED-GRANTS-101526-002",
+      "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Transformative Research in Special Education, Assistance Listing Number (ALN) 84.324T",
+      "status": "posted",
+      "openDate": "10/16/2026",
+      "closeDate": "12/11/2026",
+      "hash": "06164c0b13a06fd030606508ee57c8d5d00f8014b94b92f26aeea92484362af6"
+    },
+    {
+      "id": "364086",
+      "number": "ED-GRANTS-101526-001",
+      "title": "Institute of Education Sciences (IES): National Center on Education Research (NCER): From Seedlings to Scale, Assistance Listing Number (ALN) 84.305J",
+      "status": "posted",
+      "openDate": "10/16/2026",
+      "closeDate": "12/11/2026",
+      "hash": "e9cd4225cf1e3322379971fb1477a74d3b8824c0a8c8aae5fb100a32ae04163b"
+    },
+    {
+      "id": "364032",
+      "number": "NNH25ZDA001N-LCAS",
+      "title": "ROSES 2025: B.7 The Heliophysics Low-Cost Access to Space",
+      "status": "posted",
+      "openDate": "10/07/2026",
+      "closeDate": "03/16/2027",
+      "hash": "fb980a8f2e47aed37c540d17ff98b3015d4e6f8093b0bd6b46bca2992d03baf7"
+    },
+    {
+      "id": "356659",
+      "number": "25-502",
+      "title": "Cultural Anthropology Program Senior Research Awards (CA-SR)",
+      "status": "posted",
+      "openDate": "10/08/2024",
+      "closeDate": "01/15/2027",
+      "hash": "382fa254898c7c1d62395546fe610d65a53b22825695aecf894c19a2fd163b00"
+    },
+    {
+      "id": "344001",
+      "number": "23-503",
+      "title": "Biological Anthropology Program Senior Research Awards (BA-SR)",
+      "status": "posted",
+      "openDate": "10/12/2022",
+      "closeDate": "02/01/2027",
+      "hash": "a41ec70670cdaa48efa60fcc8fd111cd3922ac82ec5630151c5f213df48bfa8a"
+    },
+    {
+      "id": "363844",
+      "number": "HHS-2027-IHS-NPHR-0001",
+      "title": "Native Public Health Resilience",
+      "status": "forecasted",
+      "openDate": "09/10/2026",
+      "closeDate": "",
+      "hash": "7223cd23555ba4a9dcf63d62a05031f20f04473f63cc1a83adc9902690786dae"
+    },
+    {
+      "id": "360581",
+      "number": "PA-26-002",
+      "title": "NIH Collaborative International Research Project (Parent PF5 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "01/20/2026",
+      "closeDate": "05/07/2029",
+      "hash": "cbffe2e6bd041324634bf69dad1f840ccf830acb44db99262edc3bafd354c3cd"
+    },
+    {
+      "id": "360869",
+      "number": "PAR-28-090",
+      "title": "Centers for AIDS Research (CFAR) and Developmental Centers for AIDS Research (D-CFAR) (P30 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/16/2026",
+      "closeDate": "05/25/2029",
+      "hash": "bd796296abfe7f8b95e2567c7c66cd84cc66a735f1721cd0ad0a709a8dc34cb1"
+    },
+    {
+      "id": "359702",
+      "number": "PA-27-037",
+      "title": "Predoctoral to Postdoctoral Transition Award (Parent F99/K00 - Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "06/16/2026",
+      "closeDate": "04/08/2029",
+      "hash": "68bc628c3473f11e3ef7428e643acdf3f3ac2b479d3692b58118c00971df89ff"
+    },
+    {
+      "id": "361318",
+      "number": "RFA-LM-28-001",
+      "title": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "10/16/2026",
+      "closeDate": "02/11/2027",
+      "hash": "54ab9ed8ee3ea8256715d2a38145035558a39f98429be6dbeb1b95746be0a99e"
+    },
+    {
+      "id": "364165",
+      "number": "FA955027S0002",
+      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
+      "status": "posted",
+      "openDate": "10/28/2026",
+      "closeDate": "02/19/2027",
+      "hash": "67b8a92810d5b5b51b2cb315121fd9af11799e6d84e2d9b072a763ae5457c13d"
+    },
+    {
       "id": "363906",
       "number": "N0001426SF002",
       "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
@@ -9919,15 +9928,6 @@
       "openDate": "11/13/2026",
       "closeDate": "02/17/2027",
       "hash": "c500bac2a2e233265d98f560f7d4d0343c2348396bb18e975e0349170a2bace6"
-    },
-    {
-      "id": "364263",
-      "number": "FHWA-GADC-27-001",
-      "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
-      "status": "posted",
-      "openDate": "11/12/2026",
-      "closeDate": "12/28/2026",
-      "hash": "3cc83a2fd9c316bf14682c66a3048bdaa547d4004104966d7bff68e68783fcd0"
     },
     {
       "id": "364267",
@@ -11478,15 +11478,6 @@
       "hash": "1abfef27a5286ec6fbd4eea55ac132571041a9df6ce853c90b38c784ab213f3f"
     },
     {
-      "id": "364243",
-      "number": "27-500",
-      "title": "Major Research Instrumentation Program: (MRI)",
-      "status": "posted",
-      "openDate": "11/06/2026",
-      "closeDate": "01/29/2027",
-      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
-    },
-    {
       "id": "364008",
       "number": "W911NF-27-R-A001",
       "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
@@ -11548,15 +11539,6 @@
       "openDate": "06/17/2026",
       "closeDate": "01/05/2027",
       "hash": "8599a854364ebc146b5a4617297f4d9652902f19a0130102779c1e15a06596ba"
-    },
-    {
-      "id": "360159",
-      "number": "RFA-AG-27-009",
-      "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "07/28/2025",
-      "closeDate": "",
-      "hash": "5a8ab83a4ecca773f17bc306523a4af45426d711ddc9c1f016c66874ded37ecd"
     },
     {
       "id": "363806",
@@ -11811,15 +11793,6 @@
       "hash": "f9b4c111a56619fba9b29cd98dd9fc1910d360e2614d091958ce4554c60fd7ba"
     },
     {
-      "id": "364342",
-      "number": "O-BJA-2026-172834",
-      "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
-      "status": "posted",
-      "openDate": "12/03/2026",
-      "closeDate": "12/09/2026",
-      "hash": "a0defd38e3d03f61b8698ae2cc2821b3064baef75bd578b26567437bf476e3d9"
-    },
-    {
       "id": "363222",
       "number": "HHS-2027-ACF-ECD-TH-0003",
       "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
@@ -11872,15 +11845,6 @@
       "openDate": "10/22/2024",
       "closeDate": "10/20/2027",
       "hash": "f215cd043d031916a5ff479d574f4ecd0614a9c0fd34bd5de7138605dc89486c"
-    },
-    {
-      "id": "364346",
-      "number": "EPA-OA-OASES-26-13",
-      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/03/2027",
-      "hash": "33cbc2563e7bc5827b69c7427aa9d19188192d83befd1f0997b4d69f26159a05"
     },
     {
       "id": "364344",
@@ -11955,49 +11919,139 @@
       "hash": "e2a8d6e4262b7547fbdfd02c93d16bbaac304f01ccef56fcc0b467bea1b4edcc"
     },
     {
-      "id": "364097",
-      "number": "O-BJA-2026-172793",
-      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
-      "status": "posted",
-      "openDate": "10/15/2026",
-      "closeDate": "12/22/2026",
-      "hash": "4d3fe9cf81285dc0ed6b49e5f718f4731c88031a99faeb517de5d68b65468f2c"
-    },
-    {
-      "id": "364358",
-      "number": "O-OJJDP-2025-172837",
-      "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
-      "status": "posted",
-      "openDate": "12/09/2026",
-      "closeDate": "01/15/2027",
-      "hash": "b9dbc0f523cc45645c7e2f53187d4ef93df7fd1c95852f208b143e1f4798d888"
-    },
-    {
-      "id": "363516",
-      "number": "HRSA-27-022",
-      "title": "Maternal, Infant, and Early Childhood Home Visiting Program (MIECHV)",
+      "id": "362025",
+      "number": "RFA-AT-28-003",
+      "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)",
       "status": "forecasted",
-      "openDate": "08/10/2026",
+      "openDate": "04/22/2026",
       "closeDate": "",
-      "hash": "fec0b568308e0a71dae490a3997bbb266dfe10c2042dcad8e170729753689d7c"
+      "hash": "f7e34aac8cb71d7a5d3e553c873d04874a088e2458e0e4d818ffad2d28270643"
     },
     {
-      "id": "364031",
-      "number": "PIH-2600-DC-0023",
-      "title": "Community Development Block Grant Program for Indian Tribes and Alaska Native Villages",
-      "status": "forecasted",
-      "openDate": "10/06/2026",
-      "closeDate": "",
-      "hash": "ca7afd0dd7a662d4f20ad6bd966e86345db959a44268e76378e5f1143038f62f"
-    },
-    {
-      "id": "356605",
-      "number": "N0001425SB001",
-      "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
+      "id": "344608",
+      "number": "23-520",
+      "title": "Training-based Workforce Development for Advanced Cyberinfrastructure",
       "status": "posted",
-      "openDate": "10/01/2024",
-      "closeDate": "03/31/2027",
-      "hash": "49db2588608bae3297ac4a5c1e9aa63f5be6a547361150b7539e7f0bd9444771"
+      "openDate": "11/22/2022",
+      "closeDate": "01/21/2027",
+      "hash": "0fee540a618bcf8db24b407dfa81c7238c264676663b4285b0bc1845aa1b9cc7"
+    },
+    {
+      "id": "364366",
+      "number": "RFA-AG-28-004",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
+      "status": "forecasted",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "hash": "a3c036ce6530a790232305afcf9818934966513bebca69ba47cddd41624c3cbb"
+    },
+    {
+      "id": "364367",
+      "number": "RFA-AG-28-005",
+      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
+      "status": "forecasted",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "hash": "10b1cc458096417164e43495f95a66704e3f350e88098f69f0fc4787a28a73c1"
+    },
+    {
+      "id": "364263",
+      "number": "FHWA-GADC-27-001",
+      "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
+      "status": "posted",
+      "openDate": "11/12/2026",
+      "closeDate": "01/25/2027",
+      "hash": "baea9c98d14a73121569fa31efef84598f8e9fdd2b1f0a532119c00a88c02b97"
+    },
+    {
+      "id": "364243",
+      "number": "27-500",
+      "title": "Major Research Instrumentation Program: (MRI)",
+      "status": "posted",
+      "openDate": "11/06/2026",
+      "closeDate": "01/29/2027",
+      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
+    },
+    {
+      "id": "364368",
+      "number": "O-SMART-2026-172841",
+      "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "12/14/2026",
+      "hash": "3fb466466fb543834ccfd476800056f64bc53b333500c9254f4e8dbc7f03bf20"
+    },
+    {
+      "id": "363398",
+      "number": "CDC-RFA-CE-27-0039",
+      "title": "Core State Injury Prevention Program (Core SIPP)",
+      "status": "forecasted",
+      "openDate": "07/30/2026",
+      "closeDate": "",
+      "hash": "53bd618b8ca0b15ffb4024094644eeab263c77d2d72927e363237c4aaba8799c"
+    },
+    {
+      "id": "364369",
+      "number": "RFA-CA-28-008",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "hash": "e82cf5ae200634d2269fef79659260a12182ea078e02ee0e565767800da8db39"
+    },
+    {
+      "id": "364370",
+      "number": "O-SMART-2026-172840",
+      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "12/14/2026",
+      "hash": "cb392445deb9b0e798bf9cae091e98d60ef55780330d208eb4f02ab53446ab7e"
+    },
+    {
+      "id": "364371",
+      "number": "RFA-CA-28-007",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "hash": "aac209dc1385b22f9dde4a91e408934dc388dd21de7c27193b4e4d54bf4f9e48"
+    },
+    {
+      "id": "363751",
+      "number": "HHS-2027-ACF-IOAS-OTIP-TV-0004",
+      "title": "Human Trafficking Youth Prevention Education (HTYPE) Demonstration Program",
+      "status": "forecasted",
+      "openDate": "08/31/2026",
+      "closeDate": "",
+      "hash": "7517c3106b1d395e592c51cde8b1dba6ae26c6190f0a663ed2f3df447014af5f"
+    },
+    {
+      "id": "363159",
+      "number": "HRSA-27-077",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "01/25/2027",
+      "hash": "e4d5615b50d78ed06d5ddb38764603e55aab097dfbb0156a2e06ac4c09a13b09"
+    },
+    {
+      "id": "363160",
+      "number": "HRSA-27-063",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
+    },
+    {
+      "id": "363275",
+      "number": "HRSA-27-064",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "c3236ebb27f7375013382a850b309f2fa6565b780f550a33318a1e259885a0c9"
     }
   ]
 }

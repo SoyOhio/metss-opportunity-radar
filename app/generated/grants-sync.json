@@ -1,12 +1,12 @@
 {
   "source": "Grants.gov public API",
-  "lastSuccessfulCheckAt": "2026-12-10T00:58:34.913Z",
+  "lastSuccessfulCheckAt": "2026-12-11T03:38:35.630Z",
   "lastAttempt": {
-    "id": "grants-2026-12-10T00:57:53.306Z-efd1dd5a",
+    "id": "grants-2026-12-11T03:37:51.398Z-279b3c9d",
     "status": "success",
-    "startedAt": "2026-12-10T00:57:53.306Z",
-    "completedAt": "2026-12-10T00:58:34.913Z",
-    "durationSeconds": 42,
+    "startedAt": "2026-12-11T03:37:51.398Z",
+    "completedAt": "2026-12-11T03:38:35.630Z",
+    "durationSeconds": 44,
     "scope": {
       "statuses": "forecasted|posted",
       "keyword": null,
@@ -14,30 +14,66 @@
       "pageSize": 100
     },
     "counts": {
-      "fetched": 1340,
-      "created": 4,
-      "updated": 18,
-      "unchanged": 1318,
-      "removedFromActive": 7,
-      "archivedOrClosed": 7,
+      "fetched": 1343,
+      "created": 9,
+      "updated": 20,
+      "unchanged": 1314,
+      "removedFromActive": 4,
+      "archivedOrClosed": 4,
       "failed": 0
     },
     "pagination": {
-      "totalAvailable": 1333,
-      "target": 1333,
-      "uniqueResults": 1333,
+      "totalAvailable": 1339,
+      "target": 1339,
+      "uniqueResults": 1339,
       "pagesRequested": 14,
       "pagesSucceeded": 14,
       "pagesFailed": 0
     },
     "integrity": {
-      "storedRecords": 2663,
+      "storedRecords": 2672,
       "duplicateIds": 0,
       "duplicateOpportunityNumbers": 23
     },
     "errors": []
   },
   "recentAttempts": [
+    {
+      "id": "grants-2026-12-11T03:37:51.398Z-279b3c9d",
+      "status": "success",
+      "startedAt": "2026-12-11T03:37:51.398Z",
+      "completedAt": "2026-12-11T03:38:35.630Z",
+      "durationSeconds": 44,
+      "scope": {
+        "statuses": "forecasted|posted",
+        "keyword": null,
+        "maxRecords": null,
+        "pageSize": 100
+      },
+      "counts": {
+        "fetched": 1343,
+        "created": 9,
+        "updated": 20,
+        "unchanged": 1314,
+        "removedFromActive": 4,
+        "archivedOrClosed": 4,
+        "failed": 0
+      },
+      "pagination": {
+        "totalAvailable": 1339,
+        "target": 1339,
+        "uniqueResults": 1339,
+        "pagesRequested": 14,
+        "pagesSucceeded": 14,
+        "pagesFailed": 0
+      },
+      "integrity": {
+        "storedRecords": 2672,
+        "duplicateIds": 0,
+        "duplicateOpportunityNumbers": 23
+      },
+      "errors": []
+    },
     {
       "id": "grants-2026-12-10T00:57:53.306Z-efd1dd5a",
       "status": "success",
@@ -357,42 +393,6 @@
       },
       "integrity": {
         "storedRecords": 2635,
-        "duplicateIds": 0,
-        "duplicateOpportunityNumbers": 23
-      },
-      "errors": []
-    },
-    {
-      "id": "grants-2026-11-29T18:45:22.589Z-8df23657",
-      "status": "success",
-      "startedAt": "2026-11-29T18:45:22.589Z",
-      "completedAt": "2026-11-29T18:46:16.183Z",
-      "durationSeconds": 54,
-      "scope": {
-        "statuses": "forecasted|posted",
-        "keyword": null,
-        "maxRecords": null,
-        "pageSize": 100
-      },
-      "counts": {
-        "fetched": 1373,
-        "created": 0,
-        "updated": 1,
-        "unchanged": 1372,
-        "removedFromActive": 1,
-        "archivedOrClosed": 1,
-        "failed": 0
-      },
-      "pagination": {
-        "totalAvailable": 1372,
-        "target": 1372,
-        "uniqueResults": 1372,
-        "pagesRequested": 14,
-        "pagesSucceeded": 14,
-        "pagesFailed": 0
-      },
-      "integrity": {
-        "storedRecords": 2632,
         "duplicateIds": 0,
         "duplicateOpportunityNumbers": 23
       },
