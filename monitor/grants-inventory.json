@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T03:38:35.630Z",
-  "hitCount": 1339,
+  "updatedAt": "2026-12-12T03:29:48.886Z",
+  "hitCount": 1352,
   "records": [
     {
       "id": "355824",
@@ -3756,24 +3756,6 @@
       "hash": "ebb679f30de1e74b9d06da20f7841c693fba8fd29a1b71a12525da1d3fde80b0"
     },
     {
-      "id": "361282",
-      "number": "RFA-LM-26-001",
-      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "02/11/2026",
-      "closeDate": "",
-      "hash": "5e2b953cb2a4edaea2ed5ab04f101544c13d97c0311a36fb439e6ae389b06963"
-    },
-    {
-      "id": "361281",
-      "number": "RFA-LM-26-002",
-      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "02/11/2026",
-      "closeDate": "",
-      "hash": "350aac066bc641761fedadc39e35377303eae4de82c672202154b2d46e645607"
-    },
-    {
       "id": "361271",
       "number": "PAR-27-002",
       "title": "Medical Scientist Training Program (MSTP)",
@@ -3790,15 +3772,6 @@
       "openDate": "02/10/2026",
       "closeDate": "",
       "hash": "d1381f2942094c38c5ff1445994ca40a67c11c60ab0b82ce1783589b4a336244"
-    },
-    {
-      "id": "361284",
-      "number": "RFA-LM-26-003",
-      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "02/11/2026",
-      "closeDate": "",
-      "hash": "2556e16e9dc4a01fc8ae4ced98693c1b6b931442c31567fb10bc8a14aaabeb8d"
     },
     {
       "id": "361294",
@@ -3889,15 +3862,6 @@
       "openDate": "09/15/2025",
       "closeDate": "",
       "hash": "fdc199eb580715a7ced4d338777e184ad708d10508ae46d8ea0bc0f35ae2f3df"
-    },
-    {
-      "id": "360582",
-      "number": "RFA-HD-27-005",
-      "title": "Data Sharing for Demographic Research Infrastructure Program",
-      "status": "forecasted",
-      "openDate": "09/15/2025",
-      "closeDate": "",
-      "hash": "cb4dafab666b454ad64ac65095080796a840315657eb6b3ddddb3afe5f3d6544"
     },
     {
       "id": "360592",
@@ -5853,15 +5817,6 @@
       "hash": "4b5421c394e2f75393d5a21b2dc059adc4477caaa24323b6c2655573adf8c591"
     },
     {
-      "id": "363523",
-      "number": "HRSA-27-023",
-      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-      "status": "forecasted",
-      "openDate": "08/10/2026",
-      "closeDate": "",
-      "hash": "ebe65dfac1a4d5adb53d367accdfd5b886c6c1d0fa3c00533791cb92f6fab930"
-    },
-    {
       "id": "363532",
       "number": "HRSA-27-027",
       "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
@@ -6816,15 +6771,6 @@
       "hash": "5ea72455bc1971f0fc8b65d1c4d2e86de07ab8d51274ad21da6af3ad3ebb1dcc"
     },
     {
-      "id": "362950",
-      "number": "RFA-AI-28-007",
-      "title": "Childhood Asthma in Urban Settings Clinical Research Network",
-      "status": "forecasted",
-      "openDate": "06/24/2026",
-      "closeDate": "",
-      "hash": "5f29b54912a62fc9cdadef174a444cdb5a0561103a6275e517a7555db3101c21"
-    },
-    {
       "id": "362955",
       "number": "RFA-AI-28-008",
       "title": "Clinical Trials in Organ Transplantation in Children and Adults",
@@ -6985,15 +6931,6 @@
       "openDate": "10/23/2026",
       "closeDate": "12/01/2030",
       "hash": "e2e59d0ca15a7bb6f2ad3f603c06eb020e3b192b93c554c5bff0f5d2f652eb88"
-    },
-    {
-      "id": "363533",
-      "number": "HRSA-27-033",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-      "status": "forecasted",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "hash": "26ce2bdbbe10483fe5d804c3321ff4ba33487dde54cc958ea2a0d5c65e8bcf43"
     },
     {
       "id": "349724",
@@ -8013,24 +7950,6 @@
       "hash": "c5db516e176c64c1595c22843b5ccb87c0f35cd0b3c82d25265c8aa50a80aefd"
     },
     {
-      "id": "363693",
-      "number": "HRSA-27-037",
-      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "75e8f4e12a4091cd86a2b3b99e5ea981cc3b005fa0dd7b3fe8ea467942fa63c4"
-    },
-    {
-      "id": "363694",
-      "number": "HRSA-27-050",
-      "title": "Children and Youth with Special Health Care Needs Research Network",
-      "status": "forecasted",
-      "openDate": "08/24/2026",
-      "closeDate": "",
-      "hash": "a8b6b6f839abd8827213168fe2ce0dba5286e81b8c151bfa2e17641c0b17e3c2"
-    },
-    {
       "id": "363695",
       "number": "PAR-28-060",
       "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
@@ -8074,15 +7993,6 @@
       "openDate": "08/25/2026",
       "closeDate": "",
       "hash": "4f1cc496e3b63aab8760942af68ddcf9dcc326d047e14b66f2400c83735c8f7d"
-    },
-    {
-      "id": "363407",
-      "number": "HRSA-27-028",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "b4083928b1dd7cdd4c049bcc9e55bc8ace3539dc9fdc37f63280032de581e3a8"
     },
     {
       "id": "358991",
@@ -8391,15 +8301,6 @@
       "hash": "6204931c528d31c44310dea5978951b3488945a13ff3bafbfa84710b0d3f5d36"
     },
     {
-      "id": "363217",
-      "number": "RFA-MD-27-001",
-      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "07/16/2026",
-      "closeDate": "",
-      "hash": "ce4bdd6aaa98dbacaacbaa030a25ad518ee727a5f12f97d9929de18df04d7f56"
-    },
-    {
       "id": "357807",
       "number": "PA-25-304",
       "title": "NIH Exploratory/Developmental Research Project Grant (Parent R21 Clinical Trial Not Allowed)",
@@ -8463,15 +8364,6 @@
       "hash": "9581e45edfb672ee98f1638264ba848e7e45528b87578d3440b68476b2c22fbc"
     },
     {
-      "id": "363412",
-      "number": "HRSA-27-038",
-      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
-    },
-    {
       "id": "363413",
       "number": "HRSA-27-057",
       "title": "Family-to-Family Health Information Centers (F2F HIC)",
@@ -8479,24 +8371,6 @@
       "openDate": "07/31/2026",
       "closeDate": "",
       "hash": "1b8bc3b839cb6b42e502c207580b4108302e9b4ae6d6c082839672a569ef1a19"
-    },
-    {
-      "id": "363410",
-      "number": "HRSA-27-034",
-      "title": "Leadership Education in Adolescent Health (LEAH)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "dae6ba0460bdd71f53188ea5eeab65a6e8ceb45b5b1ac648e7425da002b2a620"
-    },
-    {
-      "id": "363411",
-      "number": "HRSA-27-036",
-      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "7bf3809892941a32e3aad7f520908e092b4511db2644290bd9a1fded411d6fa9"
     },
     {
       "id": "363416",
@@ -9633,15 +9507,6 @@
       "hash": "54af86b56e54ab956509d9d2df1ae9d929e36045df9a40b9c467428f07a9c74e"
     },
     {
-      "id": "363409",
-      "number": "HRSA-27-031",
-      "title": "Fetal, Infant, and Child Death Review Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "a7e60e2d48c01ad8b8031611f83801e7fde65f4a9fef33dce905bc9c262af1e8"
-    },
-    {
       "id": "364244",
       "number": "DHS-27-061-COE-SUPP",
       "title": "DHS S&amp;T Center of Excellence Supplemement Applications",
@@ -10236,15 +10101,6 @@
       "hash": "7eeeb33d489652ae15deee481bfa6e579f66653e3f2fd284b71dd56ef939c00b"
     },
     {
-      "id": "363777",
-      "number": "HRSA-27-009",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "posted",
-      "openDate": "12/09/2026",
-      "closeDate": "01/08/2027",
-      "hash": "539ff87cc8469f44f35eaa7af054c455518c8440ecfe26123077dddebc451041"
-    },
-    {
       "id": "364360",
       "number": "DFOP0020063",
       "title": "FY 2027 Sports Visitor Program",
@@ -10299,15 +10155,6 @@
       "hash": "de55b8e137eeec12b9c7eed278c6dd1ca8d2ece22fca2603f91c7ab51fb91b5d"
     },
     {
-      "id": "364040",
-      "number": "O-OJJDP-2026-172737",
-      "title": "OJJDP FY 2026 Expanding Youth Access to Community-Based Treatment",
-      "status": "posted",
-      "openDate": "10/08/2026",
-      "closeDate": "12/10/2026",
-      "hash": "6676fbb59c7a39b0610066359199a154dd1d15671d873ba54fe44693ef31a62e"
-    },
-    {
       "id": "364298",
       "number": "27CS30",
       "title": "Facilitating Behavior Change Training for Trainers",
@@ -10351,15 +10198,6 @@
       "openDate": "08/14/2026",
       "closeDate": "",
       "hash": "ed508ca145e41eb30dcd0d084a95b5e323747f36e876aabb4dac7bdce2950049"
-    },
-    {
-      "id": "362731",
-      "number": "CDC-RFA-PS-27-0009",
-      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-      "status": "forecasted",
-      "openDate": "06/09/2026",
-      "closeDate": "",
-      "hash": "2c1f91ccbbe231e8fba9a6d7792cab3272f6c9c283441693ce099b5d3222f1a1"
     },
     {
       "id": "325932",
@@ -10531,15 +10369,6 @@
       "openDate": "09/21/2026",
       "closeDate": "02/14/2027",
       "hash": "4cf5a34ba84416c94cabe2b6ab2811a5ad444d90e2c16586777e6a0aa1f98e3a"
-    },
-    {
-      "id": "364172",
-      "number": "FA955027S0001",
-      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-      "status": "posted",
-      "openDate": "10/29/2026",
-      "closeDate": "04/02/2027",
-      "hash": "d21d3fe3bb13b0d5e91cc229700ea3a852a7196eb3ba502322f25887eac0831c"
     },
     {
       "id": "361815",
@@ -11370,15 +11199,6 @@
       "hash": "58024c0e9fca7ad8b94c76bfc9c809b552f7f1f0d561981917eb6eee7cdeefac"
     },
     {
-      "id": "364301",
-      "number": "USDA-FAS-10627-0700-25-26-P",
-      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
-      "status": "posted",
-      "openDate": "11/23/2026",
-      "closeDate": "01/07/2027",
-      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
-    },
-    {
       "id": "364125",
       "number": "EPA-I-R1-SNEP-2026A",
       "title": "Southeast New England Program (SNEP) Innovative Restoration Grants",
@@ -11829,15 +11649,6 @@
       "hash": "93e8d0dae3887a1522fa197324b6fde151d7feed3491ab11c1592e6f111eecc7"
     },
     {
-      "id": "364345",
-      "number": "EPA-OA-OASES-26-12",
-      "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/03/2027",
-      "hash": "90ec569bf8e5d8347735dc50763726276f03f73f56958f833d8e7586c70d0a9d"
-    },
-    {
       "id": "356800",
       "number": "PAR-25-059",
       "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
@@ -11845,15 +11656,6 @@
       "openDate": "10/22/2024",
       "closeDate": "10/20/2027",
       "hash": "f215cd043d031916a5ff479d574f4ecd0614a9c0fd34bd5de7138605dc89486c"
-    },
-    {
-      "id": "364344",
-      "number": "EPA-OA-OASES-26-11",
-      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/03/2027",
-      "hash": "2a1c92fdabaf6e183a9ffe50f32ba43db3d2081965a6496a0519247ffedb6a3b"
     },
     {
       "id": "357140",
@@ -11892,15 +11694,6 @@
       "hash": "2748c5f6095ae893550b67d4510c4d71abaefb73061765678e9f2ec82116335e"
     },
     {
-      "id": "364277",
-      "number": "FHWA-CRPP-27-001",
-      "title": "Fiscal Years 2025 and 2026 Congestion Relief Program",
-      "status": "posted",
-      "openDate": "11/17/2026",
-      "closeDate": "12/17/2026",
-      "hash": "5b44c90122d16c3520427ab0a183b734e42fdc95c291927768237f76d614ab83"
-    },
-    {
       "id": "363450",
       "number": "HRSA-27-014",
       "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
@@ -11919,6 +11712,15 @@
       "hash": "e2a8d6e4262b7547fbdfd02c93d16bbaac304f01ccef56fcc0b467bea1b4edcc"
     },
     {
+      "id": "361282",
+      "number": "RFA-LM-28-003",
+      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/19/2027",
+      "hash": "17f1f86925182f4f25ae5c66e59e03415e512888db9ab5fd841916aefbe1f8e6"
+    },
+    {
       "id": "362025",
       "number": "RFA-AT-28-003",
       "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)",
@@ -11926,60 +11728,6 @@
       "openDate": "04/22/2026",
       "closeDate": "",
       "hash": "f7e34aac8cb71d7a5d3e553c873d04874a088e2458e0e4d818ffad2d28270643"
-    },
-    {
-      "id": "344608",
-      "number": "23-520",
-      "title": "Training-based Workforce Development for Advanced Cyberinfrastructure",
-      "status": "posted",
-      "openDate": "11/22/2022",
-      "closeDate": "01/21/2027",
-      "hash": "0fee540a618bcf8db24b407dfa81c7238c264676663b4285b0bc1845aa1b9cc7"
-    },
-    {
-      "id": "364366",
-      "number": "RFA-AG-28-004",
-      "title": "Consortium for Advancing Healthy Aging Interventions",
-      "status": "forecasted",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "hash": "a3c036ce6530a790232305afcf9818934966513bebca69ba47cddd41624c3cbb"
-    },
-    {
-      "id": "364367",
-      "number": "RFA-AG-28-005",
-      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
-      "status": "forecasted",
-      "openDate": "12/10/2026",
-      "closeDate": "",
-      "hash": "10b1cc458096417164e43495f95a66704e3f350e88098f69f0fc4787a28a73c1"
-    },
-    {
-      "id": "364263",
-      "number": "FHWA-GADC-27-001",
-      "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
-      "status": "posted",
-      "openDate": "11/12/2026",
-      "closeDate": "01/25/2027",
-      "hash": "baea9c98d14a73121569fa31efef84598f8e9fdd2b1f0a532119c00a88c02b97"
-    },
-    {
-      "id": "364243",
-      "number": "27-500",
-      "title": "Major Research Instrumentation Program: (MRI)",
-      "status": "posted",
-      "openDate": "11/06/2026",
-      "closeDate": "01/29/2027",
-      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
-    },
-    {
-      "id": "364368",
-      "number": "O-SMART-2026-172841",
-      "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
-      "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "12/14/2026",
-      "hash": "3fb466466fb543834ccfd476800056f64bc53b333500c9254f4e8dbc7f03bf20"
     },
     {
       "id": "363398",
@@ -11991,22 +11739,22 @@
       "hash": "53bd618b8ca0b15ffb4024094644eeab263c77d2d72927e363237c4aaba8799c"
     },
     {
-      "id": "364369",
-      "number": "RFA-CA-28-008",
-      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "id": "364367",
+      "number": "RFA-AG-28-005",
+      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
       "status": "forecasted",
       "openDate": "12/10/2026",
       "closeDate": "",
-      "hash": "e82cf5ae200634d2269fef79659260a12182ea078e02ee0e565767800da8db39"
+      "hash": "10b1cc458096417164e43495f95a66704e3f350e88098f69f0fc4787a28a73c1"
     },
     {
-      "id": "364370",
-      "number": "O-SMART-2026-172840",
-      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
-      "status": "posted",
+      "id": "364366",
+      "number": "RFA-AG-28-004",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
+      "status": "forecasted",
       "openDate": "12/10/2026",
-      "closeDate": "12/14/2026",
-      "hash": "cb392445deb9b0e798bf9cae091e98d60ef55780330d208eb4f02ab53446ab7e"
+      "closeDate": "",
+      "hash": "a3c036ce6530a790232305afcf9818934966513bebca69ba47cddd41624c3cbb"
     },
     {
       "id": "364371",
@@ -12018,6 +11766,24 @@
       "hash": "aac209dc1385b22f9dde4a91e408934dc388dd21de7c27193b4e4d54bf4f9e48"
     },
     {
+      "id": "364369",
+      "number": "RFA-CA-28-008",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "status": "forecasted",
+      "openDate": "12/10/2026",
+      "closeDate": "",
+      "hash": "e82cf5ae200634d2269fef79659260a12182ea078e02ee0e565767800da8db39"
+    },
+    {
+      "id": "364243",
+      "number": "27-500",
+      "title": "Major Research Instrumentation Program: (MRI)",
+      "status": "posted",
+      "openDate": "11/06/2026",
+      "closeDate": "01/29/2027",
+      "hash": "ee5586c872c96d8c5e9fb137536cc66fd8bb075ef89b1c32f6cde08392efb9c3"
+    },
+    {
       "id": "363751",
       "number": "HHS-2027-ACF-IOAS-OTIP-TV-0004",
       "title": "Human Trafficking Youth Prevention Education (HTYPE) Demonstration Program",
@@ -12027,6 +11793,33 @@
       "hash": "7517c3106b1d395e592c51cde8b1dba6ae26c6190f0a663ed2f3df447014af5f"
     },
     {
+      "id": "364370",
+      "number": "O-SMART-2026-172840",
+      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "12/14/2026",
+      "hash": "cb392445deb9b0e798bf9cae091e98d60ef55780330d208eb4f02ab53446ab7e"
+    },
+    {
+      "id": "364368",
+      "number": "O-SMART-2026-172841",
+      "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "12/14/2026",
+      "hash": "3fb466466fb543834ccfd476800056f64bc53b333500c9254f4e8dbc7f03bf20"
+    },
+    {
+      "id": "361281",
+      "number": "RFA-LM-28-004",
+      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/19/2027",
+      "hash": "bf9f0f0e6539d66ae66b36db725f38d7e0ffebeb72fc636e31aa0488e4ad2546"
+    },
+    {
       "id": "363159",
       "number": "HRSA-27-077",
       "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
@@ -12034,6 +11827,60 @@
       "openDate": "12/10/2026",
       "closeDate": "01/25/2027",
       "hash": "e4d5615b50d78ed06d5ddb38764603e55aab097dfbb0156a2e06ac4c09a13b09"
+    },
+    {
+      "id": "364344",
+      "number": "EPA-OA-OASES-26-11",
+      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "2a1c92fdabaf6e183a9ffe50f32ba43db3d2081965a6496a0519247ffedb6a3b"
+    },
+    {
+      "id": "364345",
+      "number": "EPA-OA-OASES-26-12",
+      "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/03/2027",
+      "hash": "90ec569bf8e5d8347735dc50763726276f03f73f56958f833d8e7586c70d0a9d"
+    },
+    {
+      "id": "364263",
+      "number": "FHWA-GADC-27-001",
+      "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
+      "status": "posted",
+      "openDate": "11/12/2026",
+      "closeDate": "01/25/2027",
+      "hash": "baea9c98d14a73121569fa31efef84598f8e9fdd2b1f0a532119c00a88c02b97"
+    },
+    {
+      "id": "344608",
+      "number": "23-520",
+      "title": "Training-based Workforce Development for Advanced Cyberinfrastructure",
+      "status": "posted",
+      "openDate": "11/22/2022",
+      "closeDate": "01/21/2027",
+      "hash": "0fee540a618bcf8db24b407dfa81c7238c264676663b4285b0bc1845aa1b9cc7"
+    },
+    {
+      "id": "364375",
+      "number": "O-BJA-2026-172838",
+      "title": "OJP FY 2026 Special Attorneys Program Round 13",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "01/06/2027",
+      "hash": "19dad722770898802e5f956569dc946b4c507986335cff49a18a7fc422090a4e"
+    },
+    {
+      "id": "364377",
+      "number": "CDC-RFA-PW-27-2700",
+      "title": "Preventive Health and Health Services Block Grant - 2027",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "aa403c71c0417e2689b868bff4ce7bf92a0e1b496faa3187378b31b3fc233663"
     },
     {
       "id": "363160",
@@ -12052,6 +11899,276 @@
       "openDate": "12/10/2026",
       "closeDate": "02/08/2027",
       "hash": "c3236ebb27f7375013382a850b309f2fa6565b780f550a33318a1e259885a0c9"
+    },
+    {
+      "id": "363693",
+      "number": "HRSA-27-037",
+      "title": "Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "75e8f4e12a4091cd86a2b3b99e5ea981cc3b005fa0dd7b3fe8ea467942fa63c4"
+    },
+    {
+      "id": "363412",
+      "number": "HRSA-27-038",
+      "title": "Maternal and Child Health Encounters Networks (MCHEK)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
+    },
+    {
+      "id": "364389",
+      "number": "HRSA-27-061",
+      "title": "Healthy Start Supplement: Maternal Hypertension Care Coordination Program",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "5f646bd31b4bbe301e6021772e9b695b44d6214145f9f72fbab506b2c0a23bed"
+    },
+    {
+      "id": "364390",
+      "number": "HRSA-27-086",
+      "title": "Pediatric Pulmonary Centers (PPC) Program",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "0a2e6b625949c95f681982cf4cac419dfada2e3c3a2f6d6aa8f6a219913482f5"
+    },
+    {
+      "id": "363523",
+      "number": "HRSA-27-023",
+      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+      "status": "forecasted",
+      "openDate": "08/10/2026",
+      "closeDate": "",
+      "hash": "ebe65dfac1a4d5adb53d367accdfd5b886c6c1d0fa3c00533791cb92f6fab930"
+    },
+    {
+      "id": "364387",
+      "number": "HRSA-27-049",
+      "title": "National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "ceeee1f2ba742fdee6e5caaeaf9697337f48160b4262b19e9588344e78d613d3"
+    },
+    {
+      "id": "364388",
+      "number": "HRSA-27-060",
+      "title": "Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "da8582ffa8a43600a1fd0d84965bd9ad31f40b8f9c259d0761437ffade3985b9"
+    },
+    {
+      "id": "364391",
+      "number": "HRSA-27-024",
+      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "7cd09aac14e69998b229f2691865c1bb9489454c4d1279434954a2944d473d42"
+    },
+    {
+      "id": "363694",
+      "number": "HRSA-27-050",
+      "title": "Children and Youth with Special Health Care Needs Research Network",
+      "status": "forecasted",
+      "openDate": "08/24/2026",
+      "closeDate": "",
+      "hash": "a8b6b6f839abd8827213168fe2ce0dba5286e81b8c151bfa2e17641c0b17e3c2"
+    },
+    {
+      "id": "363407",
+      "number": "HRSA-27-028",
+      "title": "Alliance for Innovation on Maternal Health (AIM) Capacity Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "b4083928b1dd7cdd4c049bcc9e55bc8ace3539dc9fdc37f63280032de581e3a8"
+    },
+    {
+      "id": "363411",
+      "number": "HRSA-27-036",
+      "title": "Maternal and Child Health (MCH) Nutrition Training Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "7bf3809892941a32e3aad7f520908e092b4511db2644290bd9a1fded411d6fa9"
+    },
+    {
+      "id": "364386",
+      "number": "HRSA-27-059",
+      "title": "Tribal Healthy Start Initiative",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "f8ac37caacca47851694b3fbaa73348e36dc1e511e4f1566c7e290fe1e2602de"
+    },
+    {
+      "id": "361284",
+      "number": "RFA-LM-28-002",
+      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/19/2027",
+      "hash": "d0ffe003c6639a042838e2f27ea4576384193a87f5c91435e7c25efc28e960f7"
+    },
+    {
+      "id": "362950",
+      "number": "RFA-AI-28-007",
+      "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "05/28/2027",
+      "hash": "271a57ef90a41b4aacc5d1bdf05a30ddfd5594574a793b51c493b777ec5ed940"
+    },
+    {
+      "id": "363217",
+      "number": "RFA-MD-27-001",
+      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "01/29/2027",
+      "hash": "1f40c75c76f437a362e9d347927f179ff9517814c2d0aac3ab83ba291197f3e0"
+    },
+    {
+      "id": "364380",
+      "number": "G27AS00172",
+      "title": "WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL COMPETITIVE GRANTS (PER &ndash; AND POLYFLUOROALKYL SUBSTANCES (PFAS))",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/03/2027",
+      "hash": "82565bd739e12fa441a1de55545bc69d7719493b06aa0d4e4f934590a346343f"
+    },
+    {
+      "id": "360582",
+      "number": "RFA-HD-28-007",
+      "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "06/01/2027",
+      "hash": "5098fe920505e8a710dbce14b79abe757e876744db8d9f3f446b33af8dfaa365"
+    },
+    {
+      "id": "364277",
+      "number": "FHWA-CRPP-27-001",
+      "title": "Fiscal Years 2025 and 2026 Congestion Relief Program",
+      "status": "posted",
+      "openDate": "11/17/2026",
+      "closeDate": "01/19/2027",
+      "hash": "7774766510be0958a0bacd46fedf2abbe2476d436dc91109fc4073ce0a9388a7"
+    },
+    {
+      "id": "364383",
+      "number": "NOAA-NOS-OCM-2027-35150",
+      "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/12/2027",
+      "hash": "98923f1a895870b897029cd77a90fb58131a17bfea1d81694f221a543331a768"
+    },
+    {
+      "id": "364301",
+      "number": "USDA-FAS-10627-0700-25-26-P",
+      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
+      "status": "posted",
+      "openDate": "11/23/2026",
+      "closeDate": "01/07/2027",
+      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
+    },
+    {
+      "id": "364376",
+      "number": "FTA-2026-013-TRI-AIM",
+      "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/09/2027",
+      "hash": "9344a410c8d23aff196f4efff58637263ece31765624b9c1643aa43da01ac80d"
+    },
+    {
+      "id": "364385",
+      "number": "HRSA-27-035",
+      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "b38668ccdc2cf95dbddc91be102322160fbfc810176f181a0af0256664f4ef0c"
+    },
+    {
+      "id": "363777",
+      "number": "HRSA-27-009",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "status": "posted",
+      "openDate": "12/09/2026",
+      "closeDate": "01/08/2027",
+      "hash": "539ff87cc8469f44f35eaa7af054c455518c8440ecfe26123077dddebc451041"
+    },
+    {
+      "id": "364172",
+      "number": "FA955027S0001",
+      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
+      "status": "posted",
+      "openDate": "10/29/2026",
+      "closeDate": "04/02/2027",
+      "hash": "d21d3fe3bb13b0d5e91cc229700ea3a852a7196eb3ba502322f25887eac0831c"
+    },
+    {
+      "id": "364378",
+      "number": "EPA-R3-CBP-26-04",
+      "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/05/2027",
+      "hash": "9ae82ecb4363c3579f9e54121fa166767e977750c5bdd6f5791eb49a8e006908"
+    },
+    {
+      "id": "363409",
+      "number": "HRSA-27-031",
+      "title": "Fetal, Infant, and Child Death Review Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "a7e60e2d48c01ad8b8031611f83801e7fde65f4a9fef33dce905bc9c262af1e8"
+    },
+    {
+      "id": "364392",
+      "number": "HRSA-27-032",
+      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "a76fb3d99867ab348ed86703b0ed4489cff3f2e87385d3b95c0c9056ebd32fa7"
+    },
+    {
+      "id": "363533",
+      "number": "HRSA-27-033",
+      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "status": "forecasted",
+      "openDate": "08/11/2026",
+      "closeDate": "",
+      "hash": "26ce2bdbbe10483fe5d804c3321ff4ba33487dde54cc958ea2a0d5c65e8bcf43"
+    },
+    {
+      "id": "363410",
+      "number": "HRSA-27-034",
+      "title": "Leadership Education in Adolescent Health (LEAH)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "dae6ba0460bdd71f53188ea5eeab65a6e8ceb45b5b1ac648e7425da002b2a620"
+    },
+    {
+      "id": "362731",
+      "number": "CDC-RFA-PS-27-0009",
+      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/16/2027",
+      "hash": "1023f9ea658310a29fbf5585bdddfe64f032f014ef4db632939549437dca89f7"
     }
   ]
 }
