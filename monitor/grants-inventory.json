@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T03:29:48.886Z",
-  "hitCount": 1352,
+  "updatedAt": "2026-12-13T02:06:02.160Z",
+  "hitCount": 1343,
   "records": [
     {
       "id": "355824",
@@ -6312,15 +6312,6 @@
       "hash": "9abd93c59731ff2abeadb3f0f8513df1baa2e008645a94a4baefddfcade12492"
     },
     {
-      "id": "362871",
-      "number": "N0001426SF001",
-      "title": "Fiscal Year (FY) 2027 Department of the Navy (DoN) Historically Black Colleges and Universities/Minority Institutions (HBCU/MI) Program",
-      "status": "posted",
-      "openDate": "06/18/2026",
-      "closeDate": "12/11/2026",
-      "hash": "6314e6a8e4a3eeaea9932c087c243ffd978af73e7da0700b249bb97219637953"
-    },
-    {
       "id": "363872",
       "number": "PAR-28-070",
       "title": "Emerging Global Leader Award (K43)",
@@ -7347,15 +7338,6 @@
       "hash": "4bf1cc58beb7bef7dbfb9125b582d7ef3f807129d076b55078f767a20c9a98b7"
     },
     {
-      "id": "363111",
-      "number": "HRSA-27-017",
-      "title": "Teaching Health Center Graduate Medical Education (THCGME) Program",
-      "status": "posted",
-      "openDate": "10/29/2026",
-      "closeDate": "12/11/2026",
-      "hash": "f3fbd7586b74a5b82db87a35a2192ae47e173b93ec0965f0b20ef84659b422a8"
-    },
-    {
       "id": "358960",
       "number": "RFA-RM-27-010",
       "title": "Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)",
@@ -8065,24 +8047,6 @@
       "openDate": "08/31/2026",
       "closeDate": "12/08/2027",
       "hash": "ed7f4525ed6708134bbdf753e5dd2261fc8ef66b00098d222f694ecbf5ccc175"
-    },
-    {
-      "id": "360893",
-      "number": "RFA-AG-28-008",
-      "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias (R01 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "11/20/2025",
-      "closeDate": "",
-      "hash": "2a54df2f565a7124b0c8d33d2352f1dfc653a9e7f0feb8bd905ab2df307fe42a"
-    },
-    {
-      "id": "360894",
-      "number": "RFA-AG-28-007",
-      "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias (R01 Clinical Trials Optional)",
-      "status": "forecasted",
-      "openDate": "11/20/2025",
-      "closeDate": "",
-      "hash": "f6dc010a6edb0b8c6ff55a313d1cfb1509aa6221a733320f284bea27a9bf09b8"
     },
     {
       "id": "364031",
@@ -9388,24 +9352,6 @@
       "openDate": "10/16/2026",
       "closeDate": "09/30/2028",
       "hash": "894f65c66869bfd7da781cee1db8d22d80d2757e0f6aa6b316dc75f584ddc9a6"
-    },
-    {
-      "id": "364087",
-      "number": "ED-GRANTS-101526-002",
-      "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Transformative Research in Special Education, Assistance Listing Number (ALN) 84.324T",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "12/11/2026",
-      "hash": "06164c0b13a06fd030606508ee57c8d5d00f8014b94b92f26aeea92484362af6"
-    },
-    {
-      "id": "364086",
-      "number": "ED-GRANTS-101526-001",
-      "title": "Institute of Education Sciences (IES): National Center on Education Research (NCER): From Seedlings to Scale, Assistance Listing Number (ALN) 84.305J",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "12/11/2026",
-      "hash": "e9cd4225cf1e3322379971fb1477a74d3b8824c0a8c8aae5fb100a32ae04163b"
     },
     {
       "id": "364032",
@@ -10821,15 +10767,6 @@
       "hash": "751445a2aa07a251b9206d2c11d8438bf4226c0e41b8a137e7afe7e6381d9bdc"
     },
     {
-      "id": "363829",
-      "number": "FA955026S0003",
-      "title": "Air Force Fiscal Year 2027 Young Investigator Program (YIP)",
-      "status": "posted",
-      "openDate": "09/08/2026",
-      "closeDate": "12/11/2026",
-      "hash": "bb03bc4057a4b55ae69fb89440a92eee3f257ba45824cd9139a0bf82cff26644"
-    },
-    {
       "id": "356163",
       "number": "RFA-OH-26-001",
       "title": "Cooperative Research Agreements Related to the World Trade Center Health Program (U01)",
@@ -11197,15 +11134,6 @@
       "openDate": "12/04/2026",
       "closeDate": "02/03/2027",
       "hash": "58024c0e9fca7ad8b94c76bfc9c809b552f7f1f0d561981917eb6eee7cdeefac"
-    },
-    {
-      "id": "364125",
-      "number": "EPA-I-R1-SNEP-2026A",
-      "title": "Southeast New England Program (SNEP) Innovative Restoration Grants",
-      "status": "posted",
-      "openDate": "10/20/2026",
-      "closeDate": "12/11/2026",
-      "hash": "48507d934c7257240e22ce20ce0cfb294c6afdcee3345fa51cac2ba235be4e8c"
     },
     {
       "id": "364349",
@@ -11719,15 +11647,6 @@
       "openDate": "12/11/2026",
       "closeDate": "02/19/2027",
       "hash": "17f1f86925182f4f25ae5c66e59e03415e512888db9ab5fd841916aefbe1f8e6"
-    },
-    {
-      "id": "362025",
-      "number": "RFA-AT-28-003",
-      "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "04/22/2026",
-      "closeDate": "",
-      "hash": "f7e34aac8cb71d7a5d3e553c873d04874a088e2458e0e4d818ffad2d28270643"
     },
     {
       "id": "363398",
