@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T02:01:37.089Z",
-  "hitCount": 1343,
+  "updatedAt": "2026-12-15T07:46:52.824Z",
+  "hitCount": 1329,
   "records": [
     {
       "id": "355824",
@@ -462,15 +462,6 @@
       "hash": "a448d9a9523546cc0ce1c669a6bc7cb11ec90feda2cd70506986f8ef3e50e2d8"
     },
     {
-      "id": "358940",
-      "number": "NOT-AA-25-012",
-      "title": "Forecast to Publish a Funding Opportunity Announcement for Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites (U01 Clinical Trials Optional)",
-      "status": "forecasted",
-      "openDate": "05/13/2025",
-      "closeDate": "",
-      "hash": "6d91a093169037319c37f2ceffdb5359d9fa592fe33e70e1f254deb6518dce96"
-    },
-    {
       "id": "358931",
       "number": "NOT-HD-25-012",
       "title": "Infrastructure for Population Dynamics Research Program (iPOP)",
@@ -505,24 +496,6 @@
       "openDate": "02/14/2024",
       "closeDate": "",
       "hash": "4997c3a057ac24d90f9dc3b53d948ea8ddbf1a9b1bca90a0a9af24c712f71735"
-    },
-    {
-      "id": "358942",
-      "number": "NOT-AA-25-014",
-      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis Resource (U24 Clinical Trials Optional)",
-      "status": "forecasted",
-      "openDate": "05/22/2025",
-      "closeDate": "",
-      "hash": "3ecbb219d7b754ab4360a87fbb84f8d8e5fea6c34728e10ccfa29ba4a9d9f301"
-    },
-    {
-      "id": "358941",
-      "number": "NOT-AA-25-013",
-      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
-      "status": "forecasted",
-      "openDate": "05/22/2025",
-      "closeDate": "",
-      "hash": "e7bd468e5d5855110a01dec7c5c1bd2d1cc1f81ffe905d54fb1180d35cfb3ff9"
     },
     {
       "id": "358934",
@@ -4413,15 +4386,6 @@
       "hash": "40d1b89f78ed30ae15824ba9726be7d20a32f8abd75dad98127ca876a9773970"
     },
     {
-      "id": "361439",
-      "number": "PAR-26-149",
-      "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "03/10/2026",
-      "closeDate": "",
-      "hash": "773e3203c46734d39a6c5ef5f39e13c510fb68c5148f69b87da95d2afc4b6831"
-    },
-    {
       "id": "360660",
       "number": "PAR-26-144",
       "title": "Global Brain and Nervous System Disorders Research Across the Lifespan - Exploratory Grants",
@@ -6942,15 +6906,6 @@
       "hash": "90325eba4d6f7bc6419327437fd2dbd647a142dca963a4e6b52952b87e727d0a"
     },
     {
-      "id": "364129",
-      "number": "DARPARA2701",
-      "title": "Young Faculty Award (YFA) 2027",
-      "status": "posted",
-      "openDate": "10/20/2026",
-      "closeDate": "01/13/2027",
-      "hash": "b74a566a22224b76005cfb1d0c67bcc5af707f24570035ba9a37c892315d6b1c"
-    },
-    {
       "id": "362946",
       "number": "RFA-AI-28-005",
       "title": "Immune Tolerance Network (UM1 Clinical Trial Required)",
@@ -7914,15 +7869,6 @@
       "hash": "32d096db2a072c2c87c491bf95e10a9a971437a5ac6eb4c00f2cba612d0cc1ab"
     },
     {
-      "id": "351404",
-      "number": "HM047623BAA0001",
-      "title": "Boosting Innovative GEOINT - Science &amp; Technology  Broad Agency Announcement (BIG-ST BAA)",
-      "status": "posted",
-      "openDate": "12/15/2023",
-      "closeDate": "12/14/2026",
-      "hash": "b2f7639a49585d00df7592f905d13e89404e35f4bc516eed695d3237dabe1043"
-    },
-    {
       "id": "360205",
       "number": "USDA-NIFA-AFRI-011134",
       "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
@@ -8679,15 +8625,6 @@
       "hash": "a8deed696a2465fa220660917b1a7715361e689f6528ca7ad9002dd619ec1453"
     },
     {
-      "id": "344715",
-      "number": "23-525",
-      "title": "Oceanographic Facilities and Equipment Support",
-      "status": "posted",
-      "openDate": "12/01/2022",
-      "closeDate": "01/11/2027",
-      "hash": "1f975ab4ad5e9d341d70b03a9fdd71ffd2a7311034788f5e8e347d091948e3cf"
-    },
-    {
       "id": "364021",
       "number": "NNH25ZDA001N-GEO",
       "title": "ROSES 2025: A.18 Geosphere",
@@ -8992,42 +8929,6 @@
       "openDate": "10/09/2026",
       "closeDate": "02/08/2027",
       "hash": "534c27c887d94570982c9359e2f9dffe5b650b7effa05852f0aac974076eced0"
-    },
-    {
-      "id": "359170",
-      "number": "RFA-HG-27-010",
-      "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "875b962c4dcfd2a39c9df4bb57e2a05177ac6c8fc16f0b8301cf69a7ca3ffa4b"
-    },
-    {
-      "id": "358854",
-      "number": "RFA-HG-27-007",
-      "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "771bd510b0355178e4fc82bfd236e0afa270e8060b2c206a661eae0d594f7d75"
-    },
-    {
-      "id": "359277",
-      "number": "RFA-HG-27-009",
-      "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "4a0682e6d86013cc8df3a27283189d6f3d729cee5dccea738ee3b02a71013cc4"
-    },
-    {
-      "id": "358855",
-      "number": "RFA-HG-27-008",
-      "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
-      "status": "posted",
-      "openDate": "10/09/2026",
-      "closeDate": "12/14/2026",
-      "hash": "a6a7b17dba013e1b75735ad389a04f782f95d28423f3c59002dcc7a151969dbf"
     },
     {
       "id": "364030",
@@ -9426,15 +9327,6 @@
       "hash": "54ab9ed8ee3ea8256715d2a38145035558a39f98429be6dbeb1b95746be0a99e"
     },
     {
-      "id": "364165",
-      "number": "FA955027S0002",
-      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
-      "status": "posted",
-      "openDate": "10/28/2026",
-      "closeDate": "02/19/2027",
-      "hash": "67b8a92810d5b5b51b2cb315121fd9af11799e6d84e2d9b072a763ae5457c13d"
-    },
-    {
       "id": "363906",
       "number": "N0001426SF002",
       "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
@@ -9687,15 +9579,6 @@
       "hash": "a796e08c8521da6e126c078139388f577abe20662153c196cca0920d0504c9fc"
     },
     {
-      "id": "364253",
-      "number": "NEAPS2604",
-      "title": "US-Greece &amp; US-UK Artist Exchange, FY 2027",
-      "status": "posted",
-      "openDate": "11/12/2026",
-      "closeDate": "12/14/2026",
-      "hash": "7731412031adf4cbf5f84d657e14a25aa95f85ec01aea6ee8ca2d32ca5cfeccc"
-    },
-    {
       "id": "364217",
       "number": "PAR-27-014",
       "title": "Development and Maintenance of Human and Animal Food Rapid Response Teams",
@@ -9739,15 +9622,6 @@
       "openDate": "11/13/2026",
       "closeDate": "02/17/2027",
       "hash": "c500bac2a2e233265d98f560f7d4d0343c2348396bb18e975e0349170a2bace6"
-    },
-    {
-      "id": "364267",
-      "number": "RFA-FD-27-001",
-      "title": "Research on Complex Generics",
-      "status": "posted",
-      "openDate": "11/13/2026",
-      "closeDate": "12/14/2026",
-      "hash": "95b99a3e449db37aee182827fd232618562b9873cb8535d9d91a66e3161959bc"
     },
     {
       "id": "362551",
@@ -10821,15 +10695,6 @@
       "hash": "d155aeb6eed7f03e5b8c7abc278671b3b7f395da68a589e413d59450ade891a0"
     },
     {
-      "id": "364307",
-      "number": "DOS-MANAMA-PD-2027-001",
-      "title": "U.S. Mission to the Kingdom of Bahrain Annual Program Statement (Public Diplomacy Small Grants Program)",
-      "status": "posted",
-      "openDate": "11/25/2026",
-      "closeDate": "08/15/2027",
-      "hash": "b4679e815be6de1a7f101c5d6b573f86c695b58fd5a806e156400c6d05692fe0"
-    },
-    {
       "id": "364322",
       "number": "DOT-OST-27-A933-001",
       "title": "FY 2027 National Infrastructure Investments",
@@ -11631,15 +11496,6 @@
       "hash": "3e3fcdddef905cbb08e38c3c29b7c3fcf95a7124a73a2a8bf77e1d383c28c61c"
     },
     {
-      "id": "364347",
-      "number": "27-504",
-      "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "02/01/2027",
-      "hash": "e2a8d6e4262b7547fbdfd02c93d16bbaac304f01ccef56fcc0b467bea1b4edcc"
-    },
-    {
       "id": "361282",
       "number": "RFA-LM-28-003",
       "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
@@ -11712,24 +11568,6 @@
       "hash": "7517c3106b1d395e592c51cde8b1dba6ae26c6190f0a663ed2f3df447014af5f"
     },
     {
-      "id": "364370",
-      "number": "O-SMART-2026-172840",
-      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
-      "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "12/14/2026",
-      "hash": "cb392445deb9b0e798bf9cae091e98d60ef55780330d208eb4f02ab53446ab7e"
-    },
-    {
-      "id": "364368",
-      "number": "O-SMART-2026-172841",
-      "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
-      "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "12/14/2026",
-      "hash": "3fb466466fb543834ccfd476800056f64bc53b333500c9254f4e8dbc7f03bf20"
-    },
-    {
       "id": "361281",
       "number": "RFA-LM-28-004",
       "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
@@ -11737,15 +11575,6 @@
       "openDate": "12/11/2026",
       "closeDate": "02/19/2027",
       "hash": "bf9f0f0e6539d66ae66b36db725f38d7e0ffebeb72fc636e31aa0488e4ad2546"
-    },
-    {
-      "id": "363159",
-      "number": "HRSA-27-077",
-      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
-      "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "01/25/2027",
-      "hash": "e4d5615b50d78ed06d5ddb38764603e55aab097dfbb0156a2e06ac4c09a13b09"
     },
     {
       "id": "364344",
@@ -11802,22 +11631,31 @@
       "hash": "aa403c71c0417e2689b868bff4ce7bf92a0e1b496faa3187378b31b3fc233663"
     },
     {
-      "id": "363160",
-      "number": "HRSA-27-063",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+      "id": "364393",
+      "number": "CPAIG2027",
+      "title": "Cultural Property Agreement Implementation Grants",
       "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "02/08/2027",
-      "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
+      "openDate": "12/14/2026",
+      "closeDate": "02/25/2027",
+      "hash": "797760b899d7a45ce5e0a0ad3bfcf47957e96836bab8390558df3d38455b0072"
     },
     {
-      "id": "363275",
-      "number": "HRSA-27-064",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+      "id": "364129",
+      "number": "DARPARA2701",
+      "title": "Young Faculty Award (YFA) 2027",
       "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "02/08/2027",
-      "hash": "c3236ebb27f7375013382a850b309f2fa6565b780f550a33318a1e259885a0c9"
+      "openDate": "10/20/2026",
+      "closeDate": "01/13/2027",
+      "hash": "b74a566a22224b76005cfb1d0c67bcc5af707f24570035ba9a37c892315d6b1c"
+    },
+    {
+      "id": "364172",
+      "number": "FA955027S0001",
+      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
+      "status": "posted",
+      "openDate": "10/29/2026",
+      "closeDate": "04/02/2027",
+      "hash": "d21d3fe3bb13b0d5e91cc229700ea3a852a7196eb3ba502322f25887eac0831c"
     },
     {
       "id": "363693",
@@ -11838,24 +11676,6 @@
       "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
     },
     {
-      "id": "364389",
-      "number": "HRSA-27-061",
-      "title": "Healthy Start Supplement: Maternal Hypertension Care Coordination Program",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "5f646bd31b4bbe301e6021772e9b695b44d6214145f9f72fbab506b2c0a23bed"
-    },
-    {
-      "id": "364390",
-      "number": "HRSA-27-086",
-      "title": "Pediatric Pulmonary Centers (PPC) Program",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "0a2e6b625949c95f681982cf4cac419dfada2e3c3a2f6d6aa8f6a219913482f5"
-    },
-    {
       "id": "363523",
       "number": "HRSA-27-023",
       "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
@@ -11863,33 +11683,6 @@
       "openDate": "08/10/2026",
       "closeDate": "",
       "hash": "ebe65dfac1a4d5adb53d367accdfd5b886c6c1d0fa3c00533791cb92f6fab930"
-    },
-    {
-      "id": "364387",
-      "number": "HRSA-27-049",
-      "title": "National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "ceeee1f2ba742fdee6e5caaeaf9697337f48160b4262b19e9588344e78d613d3"
-    },
-    {
-      "id": "364388",
-      "number": "HRSA-27-060",
-      "title": "Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "da8582ffa8a43600a1fd0d84965bd9ad31f40b8f9c259d0761437ffade3985b9"
-    },
-    {
-      "id": "364391",
-      "number": "HRSA-27-024",
-      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "7cd09aac14e69998b229f2691865c1bb9489454c4d1279434954a2944d473d42"
     },
     {
       "id": "363694",
@@ -11919,13 +11712,49 @@
       "hash": "7bf3809892941a32e3aad7f520908e092b4511db2644290bd9a1fded411d6fa9"
     },
     {
-      "id": "364386",
-      "number": "HRSA-27-059",
-      "title": "Tribal Healthy Start Initiative",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "f8ac37caacca47851694b3fbaa73348e36dc1e511e4f1566c7e290fe1e2602de"
+      "id": "363275",
+      "number": "HRSA-27-064",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "c3236ebb27f7375013382a850b309f2fa6565b780f550a33318a1e259885a0c9"
+    },
+    {
+      "id": "363160",
+      "number": "HRSA-27-063",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
+    },
+    {
+      "id": "358940",
+      "number": "RFA-AA-28-008",
+      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional)",
+      "status": "posted",
+      "openDate": "12/14/2026",
+      "closeDate": "02/10/2027",
+      "hash": "061af960bc7098f2cb928b787dc0205e91d489838df98a13e2f09701141c32e1"
+    },
+    {
+      "id": "363159",
+      "number": "HRSA-27-077",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "status": "posted",
+      "openDate": "12/10/2026",
+      "closeDate": "01/25/2027",
+      "hash": "e4d5615b50d78ed06d5ddb38764603e55aab097dfbb0156a2e06ac4c09a13b09"
+    },
+    {
+      "id": "364347",
+      "number": "27-504",
+      "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "02/01/2027",
+      "hash": "941a3f7b1a623a8488ad1fe125d6546a51f922072d51050aa36e216db303c197"
     },
     {
       "id": "361284",
@@ -12009,15 +11838,6 @@
       "hash": "9344a410c8d23aff196f4efff58637263ece31765624b9c1643aa43da01ac80d"
     },
     {
-      "id": "364385",
-      "number": "HRSA-27-035",
-      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "b38668ccdc2cf95dbddc91be102322160fbfc810176f181a0af0256664f4ef0c"
-    },
-    {
       "id": "363777",
       "number": "HRSA-27-009",
       "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
@@ -12025,15 +11845,6 @@
       "openDate": "12/09/2026",
       "closeDate": "01/08/2027",
       "hash": "539ff87cc8469f44f35eaa7af054c455518c8440ecfe26123077dddebc451041"
-    },
-    {
-      "id": "364172",
-      "number": "FA955027S0001",
-      "title": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-      "status": "posted",
-      "openDate": "10/29/2026",
-      "closeDate": "04/02/2027",
-      "hash": "d21d3fe3bb13b0d5e91cc229700ea3a852a7196eb3ba502322f25887eac0831c"
     },
     {
       "id": "364378",
@@ -12045,22 +11856,13 @@
       "hash": "9ae82ecb4363c3579f9e54121fa166767e977750c5bdd6f5791eb49a8e006908"
     },
     {
-      "id": "363409",
-      "number": "HRSA-27-031",
-      "title": "Fetal, Infant, and Child Death Review Program",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "a7e60e2d48c01ad8b8031611f83801e7fde65f4a9fef33dce905bc9c262af1e8"
-    },
-    {
-      "id": "364392",
-      "number": "HRSA-27-032",
-      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
-      "status": "forecasted",
-      "openDate": "12/11/2026",
-      "closeDate": "",
-      "hash": "a76fb3d99867ab348ed86703b0ed4489cff3f2e87385d3b95c0c9056ebd32fa7"
+      "id": "364307",
+      "number": "DOS-MANAMA-PD-2027-001",
+      "title": "U.S. Mission to the Kingdom of Bahrain Annual Program Statement (Public Diplomacy Small Grants Program)",
+      "status": "posted",
+      "openDate": "11/25/2026",
+      "closeDate": "08/15/2027",
+      "hash": "b4679e815be6de1a7f101c5d6b573f86c695b58fd5a806e156400c6d05692fe0"
     },
     {
       "id": "363533",
@@ -12081,6 +11883,24 @@
       "hash": "dae6ba0460bdd71f53188ea5eeab65a6e8ceb45b5b1ac648e7425da002b2a620"
     },
     {
+      "id": "363409",
+      "number": "HRSA-27-031",
+      "title": "Fetal, Infant, and Child Death Review Program",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "a7e60e2d48c01ad8b8031611f83801e7fde65f4a9fef33dce905bc9c262af1e8"
+    },
+    {
+      "id": "364392",
+      "number": "HRSA-27-032",
+      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+      "status": "forecasted",
+      "openDate": "12/11/2026",
+      "closeDate": "",
+      "hash": "a76fb3d99867ab348ed86703b0ed4489cff3f2e87385d3b95c0c9056ebd32fa7"
+    },
+    {
       "id": "362731",
       "number": "CDC-RFA-PS-27-0009",
       "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
@@ -12088,6 +11908,60 @@
       "openDate": "12/11/2026",
       "closeDate": "02/16/2027",
       "hash": "1023f9ea658310a29fbf5585bdddfe64f032f014ef4db632939549437dca89f7"
+    },
+    {
+      "id": "361439",
+      "number": "PAR-28-044",
+      "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
+      "status": "posted",
+      "openDate": "12/14/2026",
+      "closeDate": "09/25/2029",
+      "hash": "b5fe612bd1ecdb0e2f971110290f8afae981ec4cb35525454e382e14509f87ec"
+    },
+    {
+      "id": "364165",
+      "number": "FA955027S0002",
+      "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
+      "status": "posted",
+      "openDate": "10/28/2026",
+      "closeDate": "02/19/2027",
+      "hash": "67b8a92810d5b5b51b2cb315121fd9af11799e6d84e2d9b072a763ae5457c13d"
+    },
+    {
+      "id": "358941",
+      "number": "RFA-AA-28-009",
+      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
+      "status": "posted",
+      "openDate": "12/14/2026",
+      "closeDate": "02/10/2027",
+      "hash": "fcde484164ce0697419244b004886263fc00aeb3eb3ee2c2f05e7bd7fa5b0c7c"
+    },
+    {
+      "id": "358942",
+      "number": "RFA-AA-28-010",
+      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA)  Data Analysis Resource (U24 Clinical Trials Optional)",
+      "status": "posted",
+      "openDate": "12/14/2026",
+      "closeDate": "02/10/2027",
+      "hash": "f4be27e33a5b40797c51abf8047fddc0d3707ed81829b77f1c08a5984edf31e6"
+    },
+    {
+      "id": "344715",
+      "number": "23-525",
+      "title": "Oceanographic Facilities and Equipment Support",
+      "status": "posted",
+      "openDate": "12/01/2022",
+      "closeDate": "01/11/2027",
+      "hash": "227c4e21cdf558807ea29d9ea7dca0589b7a41a5f39f4748a4ce4df37331f7f4"
+    },
+    {
+      "id": "364395",
+      "number": "FOA-ETA-27-12",
+      "title": "Strengthening Community Colleges Training Grants (Round 7)",
+      "status": "posted",
+      "openDate": "12/14/2026",
+      "closeDate": "02/12/2027",
+      "hash": "d6e1878eaf2355bbe6f60ad99ba5b39612ce4548b92e230a45516cfcc6f4a3fa"
     }
   ]
 }
