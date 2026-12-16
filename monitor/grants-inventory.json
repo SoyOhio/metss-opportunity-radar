@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T04:48:13.742Z",
-  "hitCount": 1334,
+  "updatedAt": "2026-12-16T19:58:55.355Z",
+  "hitCount": 1332,
   "records": [
     {
       "id": "355824",
@@ -3954,15 +3954,6 @@
       "hash": "0205c70ab56318539f02223fdaa84570ef0f117edd66dcbb8d0e56fe5fe02aef"
     },
     {
-      "id": "302271",
-      "number": "PD-18-1269",
-      "title": "Statistics",
-      "status": "posted",
-      "openDate": "03/29/2018",
-      "closeDate": "12/15/2026",
-      "hash": "a65ffd3e9137d32ea3a02a766b047ce3d8d5907c482360f0cb99f7cfd6b3b165"
-    },
-    {
       "id": "360918",
       "number": "PAR-25-444",
       "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
@@ -5529,15 +5520,6 @@
       "hash": "4aa708ac68a8f04c0d3a5864b2ae228bbd685c1ebde652e904b2f3735fe7d91c"
     },
     {
-      "id": "361480",
-      "number": "20260511-PCS",
-      "title": "Collections Stewardship",
-      "status": "posted",
-      "openDate": "03/11/2026",
-      "closeDate": "12/15/2026",
-      "hash": "9958235c4858bd4cf319f6c0d9f8f02995be5993e4af6efe250c4a9edecd25f1"
-    },
-    {
       "id": "363323",
       "number": "CDC-RFA-PS-27-0037",
       "title": "Direct-to-Consumer Distribution of HIV and other STI Self-Tests",
@@ -6022,15 +6004,6 @@
       "openDate": "07/20/2026",
       "closeDate": "",
       "hash": "62c7584e3db02ce67a3dc7aa6b2ea7ae5e582f832fc639fa936cb9e5bfbd132c"
-    },
-    {
-      "id": "361526",
-      "number": "DE-FOA-0003612",
-      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
-      "status": "posted",
-      "openDate": "03/17/2026",
-      "closeDate": "12/17/2026",
-      "hash": "9016584d5d2a505211a296dc987783814d9b60031559ec5387a6b535ae6323f6"
     },
     {
       "id": "363826",
@@ -7878,15 +7851,6 @@
       "hash": "51c95df2d9d6f0e8e832a8bf9df1eea28ad242a5d3e952e46f09f861e9434d32"
     },
     {
-      "id": "363729",
-      "number": "NOAA-NMFS-SE-2027-33642",
-      "title": "SEFSC Bluefin Tuna Research Program",
-      "status": "posted",
-      "openDate": "08/27/2026",
-      "closeDate": "12/31/2026",
-      "hash": "67356017863716057326b9d67c2871e8932f5d690b6bc40ae9d632b4d6948b56"
-    },
-    {
       "id": "362984",
       "number": "2027FCAHDOM02",
       "title": "NEA Arts and Artifacts Domestic Indemnity Program 2, FY2027 (6/27)",
@@ -8751,15 +8715,6 @@
       "hash": "52efbf2e7a395f4dce32b7e90a8f6a3652f1eb397f9087c326886daba2bc8fbc"
     },
     {
-      "id": "361896",
-      "number": "20-597",
-      "title": "Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG)  Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",
-      "status": "posted",
-      "openDate": "04/14/2026",
-      "closeDate": "12/15/2026",
-      "hash": "43ad3cafd534cb9faac9cc7f99786f0030cd56d61814ff18c202ae924bddef13"
-    },
-    {
       "id": "364027",
       "number": "RFA-AI-28-020",
       "title": "Centers for Research on Neglected Infectious Diseases",
@@ -9442,15 +9397,6 @@
       "openDate": "09/30/2026",
       "closeDate": "01/04/2027",
       "hash": "f3d4ab6bc828bd501ef204905e0ad06d9fd0073d063906b3597783423ea4256b"
-    },
-    {
-      "id": "364224",
-      "number": "O-BJA-2026-172810",
-      "title": "BJA FY26 State Criminal Alien Assistance Program (SCAAP)",
-      "status": "posted",
-      "openDate": "11/05/2026",
-      "closeDate": "12/15/2026",
-      "hash": "a529f182ac993230abd06cbc56dd846c97b94eba5dd725dd63acb3e329c65fff"
     },
     {
       "id": "343725",
@@ -11118,15 +11064,6 @@
       "hash": "3d7a5ac1d0939347a327203ff50bea2caa6b6ab6c14c0cece357bd11b734b122"
     },
     {
-      "id": "364348",
-      "number": "O-OJJDP-2026-172835",
-      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "12/15/2026",
-      "hash": "26d08ada4785ac05d478110dce77c57bf574eeb1bb58197bf0edca8213cba804"
-    },
-    {
       "id": "363812",
       "number": "SM-27-003",
       "title": "Children's Mental Health Initiative",
@@ -12007,6 +11944,51 @@
       "openDate": "07/31/2026",
       "closeDate": "",
       "hash": "397750dc08846f642f8b563f45d94f0dc8671cb7f2160210b86dff9b896eeec5"
+    },
+    {
+      "id": "361526",
+      "number": "DE-FOA-0003612",
+      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
+      "status": "posted",
+      "openDate": "03/17/2026",
+      "closeDate": "09/30/2027",
+      "hash": "047340f1ed94d92417c5ec368de8a9ce4379f1438e248ca3ddbc3b9a67af4a3c"
+    },
+    {
+      "id": "364425",
+      "number": "G27AS00091",
+      "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+      "status": "posted",
+      "openDate": "12/16/2026",
+      "closeDate": "01/18/2027",
+      "hash": "fcdcc963bb2b21c23bd92b7befa5c118b90cce88b773f9cc2bd250e0f4ad6aae"
+    },
+    {
+      "id": "364424",
+      "number": "NOAA-SEC-OED-2027-35058",
+      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+      "status": "posted",
+      "openDate": "12/16/2026",
+      "closeDate": "03/01/2027",
+      "hash": "3c87a5a2f47bbd6d2d8bbdb7784d5277a189ea0a1703ad0d32b4e8e23e58b798"
+    },
+    {
+      "id": "364426",
+      "number": "ED-GRANT-27-014",
+      "title": "Upward Bound Program (UB)",
+      "status": "posted",
+      "openDate": "12/16/2026",
+      "closeDate": "02/01/2027",
+      "hash": "da956f18f9b33df0926ff101a1f803dccf752ecef37653610feb93406964d990"
+    },
+    {
+      "id": "363729",
+      "number": "NOAA-NMFS-SE-2027-33642",
+      "title": "SEFSC Bluefin Tuna Research Program",
+      "status": "posted",
+      "openDate": "08/27/2026",
+      "closeDate": "01/13/2027",
+      "hash": "1cd42129985579748292a22c2d400cbb9dee2220bac5f7fcc3a137f3c1f68807"
     }
   ]
 }
