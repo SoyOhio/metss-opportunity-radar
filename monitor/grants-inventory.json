@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T19:58:55.355Z",
-  "hitCount": 1332,
+  "updatedAt": "2026-12-17T16:43:14.656Z",
+  "hitCount": 1329,
   "records": [
     {
       "id": "355824",
@@ -6006,15 +6006,6 @@
       "hash": "62c7584e3db02ce67a3dc7aa6b2ea7ae5e582f832fc639fa936cb9e5bfbd132c"
     },
     {
-      "id": "363826",
-      "number": "RFA-MD-28-001",
-      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
-      "status": "forecasted",
-      "openDate": "09/08/2026",
-      "closeDate": "",
-      "hash": "b692da28a46a010c8ce82c5c23f22ee48723a0de5d4d40c2e18748a665ae2553"
-    },
-    {
       "id": "363833",
       "number": "RBCS-2026-AIC",
       "title": "Agriculture Innovation Center Grant Program",
@@ -6609,15 +6600,6 @@
       "hash": "4308b57972a5265792a6a10e36e30cec1bc5822833c36e53d6f1eb20c952583d"
     },
     {
-      "id": "362893",
-      "number": "F26AS00104",
-      "title": "F26AS00104 State ANS Management Plan 2026",
-      "status": "posted",
-      "openDate": "06/19/2026",
-      "closeDate": "12/16/2026",
-      "hash": "cb8a6249dc8bbc76937bb7b691b9d1e287d5d7f93624789699d6330e48671acb"
-    },
-    {
       "id": "362948",
       "number": "RFA-AI-28-018",
       "title": "Improved Drug Susceptibility Testing (DST) for Mycobacteria",
@@ -7039,15 +7021,6 @@
       "openDate": "10/20/2026",
       "closeDate": "11/01/2027",
       "hash": "057a52215b358d2ac90d65810cada92ba9dddf1095713c6c617f702108ff3ebc"
-    },
-    {
-      "id": "364098",
-      "number": "20261209-GE-GI-BP-BR-GGX",
-      "title": "Public Humanities Projects",
-      "status": "posted",
-      "openDate": "10/16/2026",
-      "closeDate": "12/16/2026",
-      "hash": "8aea79eaa18cce62d836c0b0070a2bfb3569b7ca3d39d96e4809a1634ba2227d"
     },
     {
       "id": "357543",
@@ -9345,15 +9318,6 @@
       "hash": "5cd43b3b5ac728cc31426e62fed20692b3e871b9708b230ff5fdbbe28c1f1ac2"
     },
     {
-      "id": "363993",
-      "number": "DE-FOA-0003665",
-      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "09/30/2027",
-      "hash": "62844a95d9d6f31cac44388c4696980e5adc87f338de12910b21f7ff3613ab9f"
-    },
-    {
       "id": "364247",
       "number": "NNH26ZTR001N-26NSTGRO-B4",
       "title": "NASA SPACE TECHNOLOGY GRADUATE RESEARCH OPPORTUNITIES &ndash; FALL 2027 (NSTGRO27)",
@@ -10036,15 +10000,6 @@
       "openDate": "09/26/2024",
       "closeDate": "10/31/2027",
       "hash": "384e63553dc5a33ed82511712a0a8735895454a39bd4fa027fdd4d60e84e8c54"
-    },
-    {
-      "id": "364276",
-      "number": "27PR30C1",
-      "title": "Evidence-Informed Practices in the Management of Women&rsquo;s Prisons",
-      "status": "posted",
-      "openDate": "11/17/2026",
-      "closeDate": "12/16/2026",
-      "hash": "72239cd911b7637bcb7e382525cc0cd4e54c17abb0526fdf997da7adfac4c915"
     },
     {
       "id": "364279",
@@ -10767,15 +10722,6 @@
       "hash": "5317e76a19efe518e68edacf34915862f3ada5e8b0627706636437a9af340144"
     },
     {
-      "id": "361994",
-      "number": "PIH-2600-DC-0005",
-      "title": "Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program &ndash; Fiscal Year 2026",
-      "status": "posted",
-      "openDate": "11/05/2026",
-      "closeDate": "01/05/2027",
-      "hash": "c25fb97aa905cb7bbaaf5a7d010d409e5b621607141869cc92834dc7d6ac9905"
-    },
-    {
       "id": "361370",
       "number": "PAR-28-053",
       "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
@@ -11208,15 +11154,6 @@
       "hash": "253461fd48cdbdf24ad4fa326bfc76649b9f670d90ac346ac23e32a415f2aef4"
     },
     {
-      "id": "364352",
-      "number": "O-OJJDP-2026-172836",
-      "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
-      "status": "posted",
-      "openDate": "12/07/2026",
-      "closeDate": "12/16/2026",
-      "hash": "eae0d396309edb4f7e5eacf85cc77845fd26555b2dc81d989647861b0e501b3f"
-    },
-    {
       "id": "364241",
       "number": "AC-12-04-2026",
       "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants",
@@ -11269,15 +11206,6 @@
       "openDate": "12/03/2026",
       "closeDate": "04/22/2027",
       "hash": "f78ce97e0eb3fe6fd21a4471cbfc35da435854d4f5707a632b3053a3ea2252f2"
-    },
-    {
-      "id": "364143",
-      "number": "O-OVC-2026-172807",
-      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
-      "status": "posted",
-      "openDate": "10/22/2026",
-      "closeDate": "01/06/2027",
-      "hash": "f9b4c111a56619fba9b29cd98dd9fc1910d360e2614d091958ce4554c60fd7ba"
     },
     {
       "id": "361522",
@@ -11730,15 +11658,6 @@
       "hash": "b4679e815be6de1a7f101c5d6b573f86c695b58fd5a806e156400c6d05692fe0"
     },
     {
-      "id": "363533",
-      "number": "HRSA-27-033",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-      "status": "forecasted",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "hash": "26ce2bdbbe10483fe5d804c3321ff4ba33487dde54cc958ea2a0d5c65e8bcf43"
-    },
-    {
       "id": "363410",
       "number": "HRSA-27-034",
       "title": "Leadership Education in Adolescent Health (LEAH)",
@@ -11764,15 +11683,6 @@
       "openDate": "12/11/2026",
       "closeDate": "",
       "hash": "a76fb3d99867ab348ed86703b0ed4489cff3f2e87385d3b95c0c9056ebd32fa7"
-    },
-    {
-      "id": "362731",
-      "number": "CDC-RFA-PS-27-0009",
-      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-      "status": "posted",
-      "openDate": "12/11/2026",
-      "closeDate": "02/16/2027",
-      "hash": "1023f9ea658310a29fbf5585bdddfe64f032f014ef4db632939549437dca89f7"
     },
     {
       "id": "364165",
@@ -11892,33 +11802,6 @@
       "hash": "645b0a79cd89918d56e6b4db24e04c5640957536615eb6a5c77bb4f06041b22f"
     },
     {
-      "id": "362722",
-      "number": "PAR-28-096",
-      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-      "status": "posted",
-      "openDate": "12/15/2026",
-      "closeDate": "09/25/2029",
-      "hash": "68db2352cb95fe6f7698dc9b2586796b230e8ca054c89f5a76fec7bc5b3c10d8"
-    },
-    {
-      "id": "363222",
-      "number": "HHS-2027-ACF-ECD-TH-0003",
-      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-      "status": "posted",
-      "openDate": "12/03/2026",
-      "closeDate": "03/05/2027",
-      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
-    },
-    {
-      "id": "364410",
-      "number": "DE-FOA-0003656",
-      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
-      "status": "posted",
-      "openDate": "12/15/2026",
-      "closeDate": "03/31/2027",
-      "hash": "c6a3680ffb38b039adb8dfc94a0fffa4878242c535dd39fb12934796e3823c92"
-    },
-    {
       "id": "360645",
       "number": "RFA-AT-28-001",
       "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
@@ -11926,42 +11809,6 @@
       "openDate": "12/15/2026",
       "closeDate": "06/01/2027",
       "hash": "b92affbcc9d7542d85c054c625c9495abcfa3292e2662392d990bb5055fcc3fb"
-    },
-    {
-      "id": "364411",
-      "number": "FOA-ETA-27-10",
-      "title": "Pay-for-Performance Incentive Payments Program Round 2",
-      "status": "forecasted",
-      "openDate": "12/15/2026",
-      "closeDate": "",
-      "hash": "c4035e5efb765b0476985e6d49165a225c9e8a1931750b7364f9563c929867f0"
-    },
-    {
-      "id": "363417",
-      "number": "RFA-OH-27-054",
-      "title": "9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)",
-      "status": "forecasted",
-      "openDate": "07/31/2026",
-      "closeDate": "",
-      "hash": "397750dc08846f642f8b563f45d94f0dc8671cb7f2160210b86dff9b896eeec5"
-    },
-    {
-      "id": "361526",
-      "number": "DE-FOA-0003612",
-      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
-      "status": "posted",
-      "openDate": "03/17/2026",
-      "closeDate": "09/30/2027",
-      "hash": "047340f1ed94d92417c5ec368de8a9ce4379f1438e248ca3ddbc3b9a67af4a3c"
-    },
-    {
-      "id": "364425",
-      "number": "G27AS00091",
-      "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
-      "status": "posted",
-      "openDate": "12/16/2026",
-      "closeDate": "01/18/2027",
-      "hash": "fcdcc963bb2b21c23bd92b7befa5c118b90cce88b773f9cc2bd250e0f4ad6aae"
     },
     {
       "id": "364424",
@@ -11989,6 +11836,132 @@
       "openDate": "08/27/2026",
       "closeDate": "01/13/2027",
       "hash": "1cd42129985579748292a22c2d400cbb9dee2220bac5f7fcc3a137f3c1f68807"
+    },
+    {
+      "id": "364425",
+      "number": "G27AS00091",
+      "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+      "status": "posted",
+      "openDate": "12/16/2026",
+      "closeDate": "01/18/2027",
+      "hash": "fcdcc963bb2b21c23bd92b7befa5c118b90cce88b773f9cc2bd250e0f4ad6aae"
+    },
+    {
+      "id": "363417",
+      "number": "RFA-OH-27-054",
+      "title": "9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)",
+      "status": "forecasted",
+      "openDate": "07/31/2026",
+      "closeDate": "",
+      "hash": "397750dc08846f642f8b563f45d94f0dc8671cb7f2160210b86dff9b896eeec5"
+    },
+    {
+      "id": "364411",
+      "number": "FOA-ETA-27-10",
+      "title": "Pay-for-Performance Incentive Payments Program Round 2",
+      "status": "forecasted",
+      "openDate": "12/15/2026",
+      "closeDate": "",
+      "hash": "c4035e5efb765b0476985e6d49165a225c9e8a1931750b7364f9563c929867f0"
+    },
+    {
+      "id": "364430",
+      "number": "CDC-RFA-TU-27-0020",
+      "title": "Public Health Crisis Response Cooperative Agreement",
+      "status": "forecasted",
+      "openDate": "12/16/2026",
+      "closeDate": "",
+      "hash": "6dc215821f4235cd7a0440ca1de33b7175a9084b1b0bc4e2a6f7e1c80f97ce24"
+    },
+    {
+      "id": "364143",
+      "number": "O-OVC-2026-172807",
+      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
+      "status": "posted",
+      "openDate": "10/22/2026",
+      "closeDate": "12/17/2026",
+      "hash": "b98217c46487960ea7d41aa7b40d3d217d0713bb60024489f987e4532e2d54a3"
+    },
+    {
+      "id": "362722",
+      "number": "PAR-28-096",
+      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+      "status": "posted",
+      "openDate": "12/15/2026",
+      "closeDate": "09/25/2029",
+      "hash": "68db2352cb95fe6f7698dc9b2586796b230e8ca054c89f5a76fec7bc5b3c10d8"
+    },
+    {
+      "id": "363222",
+      "number": "HHS-2027-ACF-ECD-TH-0003",
+      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "03/05/2027",
+      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
+    },
+    {
+      "id": "364410",
+      "number": "DE-FOA-0003656",
+      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
+      "status": "posted",
+      "openDate": "12/15/2026",
+      "closeDate": "03/31/2027",
+      "hash": "c6a3680ffb38b039adb8dfc94a0fffa4878242c535dd39fb12934796e3823c92"
+    },
+    {
+      "id": "361526",
+      "number": "DE-FOA-0003612",
+      "title": "The Genesis Mission:  Transforming Science and Energy with AI",
+      "status": "posted",
+      "openDate": "03/17/2026",
+      "closeDate": "09/30/2027",
+      "hash": "047340f1ed94d92417c5ec368de8a9ce4379f1438e248ca3ddbc3b9a67af4a3c"
+    },
+    {
+      "id": "362731",
+      "number": "CDC-RFA-PS-27-0009",
+      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+      "status": "posted",
+      "openDate": "12/11/2026",
+      "closeDate": "02/16/2027",
+      "hash": "1023f9ea658310a29fbf5585bdddfe64f032f014ef4db632939549437dca89f7"
+    },
+    {
+      "id": "363993",
+      "number": "DE-FOA-0003665",
+      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+      "status": "posted",
+      "openDate": "09/30/2026",
+      "closeDate": "09/30/2027",
+      "hash": "62844a95d9d6f31cac44388c4696980e5adc87f338de12910b21f7ff3613ab9f"
+    },
+    {
+      "id": "361994",
+      "number": "PIH-2600-DC-0005",
+      "title": "Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program &ndash; Fiscal Year 2026",
+      "status": "posted",
+      "openDate": "11/05/2026",
+      "closeDate": "01/05/2027",
+      "hash": "c25fb97aa905cb7bbaaf5a7d010d409e5b621607141869cc92834dc7d6ac9905"
+    },
+    {
+      "id": "363533",
+      "number": "HRSA-27-033",
+      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "02/15/2027",
+      "hash": "33b7bd8a37d5d486bd608e732e5a4eb6dd971ef336132c272f289807d79902cc"
+    },
+    {
+      "id": "363826",
+      "number": "RFA-MD-28-001",
+      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "05/28/2027",
+      "hash": "bf3bcd550217f3d87431a202563e428d361d9d09d6cb22bfcd5b7ea17d446f6a"
     }
   ]
 }
