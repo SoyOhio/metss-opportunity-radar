@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T16:43:14.656Z",
-  "hitCount": 1329,
+  "updatedAt": "2026-12-18T16:23:08.782Z",
+  "hitCount": 1340,
   "records": [
     {
       "id": "355824",
@@ -5727,15 +5727,6 @@
       "hash": "4b5421c394e2f75393d5a21b2dc059adc4477caaa24323b6c2655573adf8c591"
     },
     {
-      "id": "363532",
-      "number": "HRSA-27-027",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-      "status": "forecasted",
-      "openDate": "08/11/2026",
-      "closeDate": "",
-      "hash": "932f9bfd9db3a1e891c971260d65c3ce63e725db6a2cb2f7969ca575f382827e"
-    },
-    {
       "id": "363512",
       "number": "HRSA-27-021",
       "title": "Infant-Toddler Court Program&ndash;State Awards",
@@ -8643,15 +8634,6 @@
       "hash": "e7bfa1c1ad6a20e88b8665e4dd30598c6f6c9c8720ef78d0b780c08670772f3e"
     },
     {
-      "id": "358036",
-      "number": "25-533",
-      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
-      "status": "posted",
-      "openDate": "01/07/2025",
-      "closeDate": "04/14/2027",
-      "hash": "8c792ab48e1b7e0d1e87142b42b78f60e796076dd0a689c4c70c33187788a006"
-    },
-    {
       "id": "357554",
       "number": "25-515",
       "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
@@ -9795,15 +9777,6 @@
       "hash": "5bc9df4898fbadca9ee9c27cbe7d97abf239cdd4e464e6b6a25fa6e83ae221a4"
     },
     {
-      "id": "363392",
-      "number": "HRSA-27-019",
-      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
-      "status": "forecasted",
-      "openDate": "07/30/2026",
-      "closeDate": "",
-      "hash": "6d604acb6dfbaaa097baa42a3c0f43e9411f53f06211a43301e766ada85a06d0"
-    },
-    {
       "id": "362349",
       "number": "CDC-RFA-PS-27-0008",
       "title": "Controlling and Preventing STIs in US Health Departments (CAP-STIs)",
@@ -10018,15 +9991,6 @@
       "openDate": "09/26/2024",
       "closeDate": "10/31/2027",
       "hash": "95ea6a33c762f7cf65d4ca256fc0a350864f008c7e9a5e9fdd311734f17c60d9"
-    },
-    {
-      "id": "363912",
-      "number": "DFOP0017890",
-      "title": "Advancing Global Health",
-      "status": "posted",
-      "openDate": "09/21/2026",
-      "closeDate": "02/14/2027",
-      "hash": "4cf5a34ba84416c94cabe2b6ab2811a5ad444d90e2c16586777e6a0aa1f98e3a"
     },
     {
       "id": "361815",
@@ -10785,24 +10749,6 @@
       "hash": "780a6ff11fbaae2c837a1026377406aef1d470be66e05732173807f5885ee030"
     },
     {
-      "id": "363808",
-      "number": "TI-27-003",
-      "title": "State Pilot Program for Treatment for Pregnant and Postpartum Women",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "47a52bd7b9e36c1af62529e8f7c31b7ad06a6788672e1d9f7104bdd61a898944"
-    },
-    {
-      "id": "363813",
-      "number": "TI-27-005",
-      "title": "Emergency Department Alternatives to Opioids Program",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "8cdbe5584718af58aa9cd3f3a958b0024458d0c86f6d096875aa8906e4ed9e62"
-    },
-    {
       "id": "360622",
       "number": "RFA-DK-28-215",
       "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
@@ -10846,24 +10792,6 @@
       "openDate": "12/07/2026",
       "closeDate": "",
       "hash": "a21403abe75850a4388c01342a8f23087a31a3405fe4d1086e787fcd1c693119"
-    },
-    {
-      "id": "364173",
-      "number": "TI-27-006",
-      "title": "First Responders-Comprehensive Addiction and Recovery Act",
-      "status": "forecasted",
-      "openDate": "10/30/2026",
-      "closeDate": "",
-      "hash": "2303d730078ca3a2a0df18414c861b5c82e14e2ff95a9b597a46dfd15faeec74"
-    },
-    {
-      "id": "363810",
-      "number": "TI-27-004",
-      "title": "Building Communities of Recovery",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "d613168dfd35abbeba611c280b4a988a9550e6172423ae30f0d519c6c2d3ef24"
     },
     {
       "id": "362395",
@@ -10920,15 +10848,6 @@
       "hash": "1abfef27a5286ec6fbd4eea55ac132571041a9df6ce853c90b38c784ab213f3f"
     },
     {
-      "id": "364008",
-      "number": "W911NF-27-R-A001",
-      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "12/17/2026",
-      "hash": "93a95675be559b2e0489ce3160dc3e18dea6466d473482abcdac443d45d853c8"
-    },
-    {
       "id": "358821",
       "number": "RFA-AA-28-005",
       "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
@@ -10981,51 +10900,6 @@
       "openDate": "06/17/2026",
       "closeDate": "01/05/2027",
       "hash": "8599a854364ebc146b5a4617297f4d9652902f19a0130102779c1e15a06596ba"
-    },
-    {
-      "id": "363806",
-      "number": "TI-27-001",
-      "title": "Providers Clinical Support System &ndash; Universities",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "7eba5b52ea4b1e15a70e6fd4d64e7f3e24e88265dcb44b5625ce697beaba577b"
-    },
-    {
-      "id": "363809",
-      "number": "SM-27-001",
-      "title": "GLS Campus Suicide Prevention",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "5ad133413e96a1e31f2c8f9ad75224b23e1cebe60d5f68c7d1636dccbf4a6501"
-    },
-    {
-      "id": "363807",
-      "number": "TI-27-002",
-      "title": "Residential Treatment for Pregnant and Postpartum Women",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "3d7a5ac1d0939347a327203ff50bea2caa6b6ab6c14c0cece357bd11b734b122"
-    },
-    {
-      "id": "363812",
-      "number": "SM-27-003",
-      "title": "Children's Mental Health Initiative",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "5f893eabdc817050b83ca22bc9e10f5bea4d63582ad8f2043a1520dfc0ee2475"
-    },
-    {
-      "id": "363811",
-      "number": "SM-27-002",
-      "title": "Assisted Outpatient Treatment",
-      "status": "forecasted",
-      "openDate": "09/03/2026",
-      "closeDate": "",
-      "hash": "0b6b2381d19aead858018258519cc83edd8acdc10b7520fa24280e3a0257b30d"
     },
     {
       "id": "361205",
@@ -11332,15 +11206,6 @@
       "openDate": "07/31/2026",
       "closeDate": "",
       "hash": "5314ef9e9a67015fd927e56a389d082af406225b5fa4798ad5783dc495ff7fb2"
-    },
-    {
-      "id": "363523",
-      "number": "HRSA-27-023",
-      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-      "status": "forecasted",
-      "openDate": "08/10/2026",
-      "closeDate": "",
-      "hash": "ebe65dfac1a4d5adb53d367accdfd5b886c6c1d0fa3c00533791cb92f6fab930"
     },
     {
       "id": "363694",
@@ -11793,6 +11658,87 @@
       "hash": "36b9afbbb191e369e1671bced30b252be712e270fcd76171647a41f17cbecbca"
     },
     {
+      "id": "363993",
+      "number": "DE-FOA-0003665",
+      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+      "status": "posted",
+      "openDate": "09/30/2026",
+      "closeDate": "09/30/2027",
+      "hash": "62844a95d9d6f31cac44388c4696980e5adc87f338de12910b21f7ff3613ab9f"
+    },
+    {
+      "id": "361994",
+      "number": "PIH-2600-DC-0005",
+      "title": "Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program &ndash; Fiscal Year 2026",
+      "status": "posted",
+      "openDate": "11/05/2026",
+      "closeDate": "01/05/2027",
+      "hash": "c25fb97aa905cb7bbaaf5a7d010d409e5b621607141869cc92834dc7d6ac9905"
+    },
+    {
+      "id": "363533",
+      "number": "HRSA-27-033",
+      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "02/15/2027",
+      "hash": "33b7bd8a37d5d486bd608e732e5a4eb6dd971ef336132c272f289807d79902cc"
+    },
+    {
+      "id": "363826",
+      "number": "RFA-MD-28-001",
+      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "05/28/2027",
+      "hash": "bf3bcd550217f3d87431a202563e428d361d9d09d6cb22bfcd5b7ea17d446f6a"
+    },
+    {
+      "id": "363222",
+      "number": "HHS-2027-ACF-ECD-TH-0003",
+      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+      "status": "posted",
+      "openDate": "12/03/2026",
+      "closeDate": "03/05/2027",
+      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
+    },
+    {
+      "id": "362722",
+      "number": "PAR-28-096",
+      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+      "status": "posted",
+      "openDate": "12/15/2026",
+      "closeDate": "09/25/2029",
+      "hash": "68db2352cb95fe6f7698dc9b2586796b230e8ca054c89f5a76fec7bc5b3c10d8"
+    },
+    {
+      "id": "364410",
+      "number": "DE-FOA-0003656",
+      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
+      "status": "posted",
+      "openDate": "12/15/2026",
+      "closeDate": "03/31/2027",
+      "hash": "c6a3680ffb38b039adb8dfc94a0fffa4878242c535dd39fb12934796e3823c92"
+    },
+    {
+      "id": "363532",
+      "number": "HRSA-27-027",
+      "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "01/26/2027",
+      "hash": "104e9cabfc6cecc1d73d1df9f88544238f20c453b1e7b78afdb4e29c3956dcee"
+    },
+    {
+      "id": "363523",
+      "number": "HRSA-27-023",
+      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "02/16/2027",
+      "hash": "d6de05350eb72e9b8fc5d113ccec6f2a749727449564f94a29ad3ae13bc6dc07"
+    },
+    {
       "id": "360642",
       "number": "PAR-28-064",
       "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
@@ -11874,42 +11820,6 @@
       "hash": "6dc215821f4235cd7a0440ca1de33b7175a9084b1b0bc4e2a6f7e1c80f97ce24"
     },
     {
-      "id": "364143",
-      "number": "O-OVC-2026-172807",
-      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
-      "status": "posted",
-      "openDate": "10/22/2026",
-      "closeDate": "12/17/2026",
-      "hash": "b98217c46487960ea7d41aa7b40d3d217d0713bb60024489f987e4532e2d54a3"
-    },
-    {
-      "id": "362722",
-      "number": "PAR-28-096",
-      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-      "status": "posted",
-      "openDate": "12/15/2026",
-      "closeDate": "09/25/2029",
-      "hash": "68db2352cb95fe6f7698dc9b2586796b230e8ca054c89f5a76fec7bc5b3c10d8"
-    },
-    {
-      "id": "363222",
-      "number": "HHS-2027-ACF-ECD-TH-0003",
-      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-      "status": "posted",
-      "openDate": "12/03/2026",
-      "closeDate": "03/05/2027",
-      "hash": "6530b25c8801a992480d338869ccc6c2991ef502fe796aca6a340947b5791718"
-    },
-    {
-      "id": "364410",
-      "number": "DE-FOA-0003656",
-      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
-      "status": "posted",
-      "openDate": "12/15/2026",
-      "closeDate": "03/31/2027",
-      "hash": "c6a3680ffb38b039adb8dfc94a0fffa4878242c535dd39fb12934796e3823c92"
-    },
-    {
       "id": "361526",
       "number": "DE-FOA-0003612",
       "title": "The Genesis Mission:  Transforming Science and Energy with AI",
@@ -11928,40 +11838,229 @@
       "hash": "1023f9ea658310a29fbf5585bdddfe64f032f014ef4db632939549437dca89f7"
     },
     {
-      "id": "363993",
-      "number": "DE-FOA-0003665",
-      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
-      "status": "posted",
-      "openDate": "09/30/2026",
-      "closeDate": "09/30/2027",
-      "hash": "62844a95d9d6f31cac44388c4696980e5adc87f338de12910b21f7ff3613ab9f"
-    },
-    {
-      "id": "361994",
-      "number": "PIH-2600-DC-0005",
-      "title": "Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program &ndash; Fiscal Year 2026",
-      "status": "posted",
-      "openDate": "11/05/2026",
-      "closeDate": "01/05/2027",
-      "hash": "c25fb97aa905cb7bbaaf5a7d010d409e5b621607141869cc92834dc7d6ac9905"
-    },
-    {
-      "id": "363533",
-      "number": "HRSA-27-033",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+      "id": "364422",
+      "number": "N00178-27-0001",
+      "title": "NSWCDD NEEC NOFO N00178-27-0001",
       "status": "posted",
       "openDate": "12/17/2026",
-      "closeDate": "02/15/2027",
-      "hash": "33b7bd8a37d5d486bd608e732e5a4eb6dd971ef336132c272f289807d79902cc"
+      "closeDate": "01/30/2027",
+      "hash": "e783b557f7fdb906163405eaae541be33740e24cd1ef67d8f5ccd6b458a0f3b7"
     },
     {
-      "id": "363826",
-      "number": "RFA-MD-28-001",
-      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
+      "id": "364432",
+      "number": "PAS-MOROCCO-FY27-02",
+      "title": "Celebrating 250 years of bilateral U.S. &ndash; Morocco relations",
       "status": "posted",
       "openDate": "12/17/2026",
-      "closeDate": "05/28/2027",
-      "hash": "bf3bcd550217f3d87431a202563e428d361d9d09d6cb22bfcd5b7ea17d446f6a"
+      "closeDate": "02/16/2027",
+      "hash": "0a83b26a48fb0da1a85be036f60a9b7d7f85e25a4f6e7fb7aa7ffd56f023f8c6"
+    },
+    {
+      "id": "364440",
+      "number": "PD-25-345Y",
+      "title": "Fire Science Innovations through Research and Education (FIRE)",
+      "status": "posted",
+      "openDate": "12/17/2026",
+      "closeDate": "",
+      "hash": "a2faa6802ff3407805a4fe59ebae0c06bab969a814a852c3358bc63d3c6fc424"
+    },
+    {
+      "id": "364433",
+      "number": "RFA-FD-27-005",
+      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
+      "status": "forecasted",
+      "openDate": "12/17/2026",
+      "closeDate": "",
+      "hash": "e74f5647214d8fcfa850dd5cb5b07c86b29d48cf01586887924f9ea8896aae99"
+    },
+    {
+      "id": "364449",
+      "number": "TI-27-008",
+      "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "641444fcb7fe63b4d0f6ec9ff4d11fd9031493d14fec30b2a8fbf7fda9db7f80"
+    },
+    {
+      "id": "364435",
+      "number": "ED-GRANTS-121826-002",
+      "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Special Education Evidence Hubs, Assistance Listing Number (ALN) 84.324E",
+      "status": "posted",
+      "openDate": "12/18/2026",
+      "closeDate": "03/04/2027",
+      "hash": "7692af8a32cdd042c66dac97f4dddd33db1904f4462fbb9317f12a50ca5023db"
+    },
+    {
+      "id": "364434",
+      "number": "ED-GRANTS-121826-001",
+      "title": "Institute of Education Sciences (IES): National Center for Education Research (NCER): Education Evidence Hubs, Assistance Listing Number (ALN) 84.305E",
+      "status": "posted",
+      "openDate": "12/18/2026",
+      "closeDate": "03/04/2027",
+      "hash": "e5778310d349563e2f3ef26513d89d301bedc2c12cd265bc32f98469e97dc965"
+    },
+    {
+      "id": "363392",
+      "number": "HRSA-27-019",
+      "title": "Fiscal Year 2027 Regional Nutrition Hubs",
+      "status": "forecasted",
+      "openDate": "07/30/2026",
+      "closeDate": "",
+      "hash": "6d604acb6dfbaaa097baa42a3c0f43e9411f53f06211a43301e766ada85a06d0"
+    },
+    {
+      "id": "363806",
+      "number": "TI-27-001",
+      "title": "Providers Clinical Support System &ndash; Universities",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "7eba5b52ea4b1e15a70e6fd4d64e7f3e24e88265dcb44b5625ce697beaba577b"
+    },
+    {
+      "id": "363810",
+      "number": "TI-27-004",
+      "title": "Building Communities of Recovery",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "d613168dfd35abbeba611c280b4a988a9550e6172423ae30f0d519c6c2d3ef24"
+    },
+    {
+      "id": "363813",
+      "number": "TI-27-005",
+      "title": "Emergency Department Alternatives to Opioids Program",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "8cdbe5584718af58aa9cd3f3a958b0024458d0c86f6d096875aa8906e4ed9e62"
+    },
+    {
+      "id": "363808",
+      "number": "TI-27-003",
+      "title": "State Pilot Program for Treatment for Pregnant and Postpartum Women",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "47a52bd7b9e36c1af62529e8f7c31b7ad06a6788672e1d9f7104bdd61a898944"
+    },
+    {
+      "id": "363811",
+      "number": "SM-27-002",
+      "title": "Assisted Outpatient Treatment",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "0b6b2381d19aead858018258519cc83edd8acdc10b7520fa24280e3a0257b30d"
+    },
+    {
+      "id": "364451",
+      "number": "SP-27-002",
+      "title": "Strategic Prevention Framework - Partnerships for Success for Communities/Tribes",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "a7254e75147b772f0ca92c6ba0c31afe5a23bc8cca0406bf1e467b706905a06e"
+    },
+    {
+      "id": "363807",
+      "number": "TI-27-002",
+      "title": "Residential Treatment for Pregnant and Postpartum Women",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "3d7a5ac1d0939347a327203ff50bea2caa6b6ab6c14c0cece357bd11b734b122"
+    },
+    {
+      "id": "363809",
+      "number": "SM-27-001",
+      "title": "GLS Campus Suicide Prevention",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "5ad133413e96a1e31f2c8f9ad75224b23e1cebe60d5f68c7d1636dccbf4a6501"
+    },
+    {
+      "id": "363812",
+      "number": "SM-27-003",
+      "title": "Children's Mental Health Initiative",
+      "status": "forecasted",
+      "openDate": "09/03/2026",
+      "closeDate": "",
+      "hash": "5f893eabdc817050b83ca22bc9e10f5bea4d63582ad8f2043a1520dfc0ee2475"
+    },
+    {
+      "id": "364173",
+      "number": "TI-27-006",
+      "title": "First Responders-Comprehensive Addiction and Recovery Act",
+      "status": "forecasted",
+      "openDate": "10/30/2026",
+      "closeDate": "",
+      "hash": "2303d730078ca3a2a0df18414c861b5c82e14e2ff95a9b597a46dfd15faeec74"
+    },
+    {
+      "id": "364448",
+      "number": "TI-27-007",
+      "title": "Comprehensive Opioid Recovery Centers",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "060bb539a447c9494652522294069302a648e117d7724f828f900a5cf9d1d3de"
+    },
+    {
+      "id": "363912",
+      "number": "DFOP0017890",
+      "title": "Advancing Global Health",
+      "status": "posted",
+      "openDate": "09/21/2026",
+      "closeDate": "02/14/2027",
+      "hash": "4cf5a34ba84416c94cabe2b6ab2811a5ad444d90e2c16586777e6a0aa1f98e3a"
+    },
+    {
+      "id": "364450",
+      "number": "SP-27-001",
+      "title": "Sober Truth on Preventing Underage Drinking Act Grants",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "472481e2a491abf1691750e70149c1e578f71b09a92db2748e265efd8d509d85"
+    },
+    {
+      "id": "364452",
+      "number": "SP-27-003",
+      "title": "Strategic Prevention Framework - Partnerships for Success for States",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "9a1aabc99d1b13d0e7ed6dab3d846f2230ec1a5478d5183d4a2ecd0fc4ac5fdb"
+    },
+    {
+      "id": "364453",
+      "number": "TI-27-009",
+      "title": "Targeted Capacity Expansion &ndash; Treatment and Recovery",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "a4e3e04594f812746e657157758886fccd80a08f0d058cbc4f2d5ca4c3ba7140"
+    },
+    {
+      "id": "364454",
+      "number": "TI-27-010",
+      "title": "Grants to Expand Substance Use Disorder Treatment Capacity in Adult and Family Treatment Drug Courts",
+      "status": "forecasted",
+      "openDate": "12/18/2026",
+      "closeDate": "",
+      "hash": "b5bef91a175f099a535069ef1e3728b026d71c9fe608259e75ac3fb984eb8e5f"
+    },
+    {
+      "id": "358036",
+      "number": "25-533",
+      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "status": "posted",
+      "openDate": "01/07/2025",
+      "closeDate": "04/14/2027",
+      "hash": "8c792ab48e1b7e0d1e87142b42b78f60e796076dd0a689c4c70c33187788a006"
     }
   ]
 }
