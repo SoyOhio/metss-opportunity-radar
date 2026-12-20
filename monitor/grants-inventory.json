@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:31:28.487Z",
-  "hitCount": 1343,
+  "updatedAt": "2026-12-20T15:44:45.112Z",
+  "hitCount": 1342,
   "records": [
     {
       "id": "355824",
@@ -11980,15 +11980,6 @@
       "openDate": "12/18/2026",
       "closeDate": "02/16/2027",
       "hash": "9ce6d82af55d2eb68b9f94fbaf8705145c5d114ced780e194a0ee6785177204b"
-    },
-    {
-      "id": "358036",
-      "number": "25-533",
-      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
-      "status": "posted",
-      "openDate": "01/07/2025",
-      "closeDate": "",
-      "hash": "690d7ba1a201e0cd023c9920b43a9538fde624abcd45d129d44fe6eb7b130c79"
     },
     {
       "id": "364458",
