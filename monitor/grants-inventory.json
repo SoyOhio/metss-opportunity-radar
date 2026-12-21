@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T15:44:45.112Z",
-  "hitCount": 1342,
+  "updatedAt": "2026-12-21T19:52:54.570Z",
+  "hitCount": 1351,
   "records": [
     {
       "id": "355824",
@@ -8463,15 +8463,6 @@
       "hash": "c5325db9ea00a8a061e7caa3fc089cec0fec70448b63f67c56a9aefd8ce5a908"
     },
     {
-      "id": "352741",
-      "number": "N00173-24-S-BA01",
-      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
-      "status": "posted",
-      "openDate": "03/01/2024",
-      "closeDate": "12/30/2026",
-      "hash": "ab381a03ab76a53b3f97073a6612f421c657904ee2fd7fad3baea65eb9f03f98"
-    },
-    {
       "id": "342475",
       "number": "22-615",
       "title": "NSF Dynamic Language Infrastructure - NEH Documenting Endangered Languages (DLI-DEL)",
@@ -11127,15 +11118,6 @@
       "hash": "fbb1337c392e22db4b7982a6a52cb51a4cf596fae72d69727e0d0b2e48997c4e"
     },
     {
-      "id": "364343",
-      "number": "PDS-TUNIS-FY2027-01",
-      "title": "Annual Program Statement (APS) for Fiscal Year 2027",
-      "status": "posted",
-      "openDate": "12/04/2026",
-      "closeDate": "01/08/2027",
-      "hash": "2748c5f6095ae893550b67d4510c4d71abaefb73061765678e9f2ec82116335e"
-    },
-    {
       "id": "363450",
       "number": "HRSA-27-014",
       "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
@@ -11325,15 +11307,6 @@
       "hash": "98923f1a895870b897029cd77a90fb58131a17bfea1d81694f221a543331a768"
     },
     {
-      "id": "364301",
-      "number": "USDA-FAS-10627-0700-25-26-P",
-      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
-      "status": "posted",
-      "openDate": "11/23/2026",
-      "closeDate": "01/07/2027",
-      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
-    },
-    {
       "id": "364376",
       "number": "FTA-2026-013-TRI-AIM",
       "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
@@ -11476,15 +11449,6 @@
       "openDate": "12/11/2026",
       "closeDate": "",
       "hash": "aa403c71c0417e2689b868bff4ce7bf92a0e1b496faa3187378b31b3fc233663"
-    },
-    {
-      "id": "363777",
-      "number": "HRSA-27-009",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "posted",
-      "openDate": "12/09/2026",
-      "closeDate": "01/08/2027",
-      "hash": "539ff87cc8469f44f35eaa7af054c455518c8440ecfe26123077dddebc451041"
     },
     {
       "id": "364378",
@@ -11973,15 +11937,6 @@
       "hash": "2303d730078ca3a2a0df18414c861b5c82e14e2ff95a9b597a46dfd15faeec74"
     },
     {
-      "id": "364459",
-      "number": "F27AS00034",
-      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
-      "status": "posted",
-      "openDate": "12/18/2026",
-      "closeDate": "02/16/2027",
-      "hash": "9ce6d82af55d2eb68b9f94fbaf8705145c5d114ced780e194a0ee6785177204b"
-    },
-    {
       "id": "364458",
       "number": "O-BJA-2026-172844",
       "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
@@ -12045,13 +12000,13 @@
       "hash": "472481e2a491abf1691750e70149c1e578f71b09a92db2748e265efd8d509d85"
     },
     {
-      "id": "363912",
-      "number": "DFOP0017890",
-      "title": "Advancing Global Health",
+      "id": "363777",
+      "number": "HRSA-27-009",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
       "status": "posted",
-      "openDate": "09/21/2026",
-      "closeDate": "02/14/2027",
-      "hash": "4cf5a34ba84416c94cabe2b6ab2811a5ad444d90e2c16586777e6a0aa1f98e3a"
+      "openDate": "12/09/2026",
+      "closeDate": "01/08/2027",
+      "hash": "539ff87cc8469f44f35eaa7af054c455518c8440ecfe26123077dddebc451041"
     },
     {
       "id": "364455",
@@ -12072,6 +12027,78 @@
       "hash": "dd998192c2fe98a95b66dd4ae2c32a93c4b1cd611f1ae5f0c18b15b7304b41f7"
     },
     {
+      "id": "364343",
+      "number": "PDS-TUNIS-FY2027-01",
+      "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+      "status": "posted",
+      "openDate": "12/04/2026",
+      "closeDate": "01/08/2027",
+      "hash": "2748c5f6095ae893550b67d4510c4d71abaefb73061765678e9f2ec82116335e"
+    },
+    {
+      "id": "364301",
+      "number": "USDA-FAS-10627-0700-25-26-P",
+      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
+      "status": "posted",
+      "openDate": "11/23/2026",
+      "closeDate": "01/07/2027",
+      "hash": "d4c7e15029747cccdcf73874f7a019451553b16cb384a04c4e6cdc84db3a7e4c"
+    },
+    {
+      "id": "364459",
+      "number": "F27AS00034",
+      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
+      "status": "posted",
+      "openDate": "12/18/2026",
+      "closeDate": "03/18/2027",
+      "hash": "fec008b70d44f1cb04c5f41787027a9eaee5a9e9d04f0c9509d45e4664cac162"
+    },
+    {
+      "id": "364463",
+      "number": "O-BJA-2026-172846",
+      "title": "BJA FY 2026 Invited to Apply - Second Chance Act Training and Technical Assistance Program",
+      "status": "posted",
+      "openDate": "12/21/2026",
+      "closeDate": "01/04/2027",
+      "hash": "738d7c2be06495176c0d4b8d15533fca3f0aef7bb0499982a9484a9b260235b3"
+    },
+    {
+      "id": "364464",
+      "number": "O-BJA-2026-172848",
+      "title": "BJA FY 2026 Invited to Apply- Crime Gun Intelligence Center Training and Technical Assistance Initiative",
+      "status": "posted",
+      "openDate": "12/21/2026",
+      "closeDate": "01/13/2027",
+      "hash": "11e82770eb5f7642baa9e3ed98ce17835ecd3bc4394d58caa51fd43f3ba82561"
+    },
+    {
+      "id": "364462",
+      "number": "HHS-2027-ACL-AOA-PPUC-0069",
+      "title": "Information and Planning: Understanding the Capacity of the Aging Network",
+      "status": "forecasted",
+      "openDate": "12/21/2026",
+      "closeDate": "",
+      "hash": "645a9351b8e84f24210979a984679b41558553f26937e1dab99e069de5adf78d"
+    },
+    {
+      "id": "364056",
+      "number": "O-OJJDP-2026-172752",
+      "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
+      "status": "posted",
+      "openDate": "10/09/2026",
+      "closeDate": "12/22/2026",
+      "hash": "bdc08975340a11ef637a2cf24a715fb55139b8fbeb454578705da2b9c2659eb6"
+    },
+    {
+      "id": "363912",
+      "number": "DFOP0017890",
+      "title": "Advancing Global Health",
+      "status": "posted",
+      "openDate": "09/21/2026",
+      "closeDate": "02/14/2027",
+      "hash": "4cf5a34ba84416c94cabe2b6ab2811a5ad444d90e2c16586777e6a0aa1f98e3a"
+    },
+    {
       "id": "364322",
       "number": "DOT-OST-27-A933-001",
       "title": "FY 2027 National Infrastructure Investments",
@@ -12079,6 +12106,60 @@
       "openDate": "11/30/2026",
       "closeDate": "02/28/2027",
       "hash": "0df982461547895d39c22ff2a9ff7e2a8c03f5f4ad03582a0815724432298a79"
+    },
+    {
+      "id": "363961",
+      "number": "O-OJJDP-2026-172751",
+      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
+      "status": "posted",
+      "openDate": "09/25/2026",
+      "closeDate": "12/22/2026",
+      "hash": "37cd09a30a38a8bc4324173a9dea5ee23c1bc24e44871a431f1452d43ae4a060"
+    },
+    {
+      "id": "352741",
+      "number": "N00173-24-S-BA01",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+      "status": "posted",
+      "openDate": "03/01/2024",
+      "closeDate": "09/30/2027",
+      "hash": "94960df1de4d2f540e2c605e9a2d9ef7cff434a6dd1dc45157a1663252296321"
+    },
+    {
+      "id": "364394",
+      "number": "USAFCP2027",
+      "title": "U.S. Ambassadors Fund for Cultural Preservation 2027",
+      "status": "posted",
+      "openDate": "12/21/2026",
+      "closeDate": "06/30/2027",
+      "hash": "d4e13f58354ff011d69988fd4adec43850c984d2e0a8344ec6b0751a94bf7800"
+    },
+    {
+      "id": "364466",
+      "number": "DOT-HASS-FY26-DIIG-01",
+      "title": "FY 2026 U.S. Department of Transportation Drone Infrastructure Inspection Grant (DIIG) Program Notice of Funding Opportunity (NOFO)",
+      "status": "posted",
+      "openDate": "12/21/2026",
+      "closeDate": "02/19/2027",
+      "hash": "2e85fb70161f8a7613b388ff15a1add42da824a2fa0c2174535ba27bdbebba80"
+    },
+    {
+      "id": "364465",
+      "number": "27JD30",
+      "title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision",
+      "status": "posted",
+      "openDate": "12/21/2026",
+      "closeDate": "02/19/2027",
+      "hash": "79cc14c2cf0a93178175ed78d452126f794258d16a746089c1aecb5cea7162ce"
+    },
+    {
+      "id": "364467",
+      "number": "DRAFT-TEST-4CAST",
+      "title": "DRAFT-TEST",
+      "status": "forecasted",
+      "openDate": "12/21/2026",
+      "closeDate": "",
+      "hash": "c273d196bc520f22a648f9d850d8fdd48edc01a96f0d77b66ffef67201b28c64"
     }
   ]
 }
