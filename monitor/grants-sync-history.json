@@ -2,6 +2,42 @@
   "schemaVersion": 1,
   "attempts": [
     {
+      "id": "grants-2026-12-23T17:26:39.999Z-a5984a52",
+      "status": "success",
+      "startedAt": "2026-12-23T17:26:39.999Z",
+      "completedAt": "2026-12-23T17:27:25.924Z",
+      "durationSeconds": 46,
+      "scope": {
+        "statuses": "forecasted|posted",
+        "keyword": null,
+        "maxRecords": null,
+        "pageSize": 100
+      },
+      "counts": {
+        "fetched": 1358,
+        "created": 2,
+        "updated": 15,
+        "unchanged": 1341,
+        "removedFromActive": 4,
+        "archivedOrClosed": 4,
+        "failed": 0
+      },
+      "pagination": {
+        "totalAvailable": 1354,
+        "target": 1354,
+        "uniqueResults": 1354,
+        "pagesRequested": 14,
+        "pagesSucceeded": 14,
+        "pagesFailed": 0
+      },
+      "integrity": {
+        "storedRecords": 2731,
+        "duplicateIds": 0,
+        "duplicateOpportunityNumbers": 23
+      },
+      "errors": []
+    },
+    {
       "id": "grants-2026-12-22T17:36:54.291Z-bbe77c46",
       "status": "success",
       "startedAt": "2026-12-22T17:36:54.291Z",
@@ -1760,42 +1796,6 @@
       },
       "integrity": {
         "storedRecords": 2562,
-        "duplicateIds": 0,
-        "duplicateOpportunityNumbers": 23
-      },
-      "errors": []
-    },
-    {
-      "id": "grants-2026-11-02T20:24:58.503Z-9b3ec45b",
-      "status": "success",
-      "startedAt": "2026-11-02T20:24:58.503Z",
-      "completedAt": "2026-11-02T20:25:42.403Z",
-      "durationSeconds": 44,
-      "scope": {
-        "statuses": "forecasted|posted",
-        "keyword": null,
-        "maxRecords": null,
-        "pageSize": 100
-      },
-      "counts": {
-        "fetched": 1469,
-        "created": 13,
-        "updated": 8,
-        "unchanged": 1448,
-        "removedFromActive": 0,
-        "archivedOrClosed": 0,
-        "failed": 0
-      },
-      "pagination": {
-        "totalAvailable": 1469,
-        "target": 1469,
-        "uniqueResults": 1469,
-        "pagesRequested": 15,
-        "pagesSucceeded": 15,
-        "pagesFailed": 0
-      },
-      "integrity": {
-        "storedRecords": 2561,
         "duplicateIds": 0,
         "duplicateOpportunityNumbers": 23
       },
