@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T17:27:25.924Z",
-  "hitCount": 1354,
+  "updatedAt": "2026-12-24T17:22:17.721Z",
+  "hitCount": 1351,
   "records": [
     {
       "id": "355824",
@@ -9165,15 +9165,6 @@
       "hash": "880fdec9cc236dfd4702b8afc263591d15be97236df04f328e6c117a0cbf725d"
     },
     {
-      "id": "364194",
-      "number": "G27AS00090",
-      "title": "Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "12/23/2026",
-      "hash": "7dfac546f634d441382a7eb0820ac1f61e98f23fb4de6f798d724acf07215c4e"
-    },
-    {
       "id": "363481",
       "number": "26-513",
       "title": "U.S. National Science Foundation State and Regional Artificial Intelligence Infrastructure Hubs:",
@@ -11847,15 +11838,6 @@
       "hash": "79cc14c2cf0a93178175ed78d452126f794258d16a746089c1aecb5cea7162ce"
     },
     {
-      "id": "359868",
-      "number": "TEMP-28924",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)",
-      "status": "forecasted",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "hash": "1af5bf07091d3df51637e42c4ee93b7bb1208925f16d647125f926e8c24dc892"
-    },
-    {
       "id": "364458",
       "number": "O-BJA-2026-172844",
       "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
@@ -12099,15 +12081,6 @@
       "hash": "98c2b19a7ce858bed29e83930d1ab6a0b6cdae9301c17ff57bf3256766ef1bd8"
     },
     {
-      "id": "359867",
-      "number": "TEMP-28923",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
-      "status": "forecasted",
-      "openDate": "06/27/2025",
-      "closeDate": "",
-      "hash": "007130538d6e2df6f80a1abf0d92690b15aacd25c2cef1887c872d892fdb2260"
-    },
-    {
       "id": "364097",
       "number": "O-BJA-2026-172793",
       "title": "OJP FY 2026 Integrity in American Elections Grant Program",
@@ -12133,15 +12106,6 @@
       "openDate": "12/22/2026",
       "closeDate": "02/24/2027",
       "hash": "540559019e597ea6309b7fc2989a8a977768e1a052550082ca3b946ea4137e88"
-    },
-    {
-      "id": "364474",
-      "number": "D-AQD-FA-27-009",
-      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
-      "status": "posted",
-      "openDate": "12/22/2026",
-      "closeDate": "04/15/2027",
-      "hash": "98353e67b5dd8a81e06ff551f3f0092de519435197ac9f358f7879a31e2a9632"
     },
     {
       "id": "364198",
@@ -12187,6 +12151,15 @@
       "openDate": "11/02/2026",
       "closeDate": "01/28/2027",
       "hash": "7ae1ee52fd964dd7a35e806356669af342a3007c98692643f0f3434dc813c3e5"
+    },
+    {
+      "id": "364474",
+      "number": "D-AQD-FA-27-009",
+      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+      "status": "posted",
+      "openDate": "12/22/2026",
+      "closeDate": "04/15/2027",
+      "hash": "98353e67b5dd8a81e06ff551f3f0092de519435197ac9f358f7879a31e2a9632"
     }
   ]
 }

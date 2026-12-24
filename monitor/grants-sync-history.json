@@ -2,6 +2,42 @@
   "schemaVersion": 1,
   "attempts": [
     {
+      "id": "grants-2026-12-24T17:21:28.692Z-2ec55d3a",
+      "status": "success",
+      "startedAt": "2026-12-24T17:21:28.692Z",
+      "completedAt": "2026-12-24T17:22:17.721Z",
+      "durationSeconds": 49,
+      "scope": {
+        "statuses": "forecasted|posted",
+        "keyword": null,
+        "maxRecords": null,
+        "pageSize": 100
+      },
+      "counts": {
+        "fetched": 1354,
+        "created": 0,
+        "updated": 4,
+        "unchanged": 1350,
+        "removedFromActive": 3,
+        "archivedOrClosed": 3,
+        "failed": 0
+      },
+      "pagination": {
+        "totalAvailable": 1351,
+        "target": 1351,
+        "uniqueResults": 1351,
+        "pagesRequested": 14,
+        "pagesSucceeded": 14,
+        "pagesFailed": 0
+      },
+      "integrity": {
+        "storedRecords": 2731,
+        "duplicateIds": 0,
+        "duplicateOpportunityNumbers": 23
+      },
+      "errors": []
+    },
+    {
       "id": "grants-2026-12-23T17:26:39.999Z-a5984a52",
       "status": "success",
       "startedAt": "2026-12-23T17:26:39.999Z",
@@ -1754,42 +1790,6 @@
         "totalAvailable": 1454,
         "target": 1454,
         "uniqueResults": 1454,
-        "pagesRequested": 15,
-        "pagesSucceeded": 15,
-        "pagesFailed": 0
-      },
-      "integrity": {
-        "storedRecords": 2562,
-        "duplicateIds": 0,
-        "duplicateOpportunityNumbers": 23
-      },
-      "errors": []
-    },
-    {
-      "id": "grants-2026-11-03T17:55:18.340Z-722b40e6",
-      "status": "success",
-      "startedAt": "2026-11-03T17:55:18.340Z",
-      "completedAt": "2026-11-03T17:56:08.578Z",
-      "durationSeconds": 50,
-      "scope": {
-        "statuses": "forecasted|posted",
-        "keyword": null,
-        "maxRecords": null,
-        "pageSize": 100
-      },
-      "counts": {
-        "fetched": 1470,
-        "created": 1,
-        "updated": 22,
-        "unchanged": 1447,
-        "removedFromActive": 9,
-        "archivedOrClosed": 9,
-        "failed": 0
-      },
-      "pagination": {
-        "totalAvailable": 1461,
-        "target": 1461,
-        "uniqueResults": 1461,
         "pagesRequested": 15,
         "pagesSucceeded": 15,
         "pagesFailed": 0
