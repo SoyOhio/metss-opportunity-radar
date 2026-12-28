@@ -2,6 +2,42 @@
   "schemaVersion": 1,
   "attempts": [
     {
+      "id": "grants-2026-12-28T20:55:27.181Z-6866bfb0",
+      "status": "success",
+      "startedAt": "2026-12-28T20:55:27.181Z",
+      "completedAt": "2026-12-28T20:56:25.199Z",
+      "durationSeconds": 58,
+      "scope": {
+        "statuses": "forecasted|posted",
+        "keyword": null,
+        "maxRecords": null,
+        "pageSize": 100
+      },
+      "counts": {
+        "fetched": 1355,
+        "created": 4,
+        "updated": 7,
+        "unchanged": 1344,
+        "removedFromActive": 0,
+        "archivedOrClosed": 0,
+        "failed": 0
+      },
+      "pagination": {
+        "totalAvailable": 1355,
+        "target": 1355,
+        "uniqueResults": 1355,
+        "pagesRequested": 14,
+        "pagesSucceeded": 14,
+        "pagesFailed": 0
+      },
+      "integrity": {
+        "storedRecords": 2735,
+        "duplicateIds": 0,
+        "duplicateOpportunityNumbers": 23
+      },
+      "errors": []
+    },
+    {
       "id": "grants-2026-12-27T17:00:41.482Z-beb6687e",
       "status": "success",
       "startedAt": "2026-12-27T17:00:41.482Z",
@@ -1748,42 +1784,6 @@
         "unchanged": 1460,
         "removedFromActive": 0,
         "archivedOrClosed": 0,
-        "failed": 0
-      },
-      "pagination": {
-        "totalAvailable": 1460,
-        "target": 1460,
-        "uniqueResults": 1460,
-        "pagesRequested": 15,
-        "pagesSucceeded": 15,
-        "pagesFailed": 0
-      },
-      "integrity": {
-        "storedRecords": 2590,
-        "duplicateIds": 0,
-        "duplicateOpportunityNumbers": 23
-      },
-      "errors": []
-    },
-    {
-      "id": "grants-2026-11-07T16:31:35.420Z-b2992108",
-      "status": "success",
-      "startedAt": "2026-11-07T16:31:35.420Z",
-      "completedAt": "2026-11-07T16:32:18.599Z",
-      "durationSeconds": 43,
-      "scope": {
-        "statuses": "forecasted|posted",
-        "keyword": null,
-        "maxRecords": null,
-        "pageSize": 100
-      },
-      "counts": {
-        "fetched": 1472,
-        "created": 1,
-        "updated": 17,
-        "unchanged": 1454,
-        "removedFromActive": 12,
-        "archivedOrClosed": 12,
         "failed": 0
       },
       "pagination": {

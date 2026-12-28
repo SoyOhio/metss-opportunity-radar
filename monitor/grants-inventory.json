@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T17:01:26.540Z",
-  "hitCount": 1351,
+  "updatedAt": "2026-12-28T20:56:25.199Z",
+  "hitCount": 1355,
   "records": [
     {
       "id": "355824",
@@ -696,15 +696,6 @@
       "hash": "3cd3d5d468d4b386db97104a7e1ffb975d7b41656c001e317906bdfe0d2290c3"
     },
     {
-      "id": "359816",
-      "number": "PAR-25-003",
-      "title": "Animal Food Regulatory Program Standards Implementation Development and Maintenance, with Mutual Reliance Initiatives Clinical Trials Not Allowed",
-      "status": "posted",
-      "openDate": "06/25/2025",
-      "closeDate": "04/01/2027",
-      "hash": "bd12c8cbc24ea127f1f643ae0052522a12be22b02a4c9a2a7474df3c9107b331"
-    },
-    {
       "id": "359852",
       "number": "FOR-TR-27-003",
       "title": "Selective Precision Targeting (SPoT)",
@@ -1207,15 +1198,6 @@
       "openDate": "10/28/2024",
       "closeDate": "11/16/2027",
       "hash": "12df0c6ca86b69411e55f1a3d5f17e9129dabb0c5c79cb642b716846f2fa75d9"
-    },
-    {
-      "id": "358411",
-      "number": "RFA-FD-25-007",
-      "title": "Laboratory Flexible Funding Model (LFFM)",
-      "status": "posted",
-      "openDate": "02/06/2025",
-      "closeDate": "01/11/2028",
-      "hash": "810a830525b78aaab75138bef7454858f65ccd18d76351a85fab97a201e85361"
     },
     {
       "id": "345083",
@@ -5547,15 +5529,6 @@
       "hash": "cfe4d7c4cb4af682170e35efcd88ed44ec5fd0c20fdfbc23d7e6e0f4c3bb6623"
     },
     {
-      "id": "363508",
-      "number": "HRSA-27-046",
-      "title": "Rural Residency Planning and Development Program",
-      "status": "forecasted",
-      "openDate": "08/07/2026",
-      "closeDate": "",
-      "hash": "fdeaf40378cf29f5e5467f2613e6a360193234508bdcf99c80dc181cad961a8a"
-    },
-    {
       "id": "363509",
       "number": "HRSA-27-045",
       "title": "Rural Health Value Program",
@@ -9354,15 +9327,6 @@
       "hash": "77eae3c6c9448427f6ef573e3e257ec6adbca7cfbf82cbd529af4f06fdbbf79f"
     },
     {
-      "id": "364223",
-      "number": "PAR-27-017",
-      "title": "Flexible Funding Model - Advancing Domestic Mutual Reliance Through Strengthened Infrastructure Development and Maintenance for Manufactured Food Regulatory Programs",
-      "status": "posted",
-      "openDate": "11/05/2026",
-      "closeDate": "",
-      "hash": "771c140717b422fd2def3b5994456c9a1819cc25de1ff434a2788afdbee37a14"
-    },
-    {
       "id": "364265",
       "number": "G27AS00148",
       "title": "The State Component of the National Cooperative Geologic Mapping Program",
@@ -10045,15 +10009,6 @@
       "openDate": "04/25/2024",
       "closeDate": "11/13/2027",
       "hash": "77cb2f47ca04193404985b09760cf94a227e6074ff3f3593c8f33d11bab51653"
-    },
-    {
-      "id": "364218",
-      "number": "PAR-27-010",
-      "title": "National Produce Safety Partnership Program",
-      "status": "posted",
-      "openDate": "11/04/2026",
-      "closeDate": "",
-      "hash": "430cf939e34e0a9b311e38efd461f6a0ee9eb974fb7550aac7174053469ae73b"
     },
     {
       "id": "364271",
@@ -11055,15 +11010,6 @@
       "hash": "c3236ebb27f7375013382a850b309f2fa6565b780f550a33318a1e259885a0c9"
     },
     {
-      "id": "363160",
-      "number": "HRSA-27-063",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-      "status": "posted",
-      "openDate": "12/10/2026",
-      "closeDate": "02/08/2027",
-      "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
-    },
-    {
       "id": "358940",
       "number": "RFA-AA-28-008",
       "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional)",
@@ -11539,15 +11485,6 @@
       "openDate": "12/15/2026",
       "closeDate": "06/01/2027",
       "hash": "b92affbcc9d7542d85c054c625c9495abcfa3292e2662392d990bb5055fcc3fb"
-    },
-    {
-      "id": "364424",
-      "number": "NOAA-SEC-OED-2027-35058",
-      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
-      "status": "posted",
-      "openDate": "12/16/2026",
-      "closeDate": "03/01/2027",
-      "hash": "3c87a5a2f47bbd6d2d8bbdb7784d5277a189ea0a1703ad0d32b4e8e23e58b798"
     },
     {
       "id": "364426",
@@ -12099,13 +12036,13 @@
       "hash": "d7853bb8e7c8119906e5336fa03c82d55fe8ff288749370744e9e1535aa8393a"
     },
     {
-      "id": "364473",
-      "number": "27CS32",
-      "title": "Community Supervision of Violent and Extremist Groups",
+      "id": "364200",
+      "number": "EPA-OLEM-OBLR-26-04",
+      "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
       "status": "posted",
-      "openDate": "12/22/2026",
-      "closeDate": "02/24/2027",
-      "hash": "540559019e597ea6309b7fc2989a8a977768e1a052550082ca3b946ea4137e88"
+      "openDate": "11/02/2026",
+      "closeDate": "01/28/2027",
+      "hash": "093d1d5ce27dd825ee891401417315bcf40ef2968120b3ce9864516efacb27b1"
     },
     {
       "id": "364198",
@@ -12117,6 +12054,87 @@
       "hash": "dcd8e76893f084b2ce6f19dcd48d0156eeed00a2c0cfc7b9cbf0847762a6ab17"
     },
     {
+      "id": "364474",
+      "number": "D-AQD-FA-27-009",
+      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+      "status": "posted",
+      "openDate": "12/22/2026",
+      "closeDate": "04/15/2027",
+      "hash": "98353e67b5dd8a81e06ff551f3f0092de519435197ac9f358f7879a31e2a9632"
+    },
+    {
+      "id": "364424",
+      "number": "NOAA-SEC-OED-2027-35058",
+      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+      "status": "posted",
+      "openDate": "12/16/2026",
+      "closeDate": "03/01/2027",
+      "hash": "3c87a5a2f47bbd6d2d8bbdb7784d5277a189ea0a1703ad0d32b4e8e23e58b798"
+    },
+    {
+      "id": "364473",
+      "number": "27CS32",
+      "title": "Community Supervision of Violent and Extremist Groups",
+      "status": "posted",
+      "openDate": "12/22/2026",
+      "closeDate": "02/24/2027",
+      "hash": "540559019e597ea6309b7fc2989a8a977768e1a052550082ca3b946ea4137e88"
+    },
+    {
+      "id": "364218",
+      "number": "PAR-27-010",
+      "title": "National Produce Safety Partnership Program",
+      "status": "posted",
+      "openDate": "11/04/2026",
+      "closeDate": "",
+      "hash": "430cf939e34e0a9b311e38efd461f6a0ee9eb974fb7550aac7174053469ae73b"
+    },
+    {
+      "id": "364223",
+      "number": "PAR-27-017",
+      "title": "Flexible Funding Model - Advancing Domestic Mutual Reliance Through Strengthened Infrastructure Development and Maintenance for Manufactured Food Regulatory Programs",
+      "status": "posted",
+      "openDate": "11/05/2026",
+      "closeDate": "",
+      "hash": "771c140717b422fd2def3b5994456c9a1819cc25de1ff434a2788afdbee37a14"
+    },
+    {
+      "id": "364480",
+      "number": "OFOP0004052",
+      "title": "Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028",
+      "status": "posted",
+      "openDate": "12/28/2026",
+      "closeDate": "02/01/2027",
+      "hash": "5e1129a3a947ed0a776ae14b231c02a2aaccc064cc7d3c76607e199d12cd517c"
+    },
+    {
+      "id": "359816",
+      "number": "PAR-25-003",
+      "title": "Animal Food Regulatory Program Standards Implementation Development and Maintenance, with Mutual Reliance Initiatives Clinical Trials Not Allowed",
+      "status": "posted",
+      "openDate": "06/25/2025",
+      "closeDate": "04/01/2027",
+      "hash": "bd12c8cbc24ea127f1f643ae0052522a12be22b02a4c9a2a7474df3c9107b331"
+    },
+    {
+      "id": "358411",
+      "number": "RFA-FD-25-007",
+      "title": "Laboratory Flexible Funding Model (LFFM)",
+      "status": "posted",
+      "openDate": "02/06/2025",
+      "closeDate": "01/11/2028",
+      "hash": "810a830525b78aaab75138bef7454858f65ccd18d76351a85fab97a201e85361"
+    },
+    {
+      "id": "364481",
+      "number": "HRSA-27-106",
+      "title": "Preventive Medicine Residency (PMR)",
+      "status": "forecasted",
+      "openDate": "12/28/2026",
+      "closeDate": "",
+      "hash": "24c855a4e25cc18486f5dd46efd2ae03302c20a7eea893bf7b1a0cc8de83bde7"
+    },
+    {
       "id": "364199",
       "number": "EPA-OLEM-OBLR-26-03",
       "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)",
@@ -12124,15 +12142,6 @@
       "openDate": "11/02/2026",
       "closeDate": "01/28/2027",
       "hash": "851dde57ff47c8216a32f99555de34a122ec99171e2735664ccc967db234d9ea"
-    },
-    {
-      "id": "364200",
-      "number": "EPA-OLEM-OBLR-26-04",
-      "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
-      "status": "posted",
-      "openDate": "11/02/2026",
-      "closeDate": "01/28/2027",
-      "hash": "093d1d5ce27dd825ee891401417315bcf40ef2968120b3ce9864516efacb27b1"
     },
     {
       "id": "364201",
@@ -12153,13 +12162,40 @@
       "hash": "7ae1ee52fd964dd7a35e806356669af342a3007c98692643f0f3434dc813c3e5"
     },
     {
-      "id": "364474",
-      "number": "D-AQD-FA-27-009",
-      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+      "id": "363160",
+      "number": "HRSA-27-063",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
       "status": "posted",
-      "openDate": "12/22/2026",
-      "closeDate": "04/15/2027",
-      "hash": "98353e67b5dd8a81e06ff551f3f0092de519435197ac9f358f7879a31e2a9632"
+      "openDate": "12/10/2026",
+      "closeDate": "02/08/2027",
+      "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
+    },
+    {
+      "id": "355742",
+      "number": "HHS-2025-ACF-ACYF-CS-0067",
+      "title": "Standing Announcement for Tribal Title IV-E Plan Development Grants",
+      "status": "forecasted",
+      "openDate": "07/30/2024",
+      "closeDate": "",
+      "hash": "f5fcab2685ad272a55679b316fda1c9a435bafea32a698bfe1eefdbbede5bd69"
+    },
+    {
+      "id": "364482",
+      "number": "W9126G272SOI9598",
+      "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida",
+      "status": "posted",
+      "openDate": "12/28/2026",
+      "closeDate": "01/28/2027",
+      "hash": "de41242bbc5546c6b31d20c378be9d0ec1ee3e270e5d4c92e62ac2fee0816872"
+    },
+    {
+      "id": "363508",
+      "number": "HRSA-27-046",
+      "title": "Rural Residency Planning and Development Program",
+      "status": "forecasted",
+      "openDate": "08/07/2026",
+      "closeDate": "",
+      "hash": "fdeaf40378cf29f5e5467f2613e6a360193234508bdcf99c80dc181cad961a8a"
     }
   ]
 }
