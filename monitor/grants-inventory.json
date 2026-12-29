@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T20:56:25.199Z",
-  "hitCount": 1355,
+  "updatedAt": "2026-12-29T18:10:09.418Z",
+  "hitCount": 1356,
   "records": [
     {
       "id": "355824",
@@ -10038,15 +10038,6 @@
       "hash": "31b06aaf06de9418b2d1b11c0e8f413afc96f8feaa020b5d7620e29bf2f33854"
     },
     {
-      "id": "364171",
-      "number": "FM-CCFP-27-001",
-      "title": "FY 2027 Crash Causal Factors Program",
-      "status": "posted",
-      "openDate": "10/29/2026",
-      "closeDate": "12/28/2026",
-      "hash": "8985b736b55425460abef4af8cd1281d50d6348bf43546b690525021f5575815"
-    },
-    {
       "id": "364280",
       "number": "NNH25ZDA001N-USCAPS",
       "title": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
@@ -12196,6 +12187,24 @@
       "openDate": "08/07/2026",
       "closeDate": "",
       "hash": "fdeaf40378cf29f5e5467f2613e6a360193234508bdcf99c80dc181cad961a8a"
+    },
+    {
+      "id": "364483",
+      "number": "LHC-2700-DC-0013",
+      "title": "Lead Hazard Reduction Grant Program",
+      "status": "forecasted",
+      "openDate": "12/29/2026",
+      "closeDate": "",
+      "hash": "ecdaa146b26125f14a0ce33ca9651aa34296f3057546996ef4ba81ac3e60a1d9"
+    },
+    {
+      "id": "364484",
+      "number": "LHC-2700-DC-0044",
+      "title": "Healthy Homes Production Grant Program",
+      "status": "forecasted",
+      "openDate": "12/29/2026",
+      "closeDate": "",
+      "hash": "68cb3afedccf478302e4610a9c927b9933da99b46b48f0e524b8db5917e8bb1b"
     }
   ]
 }
