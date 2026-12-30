@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:10:09.418Z",
-  "hitCount": 1356,
+  "updatedAt": "2026-12-30T21:26:41.248Z",
+  "hitCount": 1357,
   "records": [
     {
       "id": "355824",
@@ -6825,15 +6825,6 @@
       "hash": "7516a00a3f3b1386b47f48d6cb3508153f5a6046de2ed85ea013dc96ed7fc5ff"
     },
     {
-      "id": "364112",
-      "number": "HHS-2027-ACL-AOA-ABRC-0012",
-      "title": "National Center on Elder Abuse Resource Center",
-      "status": "forecasted",
-      "openDate": "10/19/2026",
-      "closeDate": "",
-      "hash": "b6f1206604862ddf2fe54be2cfe0f9c58a03e67c3081844096d6b0db5845d367"
-    },
-    {
       "id": "364113",
       "number": "HHS-2027-ACL-AOA-ADPI-0008",
       "title": "Alzheimer's Disease Programs Initiative (ADPI) - States and Community Grants",
@@ -9615,15 +9606,6 @@
       "hash": "5bc9df4898fbadca9ee9c27cbe7d97abf239cdd4e464e6b6a25fa6e83ae221a4"
     },
     {
-      "id": "362349",
-      "number": "CDC-RFA-PS-27-0008",
-      "title": "Controlling and Preventing STIs in US Health Departments (CAP-STIs)",
-      "status": "forecasted",
-      "openDate": "05/11/2026",
-      "closeDate": "",
-      "hash": "62d2bb6535050fb39043aca4a2321e9689daf11f09270c867a648eadf458eda8"
-    },
-    {
       "id": "364359",
       "number": "PDR-2700-DC-029S",
       "title": "Advancing Gold Standard Science Notice of Funding Opportunity",
@@ -11073,15 +11055,6 @@
       "hash": "5098fe920505e8a710dbce14b79abe757e876744db8d9f3f446b33af8dfaa365"
     },
     {
-      "id": "364277",
-      "number": "FHWA-CRPP-27-001",
-      "title": "Fiscal Years 2025 and 2026 Congestion Relief Program",
-      "status": "posted",
-      "openDate": "11/17/2026",
-      "closeDate": "01/19/2027",
-      "hash": "7774766510be0958a0bacd46fedf2abbe2476d436dc91109fc4073ce0a9388a7"
-    },
-    {
       "id": "364383",
       "number": "NOAA-NOS-OCM-2027-35150",
       "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
@@ -12135,6 +12108,78 @@
       "hash": "851dde57ff47c8216a32f99555de34a122ec99171e2735664ccc967db234d9ea"
     },
     {
+      "id": "364486",
+      "number": "DFOP0020103",
+      "title": "Enhancing Budget Management and Transparency in Iraq",
+      "status": "posted",
+      "openDate": "12/29/2026",
+      "closeDate": "02/19/2027",
+      "hash": "bddceff9b13b02c0e129ba277bedf6f734d3e2fc66bbd2437ad22e2f79d7a9bd"
+    },
+    {
+      "id": "355742",
+      "number": "HHS-2025-ACF-ACYF-CS-0067",
+      "title": "Standing Announcement for Tribal Title IV-E Plan Development Grants",
+      "status": "forecasted",
+      "openDate": "07/30/2024",
+      "closeDate": "",
+      "hash": "f5fcab2685ad272a55679b316fda1c9a435bafea32a698bfe1eefdbbede5bd69"
+    },
+    {
+      "id": "364277",
+      "number": "FHWA-CRPP-27-001",
+      "title": "Fiscal Years 2025 and 2026 Congestion Relief Program",
+      "status": "posted",
+      "openDate": "11/17/2026",
+      "closeDate": "01/19/2027",
+      "hash": "7774766510be0958a0bacd46fedf2abbe2476d436dc91109fc4073ce0a9388a7"
+    },
+    {
+      "id": "364482",
+      "number": "W9126G272SOI9598",
+      "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida",
+      "status": "posted",
+      "openDate": "12/28/2026",
+      "closeDate": "01/28/2027",
+      "hash": "de41242bbc5546c6b31d20c378be9d0ec1ee3e270e5d4c92e62ac2fee0816872"
+    },
+    {
+      "id": "364484",
+      "number": "LHC-2700-DC-0044",
+      "title": "Healthy Homes Production Grant Program",
+      "status": "forecasted",
+      "openDate": "12/29/2026",
+      "closeDate": "",
+      "hash": "68cb3afedccf478302e4610a9c927b9933da99b46b48f0e524b8db5917e8bb1b"
+    },
+    {
+      "id": "363508",
+      "number": "HRSA-27-046",
+      "title": "Rural Residency Planning and Development Program",
+      "status": "forecasted",
+      "openDate": "08/07/2026",
+      "closeDate": "",
+      "hash": "fdeaf40378cf29f5e5467f2613e6a360193234508bdcf99c80dc181cad961a8a"
+    },
+    {
+      "id": "364112",
+      "number": "HHS-2027-ACL-AOA-ABRC-0012",
+      "title": "National Center on Elder Abuse Resource Center",
+      "status": "forecasted",
+      "openDate": "10/19/2026",
+      "closeDate": "",
+      "hash": "b6f1206604862ddf2fe54be2cfe0f9c58a03e67c3081844096d6b0db5845d367"
+    },
+    {
+      "id": "364483",
+      "number": "LHC-2700-DC-0013",
+      "title": "Lead Hazard Reduction Grant Program",
+      "status": "forecasted",
+      "openDate": "12/29/2026",
+      "closeDate": "",
+      "hash": "ecdaa146b26125f14a0ce33ca9651aa34296f3057546996ef4ba81ac3e60a1d9"
+    },
+    {
       "id": "364201",
       "number": "EPA-OLEM-OBLR-26-05",
       "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants",
@@ -12162,49 +12207,13 @@
       "hash": "5661bbf4d15d6a62e3cba4361153ea1bf036c13c23f587d078c6a00efcc05a26"
     },
     {
-      "id": "355742",
-      "number": "HHS-2025-ACF-ACYF-CS-0067",
-      "title": "Standing Announcement for Tribal Title IV-E Plan Development Grants",
+      "id": "362349",
+      "number": "CDC-RFA-PS-27-0008",
+      "title": "Controlling and Preventing STIs in US Health Departments (CAP-STIs)",
       "status": "forecasted",
-      "openDate": "07/30/2024",
+      "openDate": "05/11/2026",
       "closeDate": "",
-      "hash": "f5fcab2685ad272a55679b316fda1c9a435bafea32a698bfe1eefdbbede5bd69"
-    },
-    {
-      "id": "364482",
-      "number": "W9126G272SOI9598",
-      "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida",
-      "status": "posted",
-      "openDate": "12/28/2026",
-      "closeDate": "01/28/2027",
-      "hash": "de41242bbc5546c6b31d20c378be9d0ec1ee3e270e5d4c92e62ac2fee0816872"
-    },
-    {
-      "id": "363508",
-      "number": "HRSA-27-046",
-      "title": "Rural Residency Planning and Development Program",
-      "status": "forecasted",
-      "openDate": "08/07/2026",
-      "closeDate": "",
-      "hash": "fdeaf40378cf29f5e5467f2613e6a360193234508bdcf99c80dc181cad961a8a"
-    },
-    {
-      "id": "364483",
-      "number": "LHC-2700-DC-0013",
-      "title": "Lead Hazard Reduction Grant Program",
-      "status": "forecasted",
-      "openDate": "12/29/2026",
-      "closeDate": "",
-      "hash": "ecdaa146b26125f14a0ce33ca9651aa34296f3057546996ef4ba81ac3e60a1d9"
-    },
-    {
-      "id": "364484",
-      "number": "LHC-2700-DC-0044",
-      "title": "Healthy Homes Production Grant Program",
-      "status": "forecasted",
-      "openDate": "12/29/2026",
-      "closeDate": "",
-      "hash": "68cb3afedccf478302e4610a9c927b9933da99b46b48f0e524b8db5917e8bb1b"
+      "hash": "62d2bb6535050fb39043aca4a2321e9689daf11f09270c867a648eadf458eda8"
     }
   ]
 }
