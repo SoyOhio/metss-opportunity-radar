@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T21:26:41.248Z",
-  "hitCount": 1357,
+  "updatedAt": "2026-12-31T17:59:26.144Z",
+  "hitCount": 1352,
   "records": [
     {
       "id": "355824",
@@ -5043,15 +5043,6 @@
       "hash": "ac9847f51b210f1bb4dbbb3c0481f6686e897e4a9556630c95a1e52c3cedecd8"
     },
     {
-      "id": "354620",
-      "number": "DHS-24-MT-144-000-99",
-      "title": "Fiscal Year 2024 Flood Mitigation Assistance Swift Current",
-      "status": "posted",
-      "openDate": "05/30/2024",
-      "closeDate": "12/30/2026",
-      "hash": "3722648224dfb6d0c20500feb8c4ff063aa513f0c7e35469327f8b1a77cbfa66"
-    },
-    {
       "id": "361769",
       "number": "PA-28-011",
       "title": "NIH Specialized Center Grant (Parent P50)",
@@ -7210,15 +7201,6 @@
       "openDate": "10/01/2022",
       "closeDate": "10/07/2076",
       "hash": "c534a7b70b48e09fd0fde79af5e58b44b65a7cd0560f59496ccd146a310c963f"
-    },
-    {
-      "id": "361754",
-      "number": "PA-FPH-27-001",
-      "title": "Title X Family Planning Services Grants",
-      "status": "posted",
-      "openDate": "04/03/2026",
-      "closeDate": "01/11/2027",
-      "hash": "777804f5ce851369c5d180e486ab4a932ab691e4cfa5f9c48a57b424c0deff83"
     },
     {
       "id": "359152",
@@ -9615,15 +9597,6 @@
       "hash": "de55b8e137eeec12b9c7eed278c6dd1ca8d2ece22fca2603f91c7ab51fb91b5d"
     },
     {
-      "id": "364298",
-      "number": "27CS30",
-      "title": "Facilitating Behavior Change Training for Trainers",
-      "status": "posted",
-      "openDate": "11/20/2026",
-      "closeDate": "01/19/2027",
-      "hash": "f986759a4d10e21083f9dfcc784025ada420709fadfdabef26a268b7b2f99497"
-    },
-    {
       "id": "358100",
       "number": "DE-FOA-0003339",
       "title": "Advanced Nuclear Energy Licensing Cost-Share Grant Program",
@@ -9766,15 +9739,6 @@
       "openDate": "11/19/2026",
       "closeDate": "11/19/2027",
       "hash": "ee7844ecd9bff547649480f0d5d7a551ec5740d35b5b1d2eabfdadf8ec75a971"
-    },
-    {
-      "id": "364278",
-      "number": "G27AS00170",
-      "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
-      "status": "posted",
-      "openDate": "11/17/2026",
-      "closeDate": "12/30/2026",
-      "hash": "34a5eb723f8d373ab048b29eff4406bbc30c9ca5eb0dd4d9e23972c38abde5db"
     },
     {
       "id": "356561",
@@ -10252,15 +10216,6 @@
       "openDate": "11/24/2026",
       "closeDate": "01/08/2027",
       "hash": "fd9094b5ce85ffa07c00a0c9677934c09489907bcf84ed67f4b4862778ea0d5d"
-    },
-    {
-      "id": "363419",
-      "number": "HRSA-27-006",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "posted",
-      "openDate": "11/30/2026",
-      "closeDate": "12/30/2026",
-      "hash": "15569d365e3ab8722b76553bad13da41068ec53d75b10f8b7444021b022c5ad1"
     },
     {
       "id": "361187",
@@ -10873,24 +10828,6 @@
       "openDate": "11/15/2024",
       "closeDate": "05/04/2028",
       "hash": "850bd5131f3d9c641f9bb085e37ed6a7ef46b1ee0949cee5b60d459157e362c7"
-    },
-    {
-      "id": "363420",
-      "number": "HRSA-27-007",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "posted",
-      "openDate": "11/30/2026",
-      "closeDate": "12/30/2026",
-      "hash": "8152deb0408a24c2f92bc8294884f236d3c2e60f60f0ef6550b3193f1c76992e"
-    },
-    {
-      "id": "364299",
-      "number": "HRSA-27-113",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "status": "posted",
-      "openDate": "11/30/2026",
-      "closeDate": "12/30/2026",
-      "hash": "fbb1337c392e22db4b7982a6a52cb51a4cf596fae72d69727e0d0b2e48997c4e"
     },
     {
       "id": "363450",
@@ -12214,6 +12151,24 @@
       "openDate": "05/11/2026",
       "closeDate": "",
       "hash": "62d2bb6535050fb39043aca4a2321e9689daf11f09270c867a648eadf458eda8"
+    },
+    {
+      "id": "361754",
+      "number": "PA-FPH-27-001",
+      "title": "Title X Family Planning Services Grants",
+      "status": "posted",
+      "openDate": "04/03/2026",
+      "closeDate": "01/11/2027",
+      "hash": "777804f5ce851369c5d180e486ab4a932ab691e4cfa5f9c48a57b424c0deff83"
+    },
+    {
+      "id": "364298",
+      "number": "27CS30",
+      "title": "Facilitating Behavior Change Training for Trainers",
+      "status": "posted",
+      "openDate": "11/20/2026",
+      "closeDate": "01/19/2027",
+      "hash": "f986759a4d10e21083f9dfcc784025ada420709fadfdabef26a268b7b2f99497"
     }
   ]
 }
