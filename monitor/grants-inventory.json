@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:59:26.144Z",
-  "hitCount": 1352,
+  "updatedAt": "2027-01-01T18:20:40.383Z",
+  "hitCount": 1341,
   "records": [
     {
       "id": "355824",
@@ -4395,15 +4395,6 @@
       "hash": "e0ad9d696d5c241a5bde732c179622ad2924d5a5790566482fdfeeed334d7494"
     },
     {
-      "id": "361169",
-      "number": "USDA-NIFA-AFRI-011596",
-      "title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
-      "status": "posted",
-      "openDate": "01/20/2026",
-      "closeDate": "12/31/2026",
-      "hash": "b0fa7c1cc50240fdd48c4b87884758abacd0ed3a2d94f11e7f487b383dcbf278"
-    },
-    {
       "id": "361214",
       "number": "PAR-26-065",
       "title": "Controlled Clinical Trials on Long-Term Effects of Nutritional Interventions on the Progression of Risk Factors for Age-Related Chronic Conditions Over the Life Span and Their Age of Onset",
@@ -4645,15 +4636,6 @@
       "openDate": "05/07/2026",
       "closeDate": "05/25/2029",
       "hash": "6733be721e6e6a246795308d1e39501413aa1ba10f4ca48b4e75e2c5eaa729de"
-    },
-    {
-      "id": "362303",
-      "number": "F26AS00084",
-      "title": "F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "status": "posted",
-      "openDate": "05/07/2026",
-      "closeDate": "12/31/2026",
-      "hash": "573c4412d6919e86a0da01720afa2e85847a988fc1a64fc3d1e8137cc07e64f4"
     },
     {
       "id": "362352",
@@ -5178,15 +5160,6 @@
       "hash": "9ba8e3ad8bdcf195c1190d3c2518515b1af785ab6b41e2e428a100c3297e7319"
     },
     {
-      "id": "362749",
-      "number": "F26AS00083",
-      "title": "F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "status": "posted",
-      "openDate": "06/10/2026",
-      "closeDate": "12/31/2026",
-      "hash": "b3df56968188a1a103754ff57f7e57f1e6392161359da5352fb2c9eda733bb7f"
-    },
-    {
       "id": "362752",
       "number": "PAR-27-109",
       "title": "Exploratory Clinical Trial Grants in Arthritis and Musculoskeletal and Skin Diseases",
@@ -5248,15 +5221,6 @@
       "openDate": "04/23/2026",
       "closeDate": "05/01/2028",
       "hash": "5d69c09a5947bbc44ef5cc3065fc414811c80d3bee7de272d7f70b08fa43eb3e"
-    },
-    {
-      "id": "362029",
-      "number": "USDA-NIFA-TCRGP-011697",
-      "title": "Tribal Colleges Research Grants Program",
-      "status": "posted",
-      "openDate": "04/22/2026",
-      "closeDate": "12/31/2026",
-      "hash": "a42c1ed444e810d9316102f671974afe450aac04e10c3410af0bdf3c21cacf0d"
     },
     {
       "id": "362086",
@@ -5338,15 +5302,6 @@
       "openDate": "05/20/2026",
       "closeDate": "08/21/2028",
       "hash": "f181ca43e5cf64272d38b09fe72238640c6dd788cd7eba34def31cf1b20693ec"
-    },
-    {
-      "id": "362498",
-      "number": "F26AS00085",
-      "title": "F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
-      "status": "posted",
-      "openDate": "05/20/2026",
-      "closeDate": "12/31/2026",
-      "hash": "b430d38a48063b9f3ed8baf2dffffc86276e24ac2e0d86b07cd854debc9083fb"
     },
     {
       "id": "359892",
@@ -5545,15 +5500,6 @@
       "openDate": "08/06/2026",
       "closeDate": "",
       "hash": "6a4f3165c08ee14aaf4e2b2750d3ae1ef379f10d229f9104fb0c7813735d8ef4"
-    },
-    {
-      "id": "363484",
-      "number": "CDC-RFA-CD-27-0067",
-      "title": "National Foundation for the Centers for Disease Control and Prevention",
-      "status": "forecasted",
-      "openDate": "08/06/2026",
-      "closeDate": "",
-      "hash": "ae91c07ce1f7ce510e0cd5b8133bb91d0eb505e9c9a1fe24826b928ba574f180"
     },
     {
       "id": "363493",
@@ -7653,15 +7599,6 @@
       "hash": "32d096db2a072c2c87c491bf95e10a9a971437a5ac6eb4c00f2cba612d0cc1ab"
     },
     {
-      "id": "360205",
-      "number": "USDA-NIFA-AFRI-011134",
-      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
-      "status": "posted",
-      "openDate": "08/01/2025",
-      "closeDate": "12/31/2026",
-      "hash": "c5db516e176c64c1595c22843b5ccb87c0f35cd0b3c82d25265c8aa50a80aefd"
-    },
-    {
       "id": "363695",
       "number": "PAR-28-060",
       "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
@@ -8155,15 +8092,6 @@
       "openDate": "07/09/2026",
       "closeDate": "",
       "hash": "d02a6f78911a9aba8acf887034f94ce74d6cab2d20e8c251694aaef7ec3e538a"
-    },
-    {
-      "id": "359996",
-      "number": "NNH25ZDA001N-RRNES",
-      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
-      "status": "posted",
-      "openDate": "07/11/2025",
-      "closeDate": "12/31/2026",
-      "hash": "b4b12d2510e755263d6127e821f4d2ab8ac52fa36d90c533c20572ad87636588"
     },
     {
       "id": "363054",
@@ -9471,15 +9399,6 @@
       "hash": "4d04fed9bfb1c2ffc03c0bb36f2ccc1f2a78d9a0d7c60523baf34c2d4359421e"
     },
     {
-      "id": "364019",
-      "number": "TAT-FY27",
-      "title": "Technical Assistance and Training Grant Program",
-      "status": "posted",
-      "openDate": "10/01/2026",
-      "closeDate": "12/31/2026",
-      "hash": "1b3b12aa4b188348f1164dc4feea156e034cda65928156004bca453baab3ac1e"
-    },
-    {
       "id": "362277",
       "number": "PAR-28-063",
       "title": "NCI Research Specialist (Clinician Scientist) Award (R50 Clinical Trial Not Allowed)",
@@ -9541,15 +9460,6 @@
       "openDate": "11/04/2026",
       "closeDate": "02/18/2027",
       "hash": "3c2215269b43e9715f67e0cea9c0d9448a31d7d8e826fe1ee81e02dfbed7358b"
-    },
-    {
-      "id": "364018",
-      "number": "SWMFY27",
-      "title": "Solid Waste Management Grant Program",
-      "status": "posted",
-      "openDate": "10/01/2026",
-      "closeDate": "12/31/2026",
-      "hash": "196c5997d3292bee639a5d4de3b0e68364c497d72f6ddb76e8380535a16ff8ba"
     },
     {
       "id": "363421",
@@ -10000,15 +9910,6 @@
       "openDate": "05/01/2023",
       "closeDate": "04/30/2028",
       "hash": "905602a8dd938d4e412ae73c6f64e72f95e1a5641259e3d445c1a9a5528af087"
-    },
-    {
-      "id": "364187",
-      "number": "G27AS00046",
-      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-      "status": "posted",
-      "openDate": "10/30/2026",
-      "closeDate": "12/31/2026",
-      "hash": "4d77d19d3d51bc2d8458706a8a3d21d84722067d6120b03ecd1a03382928e504"
     },
     {
       "id": "364314",
